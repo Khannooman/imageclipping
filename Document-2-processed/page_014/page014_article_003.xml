@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>14</pagenumber>
+    <origin_left>166</origin_left>
+    <origin_top>3504</origin_top>
+    <width>3515</width>
+    <height>781</height>
+    <fulltext>
+      <section type="title" x="175" y="3595" width="3437" height="193">
+        <p>Acknowledge Palestine as a state — now</p>
+      </section>
+      <section type="body" x="166" y="3833" width="3080" height="451">
+        <p>THERE was an excellent turn-out and response from the public at the recent Merton PSC action for Gaza in Mitcham. Many people attended and made an impact with the pots and pans, symbolising the famine in Palestine.
+Everyone seemed in agreement that the situation in the region was now genocidal and there was no hostility from anyone at all, it shows that public opinion has now swung firmly behind the Palestinians and that the momentum is in full swing – local actions can have as much impact as national ones, we even were interviewed by an Arabic TV news channel.
+Starmer must act now – recognise Palestine immediately, implement a full arms embargo and expel the Israeli ambassador.
+PHIL BRAND
+London SW17</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="175" y="3595" width="3437" height="193" />
+        <content_section id="2" type="body" x="166" y="3833" width="3080" height="451" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Acknowledge Palestine as a state — now</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

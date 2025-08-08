@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>29</pagenumber>
+    <origin_left>1922</origin_left>
+    <origin_top>2428</origin_top>
+    <width>1555</width>
+    <height>2057</height>
+    <fulltext>
+      <section type="title" x="1922" y="2428" width="721" height="559">
+        <p>Coronation Street 3.40
+Midsomer Murders 5.50
+Heartbeat 8.00 Agatha Christie’s Poirot 10.00 Foyle’s War 12.00am Grace 1.55
+Unwind with ITV 2.30
+Teleshopping 4.00 Unwind with ITV 4.30 Teleshopping 5.00
+Unwind with ITV</p>
+      </section>
+      <section type="body" x="1937" y="3093" width="747" height="1153">
+        <p>E4
+6.00am Hollyoaks 6.55 Rude(ish) Tube Shorts 7.00 Ramsay’s Kitchen Nightmares USA 9.00 The Simpsons 10.00 Young Sheldon 11.00 Modern Family 12.30pm The Big Bang Theory 2.00 Young Sheldon 3.00 Modern Family 4.00 The Simpsons 5.00 The Big Bang Theory 6.30 The Simpsons 7.00 Hollyoaks 7.30 The Simpsons 8.00 Below Deck 9.00 Gogglebox 11.05 First Dates 12.10am The Big Bang Theory 1.10 Brooklyn Nine-Nine 2.10 The Goldbergs 3.00 Modern Family 3.25 Below Deck 4.15 Ramsay’s Kitchen Nightmares USA 5.10 Brooklyn Nine-Nine</p>
+      </section>
+      <section type="body" x="1959" y="4353" width="749" height="130">
+        <p>FILM4
+Dorado (1966) 6.50 One Day (2011) 9.00 Mission: Impossible – Rogue Nation (2015) The agents of the Impossible Mission Force become fugitives in order to bring down a shadowy society of assassins. Spy thriller sequel, with Tom Cruise. 11.40 Taken (2008) A former CIA agent puts his old skills to use in rescuing his daughter from a gang of European sex traffickers. Thriller, starring Liam Neeson. 1.30am Little Fockers (2010)
+11.00am Patton (1970) 2.20pm Hell Is a City (1960) 4.15 El</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1922" y="2428" width="721" height="559" />
+        <content_section id="2" type="body" x="1937" y="3093" width="747" height="1153" />
+        <content_section id="3" type="body" x="1959" y="4353" width="749" height="130" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Coronation Street / ITV3 / FILM4</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,43 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>40</pagenumber>
+    <origin_left>239</origin_left>
+    <origin_top>5173</origin_top>
+    <width>777</width>
+    <height>302</height>
+
+    <fulltext>
+      <section type="body" x="239" y="5173" width="776" height="302">
+        <p>The Lancashire Telegraph, established 1886, is published by Newsquest Media Group Ltd; 1st Floor, Chartist Tower; Upper Dock Street; Newport, South Wales NP20 1DW – a Gannett company.— Suite 2, Freckleton Business Centre, Freckleton Street, Blackburn, BB2 2AL. Tel 01254 678678. Printed at Newsquest Media Group Ltd, Deeside Print Centre, 10th Avenue, Deeside Industrial Estate (Zone 3), Deeside, Flintshire CH2 2UA. A Newsquest Media Group publication. Registered at the Post Office as a newspaper.</p>
+      </section>
+    </fulltext>
+
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="body" x="239" y="5173" width="776" height="302"/>
+      </content_sections>
+      <media_sections/>
+    </layout_structure>
+
+    <kicker/>
+    <title>The Lancashire Telegraph, established 1886, is published by Newsquest Media Group Ltd</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

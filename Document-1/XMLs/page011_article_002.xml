@@ -1,0 +1,62 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>11</pagenumber>
+    <origin_left>232</origin_left>
+    <origin_top>2623</origin_top>
+    <width>4177</width>
+    <height>2916</height>
+    <fulltext>
+      <section type="body" x="232" y="2623" width="4177" height="444">
+        <p>Vintage Cash Cow
+FOR A CHANCE TO WIN A SHARE OF £10k*
+Trustpilot
+Excellent</p>
+      </section>
+      <section type="body" x="526" y="3200" width="1294" height="990">
+        <p>‘It’s easy to cash in your old items in one go.’</p>
+      </section>
+      <section type="body" x="557" y="4263" width="924" height="181">
+        <p>Wendy from Yorkshire
+Another happy customer</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_011_section_16_picture.png" width="4177" height="444" alt="" x="232" y="2623"/>
+        <bbox x_min="232" y_min="2623" x_max="4409" y_max="3067"/>
+        <caption x="232" y="3067" width="4177" height="30">Vintage Cash Cow advertising/branding and prize promotion</caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="body" x="232" y="2623" width="4177" height="444"/>
+        <content_section id="2" type="body" x="526" y="3200" width="1294" height="990"/>
+        <content_section id="3" type="body" x="557" y="4263" width="924" height="181"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="232" y="2623" width="4177" height="444" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_011_section_16_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>Vintage Cash Cow – advertorial branding &amp; testimonials</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

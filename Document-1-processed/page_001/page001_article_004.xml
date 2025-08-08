@@ -1,0 +1,50 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>1</pagenumber>
+    <origin_left>247</origin_left>
+    <origin_top>4700</origin_top>
+    <width>4098</width>
+    <height>757</height>
+    <fulltext>
+      <section type="title" x="247" y="4700" width="4098" height="757">
+        <p>AKBAR'S KING OF CURRY NOW OPEN AT KING GEORGES HALL</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_001_section_9_picture.png" width="4098" height="757" alt="" x="247" y="4700"/>
+        <bbox x_min="247" y_min="4700" x_max="4345" y_max="5457"/>
+        <caption x="247" y="5457" width="4098" height="0"></caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="247" y="4700" width="4098" height="757"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="247" y="4700" width="4098" height="757" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_001_section_9_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>AKBAR'S KING OF CURRY NOW OPEN AT KING GEORGES HALL</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

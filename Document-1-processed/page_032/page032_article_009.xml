@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>32</pagenumber>
+    <origin_left>3162</origin_left>
+    <origin_top>3687</origin_top>
+    <width>1114</width>
+    <height>1683</height>
+
+    <fulltext>
+      <section type="title" x="3239" y="3687" width="994" height="241">
+        <p>ALDEN PUB / ALDERSON &amp; HORAN FUNERAL SERVICES</p>
+      </section>
+      <section type="body" x="3162" y="4020" width="1114" height="1103">
+        <p>Independent family concern 24 hour dignified and personal service Supporting Pendleside Hospice www.aldersonandhoran.co.uk Email: enquiries@aldersonandhoran.co.uk Tel: 01282 427483 Office &amp; Funeral Parlour: 128 Rossendale Road, Burnley BB11 5DH (opposite the Cemetery gates) Also at: 810 Burnley Road, Crawshawbooth BB4 8BH Tel: 01706 830294 Townelyside, 1 Parliament St, Burnley. Tel: 01282 459696</p>
+      </section>
+    </fulltext>
+
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_032_section_28_picture.png" width="528" height="261" alt="" x="3239" y="3687" />
+        <bbox x_min="3239" y_min="3687" x_max="3767" y_max="3948" />
+        <caption x="3239" y="3948" width="528" height="30">ALDEN PUB</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_032_section_34_picture.png" width="751" height="191" alt="" x="3357" y="5179" />
+        <bbox x_min="3357" y_min="5179" x_max="4108" y_max="5370" />
+        <caption x="3357" y="5370" width="751" height="30">Golden Charter Funeral Plans Available</caption>
+        <media_producer />
+      </media>
+    </medias>
+
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3239" y="3687" width="994" height="241" />
+        <content_section id="2" type="body" x="3162" y="4020" width="1114" height="1103" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3239" y="3687" width="528" height="261" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_032_section_28_picture.png" />
+        <media_section id="2" type="image" x="3357" y="5179" width="751" height="191" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_032_section_34_picture.png" />
+      </media_sections>
+    </layout_structure>
+
+    <kicker />
+    <title>ALDEN PUB / ALDERSON &amp; HORAN FUNERAL SERVICES</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

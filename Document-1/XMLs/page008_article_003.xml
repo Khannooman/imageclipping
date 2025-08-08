@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>8</pagenumber>
+    <origin_left>221</origin_left>
+    <origin_top>648</origin_top>
+    <width>4206</width>
+    <height>1289</height>
+    <fulltext>
+      <section type="body" x="221" y="648" width="4206" height="1207">
+        <p>SHELTER</p>
+      </section>
+      <section type="caption" x="239" y="1883" width="1822" height="54">
+        <p>Hundreds took part in the Shelter Colour run at Witton Park in Blackburn. Image: Nq</p>
+      </section>
+      <section type="caption" x="2343" y="1883" width="660" height="51">
+        <p>Great fun for a fantastic cause</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_008_section_1_picture.png" width="4206" height="1207" alt="" x="221" y="648" />
+        <bbox x_min="221" y_min="648" x_max="4427" y_max="1856" />
+        <caption x="221" y="648" width="4206" height="1207">SHELTER</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="body" x="221" y="648" width="4206" height="1207" />
+        <content_section id="2" type="caption" x="239" y="1883" width="1822" height="54" />
+        <content_section id="3" type="caption" x="2343" y="1883" width="660" height="51" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="221" y="648" width="4206" height="1207" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_008_section_1_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Shelter Colour Run Photo Spread</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

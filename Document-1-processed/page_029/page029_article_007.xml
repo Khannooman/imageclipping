@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>29</pagenumber>
+    <origin_left>1096</origin_left>
+    <origin_top>4090</origin_top>
+    <width>801</width>
+    <height>396</height>
+    <fulltext>
+      <section type="title" x="1390" y="4090" width="203" height="66">
+        <p>ITV3</p>
+      </section>
+      <section type="body" x="1096" y="4180" width="801" height="306">
+        <p>6.00am Classic Emmerdale 7.00
+Classic Coronation Street 8.10
+Where the Heart Is 10.30 The Royal 11.35 Heartbeat 1.40pm Classic Emmerdale 2.40 Classic</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1390" y="4090" width="203" height="66" />
+        <content_section id="2" type="body" x="1096" y="4180" width="801" height="306" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>ITV3</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

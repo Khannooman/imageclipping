@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>16</pagenumber>
+    <origin_left>173</origin_left>
+    <origin_top>4687</origin_top>
+    <width>4315</width>
+    <height>2127</height>
+    <fulltext>
+      <section type="title" x="242" y="4687" width="4246" height="465">
+        <p>Man United fans announce opening-day protest</p>
+      </section>
+      <section type="byline" x="190" y="5148" width="513" height="67">
+        <p>by Our Sports Desk</p>
+      </section>
+      <section type="body" x="173" y="5346" width="3510" height="1468">
+        <p>A MANCHESTER UNITED supporters’ group has announced a fresh protest against the Glazer family and, for the first time, Sir Jim Ratcliffe (pictured) ahead of their Premier League opener against Arsenal.
+The 1958 have organised numerous demonstrations in recent years calling for a change in ownership and will march to Old Trafford on August 17, with new banners being produced reading “Jim Can’t Fix This.”
+Ratcliffe owns a 28.94 per cent stake in United and has overseen wide, often unpopular, changes since taking over day-to-day operational control from the Glazers in February 2024.
+A spokesman for The 1958 said: “It’s a new season but the same old ownership issues. twenty years of the Glazers and their debt mountain is 20 years too long. Enough is enough.
+“We won’t allow some natural optimism and a couple of shiny new signings to deflect from the bigger off-field picture.
+“Jim Ratcliffe chose to get into bed with the Glazers and in our opinion is helping keep them in charge.
+“So on August 17, we protest not just against the Glazers, but now also against Jim Ratcliffe – a man once seen by many, including ourselves, as a possible saviour, a beacon of hope but now revealed as complicit in the ongoing erosion of everything that makes our club what it is.
+“This is no longer just about ownership; this is about survival – the survival of our identity, our community, and our values.”
+The group representative added: “This is about the future of football.”
+He added: “Jim Ratcliffe, you have chosen your side and it is not ours. You now stand shoulder to shoulder with the Glazers. The mask has slipped. You are no saviour. You’re like a small devil in disguise.”
+Ratcliffe suggested in March that he would walk away from United if he ever suffered abuse on the level of that directed at the Glazer family.
+“It can be unpleasant,” Ratcliffe said in the Times. “And I’ve probably failed on the having fun front.
+“I can put up with it for a while. I don’t mind being unpopular because I get that nobody likes seeing Manchester United down where they are, and nobody likes the decisions we’re having to make.
+“Eventually, if it reached the extent that the Glazer family have been abused, then I’d have to say, ‘look, that’s enough guys, let somebody else do this’.”
+United finished 15th in the Premier League last season – their lowest top-flight finish since 1974 – and missed out on European qualification after losing the Europa League final to Tottenham.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_016_section_28_picture.png" width="4246" height="465" alt="" x="242" y="4687" />
+        <bbox x_min="242" y_min="4687" x_max="4488" y_max="5152" />
+        <caption x="242" y="5152" width="4246" height="30">MEN'S FOOTBALL
+Man United fans announce opening-day protest</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_016_section_31_picture.png" width="800" height="993" alt="" x="1920" y="5137" />
+        <bbox x_min="1920" y_min="5137" x_max="2720" y_max="6130" />
+        <caption x="1920" y="6130" width="800" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="242" y="4687" width="4246" height="465" />
+        <content_section id="2" type="byline" x="190" y="5148" width="513" height="67" />
+        <content_section id="3" type="body" x="173" y="5346" width="3510" height="1468" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="242" y="4687" width="4246" height="465" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_016_section_28_picture.png" />
+        <media_section id="2" type="image" x="1920" y="5137" width="800" height="993" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_016_section_31_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Man United fans announce opening-day protest</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

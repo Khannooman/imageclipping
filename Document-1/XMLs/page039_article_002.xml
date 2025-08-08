@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>39</pagenumber>
+    <origin_left>3487</origin_left>
+    <origin_top>640</origin_top>
+    <width>956</width>
+    <height>3902</height>
+    <fulltext>
+      <section type="title" x="3487" y="640" width="887" height="665">
+        <p>Reshuffle sees long-serving coach Lowe exits Ewood</p>
+      </section>
+      <section type="body" x="3487" y="1355" width="955" height="3186">
+        <p>VALERIEN Ismael has confirmed David Lowe has left Blackburn Rovers, despite no official confirmation from the club. The first-team coach has been part of the furniture at Ewood Park since Tony Mowbray's time at the club. However, reports last month stated he had left the club as part of a reshuffle of Ismael's coaching team. Blackburn have never confirmed Lowe's exit despite his absence from pre-season training. It's unknown why that is the case. However, Ismael confirmed the departure of Lowe, reiterating it is part of football for head coaches to have their own coaching staff. "It's something that the club is clear with him. So you know the situation when a manager comes into a club," Ismael told the Lancashire Telegraph. "I came early at the end of the season and I saw the situation and the way we want to work, the people I worked. "You work closely with the people you want, but I think it's normal. We have no problem with David. It's just the situation in football. You move in, move out and we move on." Lowe had taken on various roles throughout his time, including caretaker manager when John Eustace left last season. He has been a loyal and dedicated servant to the club and was spoken of fondly by all who dealt with him. His role under the previous head coach had been diluted somewhat. Lowe's task was to scout the upcoming opposition and provide analysis for the coaching staff, rather than working directly with the players. However, he resumed a more hands-on role during his interim spell and when Ismael initially came in. So this change does seem slightly out of the blue. Damien Johnson and Ben Benson, the other existing first-team coaches from previous eras, remain part of the Ewood Park group. Assistant Dean Whitehead remains the only coach who has been brought to the club by Ismael.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3487" y="640" width="887" height="665" />
+        <content_section id="2" type="body" x="3487" y="1355" width="955" height="3186" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Reshuffle sees long-serving coach Lowe exits Ewood</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

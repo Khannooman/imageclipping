@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>19</pagenumber>
+    <origin_left>3523</origin_left>
+    <origin_top>4501</origin_top>
+    <width>853</width>
+    <height>937</height>
+    <fulltext>
+      <section type="title" x="3532" y="4501" width="400" height="79">
+        <p>Birthdays</p>
+      </section>
+      <section type="body" x="3523" y="4606" width="464" height="809">
+        <p>Lord Winston, doctor, scientist, politician, and television presenter, 85; Linda Ronstadt, singer, 79; Trevor Horn, record producer (right), 76; Celia Imrie, actress, 73; Forest Whitaker, actor, 64; Brigitte Nielsen, actress, 62; David Miliband, politician, 60; Diane Kruger, actress, 49</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_019_section_34_picture.png" width="368" height="828" alt="" x="4008" y="4610" />
+        <bbox x_min="4008" y_min="4610" x_max="4376" y_max="5438" />
+        <caption x="4008" y="5439" width="368" height="28">THE TRUTH UNDER 42</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3532" y="4501" width="400" height="79" />
+        <content_section id="2" type="body" x="3523" y="4606" width="464" height="809" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="4008" y="4610" width="368" height="828" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_019_section_34_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Birthdays</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

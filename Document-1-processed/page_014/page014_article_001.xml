@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>14</pagenumber>
+    <origin_left>222</origin_left>
+    <origin_top>613</origin_top>
+    <width>4219</width>
+    <height>2192</height>
+    
+    <fulltext>
+      <section type="title" x="238" y="613" width="4194" height="623">
+        <p>Ex-cricketer walking 523 miles to raise money for charity</p>
+      </section>
+      <section type="body" x="222" y="1299" width="2285" height="1506">
+        <p>By James McNeill
+james.mcneill@newsquest.co.uk
+A former cricketer is lacing up for a journey that goes far beyond the pitch.
+Olivia Robinson, a 36-year-old ex-Worcestershire County cricketer, is walking from Land’s End to John O’Groats. She is on a mission to raise £20,000 for the cricket charity Chance to Shine by visiting and playing at cricket clubs along the route.
+Ms Robinson will hit the halfway point on her journey while stopping to play cricket in Lancashire.
+Ms Robinson, from Perth, Australia, said: “I’ve walked through six counties and stayed at 36 clubs, Ramsbottom will be number 37... that’s my favourite number.
+“And I’ve walked 523 miles so far.”
+As she travels, she is stopping at clubs to promote the sport to young people.
+Her Lancashire stops this week include Springhead, Ramsbottom and Burnley cricket clubs.
+The walk is personal for Ms Robinson, who spent 10 years battling severe anorexia and mental health struggles. She credits the cricketing community and her love of art with helping her recover.
+During her journey, she plans to reflect on her experiences and hopes to use what she learns to inspire others - while also painting scenes along the route.
+Ms Robinson said: “All I have to worry about is putting one foot in front of the other, fuelling myself, staying safe and not getting lost.
+“I’m looking forward to the simplicity of it all.”
+She began her walk on June 5 and expects to arrive in John O’Groats at the end of August.
+A spokesperson for Chance to Shine, said: “We’re so grateful to Olivia for taking on a challenge to support the work of Chance to Shine, who deliver cricket to children and young people across the country, particularly in underserved areas.
+“The funds Liv raises will support the continued delivery of cricket for young people in schools and at our Street clubs.
+“We help support the personal development of the approximately 600,000 young people we work with each year – promoting their mental, physical, and social well-being.
+“Thanks to Liv’s incredible challenge, more young people will benefit from the opportunities that playing cricket offers.”</p>
+      </section>
+    </fulltext>
+    
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_014_section_10_picture.png" width="1816" height="1431" alt="" x="2625" y="1309" />
+        <bbox x_min="2625" y_min="1309" x_max="4441" y_max="2740" />
+        <caption x="2625" y="2740" width="1816" height="31">Ms Robinson began her walk on June 5. Surridge (visible on the right leg of the shorts, and also on the left chest of the shirt, though partially obscured).</caption>
+        <media_producer />
+      </media>
+    </medias>
+    
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="238" y="613" width="4194" height="623" />
+        <content_section id="2" type="body" x="222" y="1299" width="2285" height="1506" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2625" y="1309" width="1816" height="1431" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_014_section_10_picture.png" />
+      </media_sections>
+    </layout_structure>
+    
+    <kicker />
+    <title>Ex-cricketer walking 523 miles to raise money for charity</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

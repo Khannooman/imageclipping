@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>19</pagenumber>
+    <origin_left>201</origin_left>
+    <origin_top>656</origin_top>
+    <width>3211</width>
+    <height>4745</height>
+    <fulltext>
+      <section type="title" x="201" y="656" width="3211" height="770">
+        <p>The way we were ...</p>
+      </section>
+      <section type="body" x="277" y="3746" width="725" height="1655">
+        <p>Major upheaval as town centre changed
+The summer of 1963 and Blackburn town centre was undergoing a major transformation.
+This photo taken in June that year shows all the work being undertaken at Salford.
+The new market is beginning to emerge at the top of the photo looking along Penny Street. In the foreground work is continuing on Railway Road to complete a new culvert built for the River Blakewater which runs under the town centre. A new roundabout would be created at the Railway Road/Church Street junction roughly where the large crane can be seen in this photo.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_019_section_8_picture.png" width="3117" height="2269" alt="" x="270" y="1443" />
+        <bbox x_min="270" y_min="1443" x_max="3387" y_max="3712" />
+        <caption x="270" y="3712" width="3117" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="201" y="656" width="3211" height="770" />
+        <content_section id="2" type="body" x="277" y="3746" width="725" height="1655" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="270" y="1443" width="3117" height="2269" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_019_section_8_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>The way we were ...</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

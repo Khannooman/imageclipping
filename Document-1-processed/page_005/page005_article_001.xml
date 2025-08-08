@@ -1,0 +1,73 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>5</pagenumber>
+    <origin_left>218</origin_left>
+    <origin_top>624</origin_top>
+    <width>3857</width>
+    <height>3268</height>
+    <fulltext>
+      <section type="title" x="218" y="624" width="3856" height="644">
+        <p>New restaurant brings an Afghan taste to town</p>
+      </section>
+      <section type="body" x="226" y="1290" width="2228" height="2601">
+        <p>By Bill Jacobs
+bill.jacobs@nqnw.co.uk
+A new restaurant offering traditional Pakistani and Afghan cuisine has opened in Blackburn town centre.
+Taste of Peshawar – already thriving in London and Cardiff – has chosen Exchange Street at the back of the town hall for its newest restaurant.
+The restaurant is the brain-child of entrepreneur Muhammad Qadeem, who wanted to bring the rich culinary heritage of the Peshawar region to a new audience in Blackburn.
+Located in the town centre, the restaurant has undergone a £200,000 transformation, led by respected Blackburn businessman Mushtaq Hussain, who has lived in the borough for more than 50 years.
+The interior has been stylishly renovated, with all food freshly prepared onsite every day using only high-quality ingredients – from slow-cooked meats and hand-crafted curries to fresh naan and aromatic rice dishes.
+Their most popular dishes - chapli kebabs, kabuli pilau, lamb karahi, chicken karahi, and their impressive signature platter tawa - showcase the bold, authentic flavours the team is proud of.
+Mr Qadeem, owner and founder of Taste of Peshawar, said: “We’re so excited to open our doors in Blackburn.
+“The town has a real buzz about it, and we felt it was the perfect place to bring our food and passion.
+“Our aim is simple – to serve freshly prepared, authentic food made with care, and offer a warm welcome to everyone.
+“We hope to become a real part of the community here.
+“I’ve personally also invested over £150,000 into bringing Taste of Peshawar to the borough – a project I’m incredibly proud of.”
+Mr Hussain said: “Blackburn is my hometown – it’s where I raised my family, built a life, and I’m proud to be part of its future.
+“This is more than just a restaurant – it’s a statement of confidence in our town.
+“I’m proud to invest in something that brings people together and adds something special to Blackburn town centre.”
+Council growth boss Cllr Quesir Mahmood said: “Taste of Peshawar is a fantastic addition to the town centre and shows the diversity and strength of our local economy.
+“This isn’t just about food – it’s about culture, entrepreneurship and community.
+“The restaurant complements our growing food and hospitality scene and supports our wider ambitions for a vibrant, welcoming town centre.”
+Cllr Phil Riley, the leader of the council said: “This is another brilliant example of businesses investing in Blackburn with Darwen.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_005_section_5_picture.png" width="2682" height="1407" alt="" x="944" y="1273"/>
+        <bbox x_min="944" y_min="1273" x_max="3626" y_max="2680"/>
+        <caption x="944" y="2681" width="2682" height="30">Taste of Pendlewood Blackburn Community Fusion Event for All Faiths &amp; Nationalities Taste of Pendlewood Top Rated Restaurant Buffet Menu A La Carte Menu Cllr Phil Riley with the Taste of Peshawar team (caption nearby in section 15).</caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="218" y="624" width="3856" height="644"/>
+        <content_section id="2" type="body" x="226" y="1290" width="2228" height="2601"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="944" y="1273" width="2682" height="1407" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_005_section_5_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>New restaurant brings an Afghan taste to town</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

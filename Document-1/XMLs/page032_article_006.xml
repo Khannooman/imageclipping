@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>32</pagenumber>
+    <origin_left>1715</origin_left>
+    <origin_top>2175</origin_top>
+    <width>1212</width>
+    <height>920</height>
+    <fulltext>
+      <section type="title" x="1715" y="2175" width="1212" height="600">
+        <p>In loving memory of those who are forever in our hearts...</p>
+      </section>
+      <section type="body" x="1838" y="2856" width="978" height="239">
+        <p>Call our friendly and helpful Family Announcements team on 01925 596444 E: classifiednwne@localiq.co.uk Visit us online at: www.lancashiretelegraph.co.uk</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1715" y="2175" width="1212" height="600" />
+        <content_section id="2" type="body" x="1838" y="2856" width="978" height="239" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>In loving memory of those who are forever in our hearts...</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

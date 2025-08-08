@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>11</pagenumber>
+    <origin_left>427</origin_left>
+    <origin_top>252</origin_top>
+    <width>3836</width>
+    <height>2262</height>
+    <fulltext>
+      <section type="header" x="2083" y="252" width="508" height="59">
+        <p>Tuesday, July 15, 2025</p>
+      </section>
+      <section type="title" x="1770" y="350" width="1133" height="104">
+        <p>Advertising Feature</p>
+      </section>
+      <section type="title" x="427" y="493" width="3777" height="421">
+        <p>Vintage Cash Cow buys your old items - the UK's brilliant way to make space in one go!</p>
+      </section>
+      <section type="body" x="444" y="990" width="1221" height="1242">
+        <p>Is your home full of unwanted items? Do you need an easy way to sell old valuables, rather than the hassle of trying to sell them individually? Vintage Cash Cow is the UK's easiest way to sell old gold, silver, watches, cameras, jewellery and much more in one go.
+
+We have over 400k customers that describe the service as “free, fast and fully insured!” And don’t take it from us, our TrustPilot score backs it up.
+
+What’s the catch? There isn’t one. It’s no obligation and a great way of getting some extra cash in your pocket for an enjoyable trip off with the family or just spoil yourself. Why not?
+
+Here's how it works in three easy steps:
+1 - Order your free postage pack at vintagecashcow.co.uk, which includes your free insured postage labels and a handy guide. 2 - Pack your unwanted valuables into any box. 3 - Send your box for free using your postage labels. Drop your box at the post office or book a home collection.</p>
+      </section>
+      <section type="body" x="1752" y="1429" width="1224" height="576">
+        <p>Sit back and relax, receive your offer within a few working days. Then either accept and get paid the same day or have your items carefully returned for free! Did we mention it's free?
+
+Vintage Cash Cow is based in Yorkshire and has a team of over 180 experts.</p>
+      </section>
+      <section type="body" x="1747" y="2080" width="1229" height="434">
+        <p>Vintage Cash Cow recommend you take a look at our website to see the huge range of items we buy, or, give our friendly UK-based team a quick call. Even better, if you sign up today with code; CASHNQ, you'll be in with the chance to win a share of £10k cash!</p>
+      </section>
+      <section type="body" x="3017" y="1734" width="1205" height="183">
+        <p>✔ GOLD ✔ SILVER ✔ JEWELLERY
+✔ WATCHES ✔ CAMERAS ✔ &amp; MUCH MORE</p>
+      </section>
+      <section type="body" x="3057" y="2009" width="1206" height="221">
+        <p>To get your free postage pack scan the QR code below or call their UK team FREE
+0800 246 5398 (Mon-Fri: 9am-6pm)</p>
+      </section>
+      <section type="body" x="3035" y="2290" width="992" height="200">
+        <p>Trustpilot
+"It's a real gem" Wendy
+Rated Excellent 21,000+ Customers</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_011_section_6_picture.png" width="1132" height="729" alt="" x="3017" y="978" />
+        <bbox x_min="3017" y_min="978" x_max="4149" y_max="1707" />
+        <caption x="3017" y="1708" width="1132" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="header" x="2083" y="252" width="508" height="59" />
+        <content_section id="2" type="title" x="1770" y="350" width="1133" height="104" />
+        <content_section id="3" type="title" x="427" y="493" width="3777" height="421" />
+        <content_section id="4" type="body" x="444" y="990" width="1221" height="1242" />
+        <content_section id="5" type="body" x="1752" y="1429" width="1224" height="576" />
+        <content_section id="6" type="body" x="1747" y="2080" width="1229" height="434" />
+        <content_section id="7" type="body" x="3017" y="1734" width="1205" height="183" />
+        <content_section id="8" type="body" x="3057" y="2009" width="1206" height="221" />
+        <content_section id="9" type="body" x="3035" y="2290" width="992" height="200" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3017" y="978" width="1132" height="729" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_011_section_6_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Vintage Cash Cow buys your old items - the UK's brilliant way to make space in one go!</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

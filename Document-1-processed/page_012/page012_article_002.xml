@@ -1,0 +1,51 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>12</pagenumber>
+    <origin_left>265</origin_left>
+    <origin_top>2861</origin_top>
+    <width>793</width>
+    <height>1275</height>
+    <fulltext>
+      <section type="title" x="275" y="2861" width="626" height="86">
+        <p>Most read</p>
+      </section>
+      <section type="body" x="265" y="2982" width="792" height="1152">
+        <p>LIVE: Air ambulance on scene and delays of an hour due to motorway crash
+Blackburn Rovers boss drops hint over Travis and Tronstad contracts
+Big Tyrhys Dolan update as Blackburn Rovers discover transfer decision
+Main route through town remains closed following crash in early hours
+‘Best Barber’ winner celebrates with his most loyal customer, 83
+Combine this ‘beautiful’ waterfall walk in Lancashire village with a pub lunch
+LIVE: Updates from court as Zoe Crowther murder trial begins
+Student rocks up in this exclusive £200,000 supercar for prom</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="275" y="2861" width="626" height="86"/>
+        <content_section id="2" type="body" x="265" y="2982" width="792" height="1152"/>
+      </content_sections>
+      <media_sections/>
+    </layout_structure>
+    <kicker/>
+    <title>Most read</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

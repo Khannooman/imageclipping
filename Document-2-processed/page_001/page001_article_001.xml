@@ -1,0 +1,59 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>1</pagenumber>
+    <origin_left>140</origin_left>
+    <origin_top>151</origin_top>
+    <width>5268</width>
+    <height>1348</height>
+    <fulltext>
+      <section type="title" x="800" y="230" width="3300" height="570">
+        <p>Morning Star</p>
+      </section>
+      <section type="body" x="184" y="1384" width="5110" height="101">
+        <p>for Peace and Socialism
+Morning Star
+£1.50 Wednesday August 6 2025
+Proudly owned by our readers | Incorporating the Daily Worker | Est 1930 | morningstaronline.co.uk</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_001_section_1_picture.png" width="5268" height="1159" alt="" x="140" y="151"/>
+        <bbox x_min="140" y_min="151" x_max="5408" y_max="1310"/>
+        <caption x="140" y="1310" width="5268" height="30">PAGE 8 | FEATURES: WHY WE MUST ENSURE THERE ARE NO MORE HIROSHIMAS
+for Peace and Socialism
+Morning Star</caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="800" y="230" width="3300" height="570"/>
+        <content_section id="2" type="body" x="184" y="1384" width="5110" height="101"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="140" y="151" width="5268" height="1159" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_001_section_1_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>Morning Star</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

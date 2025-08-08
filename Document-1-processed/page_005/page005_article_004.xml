@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>5</pagenumber>
+    <origin_left>2650</origin_left>
+    <origin_top>2959</origin_top>
+    <width>1709</width>
+    <height>2528</height>
+    <fulltext>
+      <section type="title" x="2664" y="2960" width="1661" height="1195">
+        <p>BLACKPOOL BY COACH / HALF BOARD WEEKEND BREAKS AT THE ELGIN</p>
+      </section>
+      <section type="body" x="2664" y="2960" width="1695" height="2527">
+        <p>FROM PICK UP POINTS IN BURY • BOLTON • BURNLEY • ACCRINGTON • BLACKBURN
+NEW DATES 2025
+Disco Fever, Abba &amp; Donna Summer Tribute Weekend Friday 15 - Monday 18 August from £249pp
+Phil Collins &amp; Elton John Tribute Weekend Friday 19 - Sunday 21 September from £220pp
+Prices are per person based on 2 sharing a standard room with facilities. Single and upgrade room supplements apply. Subject to availability. Price includes return coach travel.
+FOR MORE INFORMATION OR TO BOOK PLEASE CALL: 01253 357975
+OPENING TIMES: MON - FRI 9:30AM - 5PM / SAT 9:30AM - 4:30PM
+Organised by Elgin Tours &amp; Events ABTA V8213. ABTA The Travel Association</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_005_section_26_picture.png" width="1456" height="408" alt="" x="2663" y="2959" />
+        <bbox x_min="2663" y_min="2959" x_max="4119" y_max="3367" />
+        <caption x="2663" y="3367" width="1456" height="40">ELGIN TOURS EVENTS BLACKPOOL BY COACH</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_005_section_28_picture.png" width="1674" height="637" alt="" x="2650" y="3517" />
+        <bbox x_min="2650" y_min="3517" x_max="4324" y_max="4154" />
+        <caption x="2650" y="4154" width="1674" height="40">HALF BOARD WEEKEND BREAKS AT THE ELGIN NEW DATES 2025</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_005_section_30_picture.png" width="628" height="342" alt="" x="3719" y="4195" />
+        <bbox x_min="3719" y_min="4195" x_max="4347" y_max="4537" />
+        <caption x="3719" y="4537" width="628" height="40" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_005_section_45_picture.png" width="605" height="330" alt="" x="3737" y="4599" />
+        <bbox x_min="3737" y_min="4599" x_max="4342" y_max="4929" />
+        <caption x="3737" y="4929" width="605" height="40" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2664" y="2960" width="1661" height="1195" />
+        <content_section id="2" type="body" x="2664" y="2960" width="1695" height="2527" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2663" y="2959" width="1456" height="408" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_005_section_26_picture.png" />
+        <media_section id="2" type="image" x="2650" y="3517" width="1674" height="637" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_005_section_28_picture.png" />
+        <media_section id="3" type="image" x="3719" y="4195" width="628" height="342" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_005_section_30_picture.png" />
+        <media_section id="4" type="image" x="3737" y="4599" width="605" height="330" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_005_section_45_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>BLACKPOOL BY COACH / HALF BOARD WEEKEND BREAKS AT THE ELGIN</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

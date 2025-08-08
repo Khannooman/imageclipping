@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>16</pagenumber>
+    <origin_left>234</origin_left>
+    <origin_top>4720</origin_top>
+    <width>3331</width>
+    <height>761</height>
+    <fulltext>
+      <section type="title" x="258" y="4720" width="3241" height="169">
+        <p>Sex offender claimed tablet belonged to his sister</p>
+      </section>
+      <section type="body" x="234" y="4927" width="3331" height="554">
+        <p>A convicted child sex offender claimed a tablet belonged to his sister when police first asked about it.
+Blackburn magistrates heard police carried out 12 more compliance visits on Jake Macro before seeing the same tablet again.
+When it was examined this time they found pictures of his penis
+Macro, 24, of Clayton Street, Great Harwood, pleaded guilty to breaching a sexual harm prevention order. He was sent on bail to Preston Crown Court to be sentenced after District Judge Alexandra Preston said her powers of punishment were inadequate.
+Lyndsey Vinden, prosecuting, said since Macro was convicted of possessing extreme pornographic images of children police had carried out 12 compliance visits. They first saw the tablet in 2022 when Macro said it belonged to his sister.
+On the latest visit on July 10 they specifically asked if Macro had any devices and he said no.
+"They found the tablet which they had first seen in 2022," said Miss Vinden. "On the device there were pictures of his penis and links to social media accounts."
+Gareth Price, defending, said, in the circumstances, he would be wasting his breath trying to persuade the judge to deal with the case in the magistrates court.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="258" y="4720" width="3241" height="169" />
+        <content_section id="2" type="body" x="234" y="4927" width="3331" height="554" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Sex offender claimed tablet belonged to his sister</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

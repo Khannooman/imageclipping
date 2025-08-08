@@ -1,0 +1,62 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>33</pagenumber>
+    <origin_left>1648</origin_left>
+    <origin_top>970</origin_top>
+    <width>1458</width>
+    <height>2027</height>
+    <fulltext>
+      <section type="title" x="1648" y="970" width="541" height="70">
+        <p>JK ROOFING Reliable. Trusted. Local.</p>
+      </section>
+      <section type="body" x="1648" y="970" width="1277" height="2008">
+        <p>WE REPAIR LEAKS, MISSING TILES/SLATES, FLAT ROOFS &amp; GARAGE ROOFS
+• New Roofs
+• CIA Work Undertaken
+• Guttering/Soffits
+Repaired &amp; Replaced
+verges &amp; Ridges
+Repaired &amp; Upgraded
+• Repair or Install Gutters &amp; Downpipes
+• Roofing Systems
+• Pointing Specialists
+• New Roofs &amp; Roof Repairs
+• Chimney Work
+• Flat Roof Installati
+FOR ANY TYPE OF ROOFING REPAIR
+WE WILL BEAT ANY WRITTEN QUOTE!
+Call today for a FREE No Obligation Quote
+T: 0161 532 7559   M: 07931 866889
+www.jkroofingrepairs.co.uk
+UP TO 50% DISCOUNT FOR OAP's</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1648" y="970" width="541" height="70"/>
+        <content_section id="2" type="body" x="1648" y="970" width="1277" height="2008"/>
+      </content_sections>
+      <media_sections/>
+    </layout_structure>
+    <kicker/>
+    <title>JK ROOFING</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

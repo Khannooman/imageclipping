@@ -1,0 +1,40 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>2</pagenumber>
+    <origin_left>369</origin_left>
+    <origin_top>5220</origin_top>
+    <width>3899</width>
+    <height>217</height>
+    <fulltext>
+      <section type="body" x="369" y="5220" width="3898" height="216">
+        <p>FOR ALL THE LATEST INFORMATION ON PLANNING PROPOSALS, TRAFFIC NOTICES, GOODS VEHICLE OPERATOR LICENCES, LICENCES TO SELL ALCOHOL AND PROBATE NOTICES, YOU CAN TURN TO THE LOCAL LISTINGS AND PUBLIC NOTICES SECTION TOWARDS THE BACK OF THE NEWSPAPER, JUST BEFORE THE SPORTS PAGES</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="body" x="369" y="5220" width="3898" height="216"/>
+      </content_sections>
+      <media_sections/>
+    </layout_structure>
+    <kicker/>
+    <title>FOR ALL THE LATEST INFORMATION ON PLANNING PROPOSALS, TRAFFIC NOTICES, GOODS VEHICLE OPERATOR LICENCES, LICENCES TO SELL ALCOHOL AND PROBATE NOTICES, YOU CAN TURN TO THE LOCAL LISTINGS AND PUBLIC NOTICES SECTION TOWARDS THE BACK OF THE NEWSPAPER, JUST BEFORE THE SPORTS PAGES</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

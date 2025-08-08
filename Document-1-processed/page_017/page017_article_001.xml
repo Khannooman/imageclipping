@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>17</pagenumber>
+    <origin_left>305</origin_left>
+    <origin_top>279</origin_top>
+    <width>1989</width>
+    <height>1146</height>
+    <fulltext>
+      <section type="title" x="305" y="1224" width="1924" height="201">
+        <p>SPOT THE LANDMARKS IN AERIAL PHOTO OF BURNLEY PAGE 18</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_017_section_1_picture.png" width="1988" height="894" alt="" x="306" y="279" />
+        <bbox x_min="306" y_min="279" x_max="2295" y_max="1173" />
+        <caption x="306" y="1174" width="1988" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="305" y="1224" width="1924" height="201" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="306" y="279" width="1988" height="894" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_017_section_1_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>SPOT THE LANDMARKS IN AERIAL PHOTO OF BURNLEY</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>29</pagenumber>
+    <origin_left>3610</origin_left>
+    <origin_top>2443</origin_top>
+    <width>737</width>
+    <height>1188</height>
+    <fulltext>
+      <section type="title" x="3735" y="2443" width="560" height="57">
+        <p>STREAMING HIGHLIGHT</p>
+      </section>
+      <section type="body" x="3610" y="2523" width="737" height="1107">
+        <p>One Night in Idaho: The College Murders, Prime
+You may know James Patterson from his crime novels, such as the Alex Cross series, which includes Along Came a Spider and Kiss the Girls. But he’s also written non-fiction books, including The Idaho Four: An American Tragedy, alongside author and investigative journalist Vicky Ward. It isn’t due for release until later this month, but before that, there’s a chance to see a fascinating if disturbing documentary based on it.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3735" y="2443" width="560" height="57" />
+        <content_section id="2" type="body" x="3610" y="2523" width="737" height="1107" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>STREAMING HIGHLIGHT</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

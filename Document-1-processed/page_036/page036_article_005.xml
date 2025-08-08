@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>36</pagenumber>
+    <origin_left>2054</origin_left>
+    <origin_top>234</origin_top>
+    <width>597</width>
+    <height>64</height>
+    <fulltext>
+      <section type="title" x="2054" y="234" width="596" height="63">
+        <p>lancashiretelegraph.co.uk</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2054" y="234" width="596" height="63" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>lancashiretelegraph.co.uk</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

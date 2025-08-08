@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>5</pagenumber>
+    <origin_left>4603</origin_left>
+    <origin_top>1750</origin_top>
+    <width>756</width>
+    <height>505</height>
+    <fulltext>
+      <section type="title" x="4633" y="1750" width="707" height="100">
+        <p>Alarm raised on community crisis</p>
+      </section>
+      <section type="body" x="4603" y="1860" width="756" height="395">
+        <p>WAKEUP CALL: Cymdeithas yr Iaith (the Welsh Language Society) held a noisy protest at the Welsh government stand at the National Eisteddfod in Wrexham today by sounding alarms, blowing whistles and beating drums to “wake up” the government to the crisis in Welsh communities. Cymdeithas held the protest because of the government’s lack of response to the report of the Welsh Communities Commission in August 2024.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="4633" y="1750" width="707" height="100" />
+        <content_section id="2" type="body" x="4603" y="1860" width="756" height="395" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Alarm raised on community crisis</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

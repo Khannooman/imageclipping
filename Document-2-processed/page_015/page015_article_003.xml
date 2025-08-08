@@ -1,0 +1,44 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>15</pagenumber>
+    <origin_left>4594</origin_left>
+    <origin_top>2220</origin_top>
+    <width>779</width>
+    <height>1551</height>
+    <fulltext>
+      <section type="title" x="4619" y="2221" width="653" height="257">
+        <p>Ipswich beat Belle Vue in tie-breaker</p>
+      </section>
+      <section type="body" x="4594" y="2514" width="778" height="1257">
+        <p>SPEEDWAY: Defending Premiership champions Belle Vue came from 14 points down to grab a 45-45 draw with Ipswich before losing their unbeaten home record when the Witches won the tie-breaking Super Heat. Ipswich now top the Premiership by a point from Belle Vue with a game in hand. Monday’s other meetings saw third-placed Sheffield ease to a 59-31 at bottom club Birmingham and Leicester cruise past King’s Lynn 54-36.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="4619" y="2221" width="653" height="257"/>
+        <content_section id="2" type="body" x="4594" y="2514" width="778" height="1257"/>
+      </content_sections>
+      <media_sections/>
+    </layout_structure>
+    <kicker/>
+    <title>Ipswich beat Belle Vue in tie-breaker</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>30</pagenumber>
+    <origin_left>1617</origin_left>
+    <origin_top>2860</origin_top>
+    <width>1797</width>
+    <height>1630</height>
+    <fulltext>
+      <section type="title" x="1649" y="2860" width="616" height="17">
+        <p>CODEWORD</p>
+      </section>
+      <section type="body" x="1627" y="2919" width="1680" height="144">
+        <p>Codeword is the crossword puzzle with no clues. The number in each square corresponds to a letter. Work out the words in the grid using the letters provided. Fill in these known letters first, then use skill and judgement to work out the others.</p>
+      </section>
+      <section type="body" x="1617" y="3087" width="1797" height="1225">
+        <p>1 17 20 14 6 5 5 21 6 5 16 24
+13 13 10 2 5 12 14
+23 7 8 3 13 10 15 7 3 3 14 16
+17 5 2 19 19 13 11
+18 5 16 19 13 14 2 1 7 25 14
+24 4 4 7 14
+14 4 8 13 19 4 18 26 13 25 17 2
+16 17 3 14 12
+5 12 17 22 7 14 19 16 17 9 14
+5 26 7 4 17 25 26
+12 16 13 21 14 21 14 18 13 11 14 26
+17 4 8 5 15 26 14
+
+A B C D E F G H I J K L M N O P Q R S T U V W
+1 14
+2 15
+3 16
+4 17
+5 18
+6 19
+7 20
+8 21
+9 22
+10 23
+11 24
+12 25
+
+C L I
+C
+
+There are handwritten or marked check marks through letters: A, D, J, K, L.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="" width="1789" height="195" alt="" x="1623" y="4295" />
+        <bbox x_min="1623" y_min="4295" x_max="3412" y_max="4490" />
+        <caption x="1623" y="4491" width="1789" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1649" y="2860" width="616" height="17" />
+        <content_section id="2" type="body" x="1627" y="2919" width="1680" height="144" />
+        <content_section id="3" type="body" x="1617" y="3087" width="1797" height="1225" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1623" y="4295" width="1789" height="195" path="" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>CODEWORD</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

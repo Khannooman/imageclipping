@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>2</pagenumber>
+    <origin_left>269</origin_left>
+    <origin_top>5378</origin_top>
+    <width>1448</width>
+    <height>483</height>
+    <fulltext>
+      <section type="title" x="269" y="5378" width="1448" height="483">
+        <p>NICK MATTHEWS &amp; SUSAN MORON-GARCIA</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="269" y="5378" width="1448" height="483" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>NICK MATTHEWS &amp; SUSAN MORON-GARCIA</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

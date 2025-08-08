@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>8</pagenumber>
+    <origin_left>234</origin_left>
+    <origin_top>1974</origin_top>
+    <width>4212</width>
+    <height>2193</height>
+    <fulltext>
+      <section type="title" x="1076" y="1989" width="2539" height="881">
+        <p>Charity sees the 'colour' of money at run</p>
+      </section>
+      <section type="body" x="1088" y="3130" width="784" height="425">
+        <p>HUNDREDS of runners took part in the most fun running event of the year in Blackburn and also raised much-needed funds for charity.
+The Shelter Colour Run on Sunday afternoon saw around 500 people, as well as runners from Nightsafe, take on a course around Witton Park.
+This year’s event was held on one of the hottest days of the year, but runners took it all in their stride.
+After a warm-up and dance session, participants made their way around the park and were doused with colour powder at intervals.
+Organisers raised £8,000 for the charity last year and were hoping to beat that figure with more people taking part this weekend.</p>
+      </section>
+      <section type="body" x="1874" y="3131" width="424" height="135">
+        <p>By Shuiab Khan
+skhan@nqnw.co.uk</p>
+      </section>
+      <section type="body" x="1932" y="3345" width="783" height="474">
+        <p>Speaking on the day, strategic lead at Shelter Lancashire, Emma Garner said: “We had more than 500 people sign up and extra people turn up on the day.
+This has been our busiest year. This is only our third year and we are building year on year. It is amazing.
+Runners do three laps around the park and we think it’s about 5km.
+People run or walk and last year there were people in wheelchairs completing the course.
+It is not a race, it is all about having fun.”</p>
+      </section>
+      <section type="body" x="2779" y="3180" width="787" height="972">
+        <p>Emma said the run was made possible due to the hard work of staff and volunteers.
+“We did it in July this year compared to September as we were hoping for the good weather.
+We have volunteers. We have people who sponsor us. We have staff here today. We would like to thank everybody for their support for helping to put this event on.”
+Shelter offers specialist advice, support and guidance on all homelessness, housing, welfare benefits and debt issues.
+The event was sponsored by BRSK, Pierce Accountants and Foster With us.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_008_section_9_picture.png" width="797" height="863" alt="" x="234" y="2003" />
+        <bbox x_min="234" y_min="2003" x_max="1031" y_max="2867" />
+        <caption x="234" y="2868" width="797" height="30" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_008_section_11_picture.png" width="850" height="1057" alt="" x="3596" y="1974" />
+        <bbox x_min="3596" y_min="1974" x_max="4447" y_max="3032" />
+        <caption x="3596" y="3033" width="850" height="30" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_008_section_12_picture.png" width="785" height="1045" alt="" x="284" y="3112" />
+        <bbox x_min="284" y_min="3112" x_max="1070" y_max="4157" />
+        <caption x="284" y="4158" width="785" height="30" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_008_section_29_picture.png" width="809" height="1062" alt="" x="3596" y="3105" />
+        <bbox x_min="3596" y_min="3105" x_max="4406" y_max="4167" />
+        <caption x="3596" y="4168" width="809" height="30">ATHLETICS</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1076" y="1989" width="2539" height="881" />
+        <content_section id="2" type="body" x="1088" y="3130" width="784" height="425" />
+        <content_section id="3" type="body" x="1874" y="3131" width="424" height="135" />
+        <content_section id="4" type="body" x="1932" y="3345" width="783" height="474" />
+        <content_section id="5" type="body" x="2779" y="3180" width="787" height="972" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="234" y="2003" width="797" height="863" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_008_section_9_picture.png" />
+        <media_section id="2" type="image" x="3596" y="1974" width="850" height="1057" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_008_section_11_picture.png" />
+        <media_section id="3" type="image" x="284" y="3112" width="785" height="1045" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_008_section_12_picture.png" />
+        <media_section id="4" type="image" x="3596" y="3105" width="809" height="1062" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_008_section_29_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Charity sees the 'colour' of money at run</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

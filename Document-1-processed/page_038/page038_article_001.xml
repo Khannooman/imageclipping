@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>38</pagenumber>
+    <origin_left>210</origin_left>
+    <origin_top>636</origin_top>
+    <width>725</width>
+    <height>4846</height>
+    <fulltext>
+      <section type="title" x="223" y="1701" width="612" height="683">
+        <p>Ismael is hoping key duo stay put</p>
+      </section>
+      <section type="body" x="241" y="2501" width="694" height="2981">
+        <p>FROM BACK PAGE
+those players or putting the club in those situations where you have to chase.”
+With Brittain departing, Rovers fans have naturally questioned whether more will follow. Ismael could not rule that out until fresh terms are signed.
+“You never know what can happen. The players still have a one-year contract. As I say, we are chasing now what’s happened in the past,” he said.
+“A lot of players still have a one-year contract, and it put the club in a difficult situation. If you ask me personally, without the contract situation, I want them to stay. Callum Brittain, Sonny Tronstad, Travis, they are very important players for me and for the club.
+“But at some point, you have a situation with the contract. We are not the driver at the minute for the situation. The players are in a very good situation.
+“If you ask them if they want to stay. But if the offer is coming and it is right for the club, and we have the possibility to move on and to take someone else, we will have to do that. These are the rules in football.”
+“Sonny wants to stay at the minute. So he didn’t come to us and say, I want to leave, or something like that,” Ismael added on Tronstad specifically.
+“We know that if an offer is coming on the table with one year left, then we will have to talk. At the moment, it’s nothing. So we are working, and I’m very pleased to work with him. But it’s clear that you still have, until September 1, something around your head that might change things.”
+"They can stay if they want. But if the offer is coming and it is right for the club, and we have the possibility to move on and to take someone else, we will have to do that. These are the rules in football."
+
+"Sonny wants to stay at the minute. So he didn’t come to us and say, I want to leave, or something like that," Ismael added on Tronstad specifically.
+
+"We know that if an offer is coming on the table with one year left, then we will have to talk.
+
+"At the moment, it’s nothing. So we are working, and I’m very pleased to work with him. But it’s clear that you still have, until September 1, something around your head that might change things."</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_038_section_1_picture.png" width="671" height="784" alt="" x="210" y="636" />
+        <bbox x_min="210" y_min="636" x_max="881" y_max="1420" />
+        <caption x="210" y="1420" width="671" height="30">Rovers manager Valerian Ismael</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="223" y="1701" width="612" height="683" />
+        <content_section id="2" type="body" x="241" y="2501" width="694" height="2981" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="210" y="636" width="671" height="784" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_038_section_1_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Ismael is hoping key duo stay put</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

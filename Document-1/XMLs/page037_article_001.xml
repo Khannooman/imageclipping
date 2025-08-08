@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>37</pagenumber>
+    <origin_left>233</origin_left>
+    <origin_top>648</origin_top>
+    <width>1639</width>
+    <height>2157</height>
+    <fulltext>
+      <section type="title" x="245" y="648" width="1627" height="168">
+        <p>Mead's praise for Toone</p>
+      </section>
+      <section type="body" x="233" y="883" width="1603" height="1922">
+        <p>ENGLAND forward Beth Mead heaped praise on “unbelievable” team-mate Ella Toone after she helped propel the defending champions into the Euro 2025 quarter-finals with a goal and two assists in their 6-1 victory over Wales in St Gallen on Sunday night. Former Rovers Women star Georgia Stanway opened the scoring with a 13th-minute penalty before another ex-Ewood player, Toone, found the top corner and then turned provider for Lauren Hemp and Alessia Russo, who sent England into the break with a four-goal lead.
+
+Mead and Aggie Beever-Jones both got on the scoresheet in the second half, while Wales’ consolation came from substitute Hannah Cain. “I think she was unbelievable,” said Mead. “I think Toone is really coming into her own and sometimes in, you know, situations where you feel a little bit low, it brings you to the top of your game and I have completely felt that and done that before, been in a tough place and come back and I think you can see that she’s given that kind of aura, that type of energy and she deserves everything she’s getting right now because she has worked really hard for it.”
+
+Mead and Toone have both lost parents since England lifted their first major trophy at their home Euros in 2022. Mead’s mother, June, died from ovarian cancer in January 2023, while Toone lost her father, Nick, to prostate cancer last September. Toone pointed to the sky after scoring. Mead added: “I think we’ve both said the first game we really struggled a little bit, you know you look to the stands for your person who is standing there and they’re not there anymore. I think my mum was the first person I would look for in the stands. So I obviously understand what Ella felt in that moment. And it’s special to be able to have that moment and think about them and dedicate to them.” England bounced back from a tournament-opening defeat to France to beat the Netherlands 4-0, but still finished runners-up in Group D after France claimed top spot with a 5-2 victory over the Dutch. That means England will return to Zurich’s familiar Stadion Letzigrund on Thursday night, where they will face Sweden. “I mean, it doesn’t seem like it at the time, but (the France loss) was probably was the best thing that could have happened to us as a team,” added Mead. “I think it motivated us. We had conversations, we figured things out that we maybe needed to. And I think, you don’t win or lose a tournament in the first game. I think it’s cliche to say it, but you don’t and we’re now in a position where we’re building quite nicely and hopefully we can continue that momentum now we’re into the quarter-finals.”
+
+England boss Sarina Wiegman agreed it looked like her side were enjoying themselves, adding: “That’s what it looks like! “Really good. Six goals, I think what we wanted to do was dictate the game, and that is what we did, so that’s really good to see, and the most important thing is that we are through, and out of this very hard group.”</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="245" y="648" width="1627" height="168" />
+        <content_section id="2" type="body" x="233" y="883" width="1603" height="1922" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Mead's praise for Toone</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

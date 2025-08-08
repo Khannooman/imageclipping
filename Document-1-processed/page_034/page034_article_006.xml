@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>34</pagenumber>
+    <origin_left>3207</origin_left>
+    <origin_top>649</origin_top>
+    <width>1056</width>
+    <height>706</height>
+    <fulltext>
+      <section type="title" x="3207" y="649" width="1056" height="706">
+        <p>Are you a tradesperson looking to advertise</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3207" y="649" width="1056" height="706" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Are you a tradesperson looking to advertise</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

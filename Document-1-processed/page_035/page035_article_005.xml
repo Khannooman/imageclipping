@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>35</pagenumber>
+    <origin_left>220</origin_left>
+    <origin_top>230</origin_top>
+    <width>4180</width>
+    <height>68</height>
+    <fulltext>
+      <section type="title" x="220" y="230" width="642" height="67">
+        <p>35 / Lancashire Telegraph</p>
+      </section>
+      <section type="body" x="2069" y="237" width="577" height="61">
+        <p>lancashiretelegraph.co.uk</p>
+      </section>
+      <section type="body" x="3872" y="232" width="528" height="64">
+        <p>Tuesday July 15, 2025</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="220" y="230" width="642" height="67" />
+        <content_section id="2" type="body" x="2069" y="237" width="577" height="61" />
+        <content_section id="3" type="body" x="3872" y="232" width="528" height="64" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Branding and Date Header</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

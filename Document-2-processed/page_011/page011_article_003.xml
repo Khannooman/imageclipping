@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>11</pagenumber>
+    <origin_left>4643</origin_left>
+    <origin_top>167</origin_top>
+    <width>686</width>
+    <height>185</height>
+    <fulltext>
+      <section type="title" x="4643" y="167" width="686" height="184">
+        <p>Morning Star Wednesday August 6 2025 11</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="4643" y="167" width="686" height="184" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Morning Star Wednesday August 6 2025 11</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

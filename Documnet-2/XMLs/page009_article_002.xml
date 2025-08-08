@@ -1,0 +1,50 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>9</pagenumber>
+    <origin_left>150</origin_left>
+    <origin_top>587</origin_top>
+    <width>2600</width>
+    <height>2371</height>
+    <fulltext>
+      <section type="title" x="150" y="587" width="2599" height="2371">
+        <p>FROM HIROSHIMA STOP THE BOMBS! TO PALESTINE</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_009_section_5_picture.png" width="2599" height="2371" alt="" x="150" y="587"/>
+        <bbox x_min="150" y_min="587" x_max="2749" y_max="2958"/>
+        <caption x="150" y="2959" width="2599" height="30">Pic: Los Alamos National Laboratory/</caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="150" y="587" width="2599" height="2371"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="150" y="587" width="2599" height="2371" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_009_section_5_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>FROM HIROSHIMA STOP THE BOMBS! TO PALESTINE</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

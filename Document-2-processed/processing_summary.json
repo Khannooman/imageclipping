@@ -1,0 +1,2151 @@
+{
+  "output_directory": "Document-2-processed",
+  "total_pages": 16,
+  "total_articles": 83,
+  "articles_by_page": {
+    "14": [
+      {
+        "title": "Scottish league kick off ignored",
+        "bounding_box": {
+          "x": 3694,
+          "y": 4353,
+          "width": 1708,
+          "height": 798
+        },
+        "page_number": 14,
+        "xml_filename": "page014_article_004.xml"
+      },
+      {
+        "title": "Palestine exists — with or without PM’s ‘recognition’",
+        "bounding_box": {
+          "x": 155,
+          "y": 584,
+          "width": 3534,
+          "height": 2714
+        },
+        "page_number": 14,
+        "xml_filename": "page014_article_001.xml"
+      },
+      {
+        "title": "Renters deserve the right to buy",
+        "bounding_box": {
+          "x": 3707,
+          "y": 624,
+          "width": 1678,
+          "height": 2029
+        },
+        "page_number": 14,
+        "xml_filename": "page014_article_002.xml"
+      },
+      {
+        "title": "Billions for war, pennies for our elderly",
+        "bounding_box": {
+          "x": 3685,
+          "y": 5459,
+          "width": 1714,
+          "height": 1310
+        },
+        "page_number": 14,
+        "xml_filename": "page014_article_006.xml"
+      },
+      {
+        "title": "Branding & Masthead",
+        "bounding_box": {
+          "x": 163,
+          "y": 167,
+          "width": 5247,
+          "height": 211
+        },
+        "page_number": 14,
+        "xml_filename": "page014_article_007.xml"
+      },
+      {
+        "title": "Acknowledge Palestine as a state — now",
+        "bounding_box": {
+          "x": 166,
+          "y": 3504,
+          "width": 3515,
+          "height": 781
+        },
+        "page_number": 14,
+        "xml_filename": "page014_article_003.xml"
+      }
+    ],
+    "12": [
+      {
+        "title": "War is dull",
+        "bounding_box": {
+          "x": 164,
+          "y": 3812,
+          "width": 5245,
+          "height": 2995
+        },
+        "page_number": 12,
+        "xml_filename": "page012_article_002.xml"
+      },
+      {
+        "title": "culture / masthead",
+        "bounding_box": {
+          "x": 176,
+          "y": 165,
+          "width": 1860,
+          "height": 215
+        },
+        "page_number": 12,
+        "xml_filename": "page012_article_003.xml"
+      },
+      {
+        "title": "branding / contact",
+        "bounding_box": {
+          "x": 4784,
+          "y": 174,
+          "width": 632,
+          "height": 190
+        },
+        "page_number": 12,
+        "xml_filename": "page012_article_004.xml"
+      },
+      {
+        "title": "MIKE COWLEY relishes an exhibition that reminds us, in the teeth of establishment pushback, that lasting change always begins in workplaces, communities and the street",
+        "bounding_box": {
+          "x": 156,
+          "y": 165,
+          "width": 5277,
+          "height": 3470
+        },
+        "page_number": 12,
+        "xml_filename": "page012_article_001.xml"
+      }
+    ],
+    "15": [
+      {
+        "title": "Morning Star Branding",
+        "bounding_box": {
+          "x": 165,
+          "y": 177,
+          "width": 5226,
+          "height": 202
+        },
+        "page_number": 15,
+        "xml_filename": "page015_article_007.xml"
+      },
+      {
+        "title": "May to miss two Hull KR matches",
+        "bounding_box": {
+          "x": 4608,
+          "y": 3798,
+          "width": 783,
+          "height": 1387
+        },
+        "page_number": 15,
+        "xml_filename": "page015_article_004.xml"
+      },
+      {
+        "title": "FORMER ARSENAL PLAYER BAILED ON RAPE AND SEXUAL ASSAULT CHARGES",
+        "bounding_box": {
+          "x": 146,
+          "y": 591,
+          "width": 4403,
+          "height": 3908
+        },
+        "page_number": 15,
+        "xml_filename": "page015_article_001.xml"
+      },
+      {
+        "title": "Record number of reports of abuse revealed by charity",
+        "bounding_box": {
+          "x": 157,
+          "y": 4781,
+          "width": 4386,
+          "height": 2017
+        },
+        "page_number": 15,
+        "xml_filename": "page015_article_005.xml"
+      },
+      {
+        "title": "Ipswich beat Belle Vue in tie-breaker",
+        "bounding_box": {
+          "x": 4594,
+          "y": 2220,
+          "width": 779,
+          "height": 1551
+        },
+        "page_number": 15,
+        "xml_filename": "page015_article_003.xml"
+      },
+      {
+        "title": "Jadeja tops batting averages for India",
+        "bounding_box": {
+          "x": 4608,
+          "y": 5263,
+          "width": 792,
+          "height": 1469
+        },
+        "page_number": 15,
+        "xml_filename": "page015_article_006.xml"
+      },
+      {
+        "title": "Champions League qualifiers continue",
+        "bounding_box": {
+          "x": 4583,
+          "y": 662,
+          "width": 817,
+          "height": 1520
+        },
+        "page_number": 15,
+        "xml_filename": "page015_article_002.xml"
+      }
+    ],
+    "5": [
+      {
+        "title": "Poem on dementia crowned the winner",
+        "bounding_box": {
+          "x": 4608,
+          "y": 2585,
+          "width": 778,
+          "height": 1111
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_005.xml"
+      },
+      {
+        "title": "G Star / esday / 2025 / 5",
+        "bounding_box": {
+          "x": 4806,
+          "y": 171,
+          "width": 491,
+          "height": 190
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_010.xml"
+      },
+      {
+        "title": "Reflecting on the victims of conflict",
+        "bounding_box": {
+          "x": 4600,
+          "y": 3769,
+          "width": 778,
+          "height": 1433
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_006.xml"
+      },
+      {
+        "title": "News Branding",
+        "bounding_box": {
+          "x": 3675,
+          "y": 207,
+          "width": 484,
+          "height": 165
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_009.xml"
+      },
+      {
+        "title": "Mass job cuts on the horizon despite major fuel discovery",
+        "bounding_box": {
+          "x": 2832,
+          "y": 1758,
+          "width": 1711,
+          "height": 3764
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_002.xml"
+      },
+      {
+        "title": "Culture cuts are leaving museums ‘very vulnerable’",
+        "bounding_box": {
+          "x": 1061,
+          "y": 1787,
+          "width": 1706,
+          "height": 3593
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_001.xml"
+      },
+      {
+        "title": "Branding & Info Bar",
+        "bounding_box": {
+          "x": 163,
+          "y": 178,
+          "width": 624,
+          "height": 191
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_008.xml"
+      },
+      {
+        "title": "Alarm raised on community crisis",
+        "bounding_box": {
+          "x": 4603,
+          "y": 1750,
+          "width": 756,
+          "height": 505
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_004.xml"
+      },
+      {
+        "title": "Party marks century at cultural festival",
+        "bounding_box": {
+          "x": 4608,
+          "y": 5274,
+          "width": 761,
+          "height": 1462
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_007.xml"
+      },
+      {
+        "title": "TV host in court after rape charges emerge",
+        "bounding_box": {
+          "x": 173,
+          "y": 5713,
+          "width": 4309,
+          "height": 1084
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_003.xml"
+      }
+    ],
+    "3": [
+      {
+        "title": "JEWS RALLY AT DOWNING ST AND SAY: END GENOCIDE COMPLICITY",
+        "bounding_box": {
+          "x": 1003,
+          "y": 676,
+          "width": 4412,
+          "height": 4285
+        },
+        "page_number": 3,
+        "xml_filename": "page003_article_002.xml"
+      },
+      {
+        "title": "Forbes to stand down as MSP at next election",
+        "bounding_box": {
+          "x": 148,
+          "y": 586,
+          "width": 858,
+          "height": 4352
+        },
+        "page_number": 3,
+        "xml_filename": "page003_article_001.xml"
+      },
+      {
+        "title": "Branding and Masthead",
+        "bounding_box": {
+          "x": 163,
+          "y": 164,
+          "width": 5223,
+          "height": 208
+        },
+        "page_number": 3,
+        "xml_filename": "page003_article_005.xml"
+      },
+      {
+        "title": "Robinson held at airport on serious assault charge",
+        "bounding_box": {
+          "x": 156,
+          "y": 5135,
+          "width": 1681,
+          "height": 1668
+        },
+        "page_number": 3,
+        "xml_filename": "page003_article_003.xml"
+      },
+      {
+        "title": "‘Far to go’ as attainment gap closes",
+        "bounding_box": {
+          "x": 1897,
+          "y": 5125,
+          "width": 3530,
+          "height": 1578
+        },
+        "page_number": 3,
+        "xml_filename": "page003_article_004.xml"
+      }
+    ],
+    "2": [
+      {
+        "title": "NICK MATTHEWS & SUSAN MORON-GARCIA",
+        "bounding_box": {
+          "x": 269,
+          "y": 5378,
+          "width": 1448,
+          "height": 483
+        },
+        "page_number": 2,
+        "xml_filename": "page002_article_004.xml"
+      },
+      {
+        "title": "Remembering Hiroshima and Nagasaki",
+        "bounding_box": {
+          "x": 990,
+          "y": 5950,
+          "width": 713,
+          "height": 731
+        },
+        "page_number": 2,
+        "xml_filename": "page002_article_006.xml"
+      },
+      {
+        "title": "80 YEARS",
+        "bounding_box": {
+          "x": 244,
+          "y": 6026,
+          "width": 672,
+          "height": 732
+        },
+        "page_number": 2,
+        "xml_filename": "page002_article_005.xml"
+      },
+      {
+        "title": "Morning Star Branding & Social",
+        "bounding_box": {
+          "x": 4777,
+          "y": 173,
+          "width": 637,
+          "height": 193
+        },
+        "page_number": 2,
+        "xml_filename": "page002_article_007.xml"
+      },
+      {
+        "title": "BIG HOUSE ON THE PRAIRIE: People view Wakehurst’s American Prairie at Kew",
+        "bounding_box": {
+          "x": 1930,
+          "y": 4990,
+          "width": 3472,
+          "height": 1796
+        },
+        "page_number": 2,
+        "xml_filename": "page002_article_003.xml"
+      },
+      {
+        "title": "EMPLOYMENT Young ‘cast under bus’ as wage reform postponed",
+        "bounding_box": {
+          "x": 156,
+          "y": 166,
+          "width": 1752,
+          "height": 4917
+        },
+        "page_number": 2,
+        "xml_filename": "page002_article_001.xml"
+      },
+      {
+        "title": "Firm wins approval for rocket launch",
+        "bounding_box": {
+          "x": 1895,
+          "y": 576,
+          "width": 3516,
+          "height": 4244
+        },
+        "page_number": 2,
+        "xml_filename": "page002_article_002.xml"
+      }
+    ],
+    "11": [
+      {
+        "title": "‘To dispel the suspicion and doubt that create conflicts’",
+        "bounding_box": {
+          "x": 173,
+          "y": 545,
+          "width": 5243,
+          "height": 6270
+        },
+        "page_number": 11,
+        "xml_filename": "page011_article_001.xml"
+      },
+      {
+        "title": "morningstaronline.co.uk",
+        "bounding_box": {
+          "x": 159,
+          "y": 177,
+          "width": 630,
+          "height": 188
+        },
+        "page_number": 11,
+        "xml_filename": "page011_article_004.xml"
+      },
+      {
+        "title": "Morning Star Wednesday August 6 2025 11",
+        "bounding_box": {
+          "x": 4643,
+          "y": 167,
+          "width": 686,
+          "height": 185
+        },
+        "page_number": 11,
+        "xml_filename": "page011_article_003.xml"
+      },
+      {
+        "title": "features",
+        "bounding_box": {
+          "x": 3395,
+          "y": 173,
+          "width": 745,
+          "height": 198
+        },
+        "page_number": 11,
+        "xml_filename": "page011_article_002.xml"
+      }
+    ],
+    "9": [
+      {
+        "title": "There is strong support for an open, public debate on the alternative to this deadly war drive",
+        "bounding_box": {
+          "x": 1096,
+          "y": 5868,
+          "width": 678,
+          "height": 886
+        },
+        "page_number": 9,
+        "xml_filename": "page009_article_003.xml"
+      },
+      {
+        "title": "FROM HIROSHIMA STOP THE BOMBS! TO PALESTINE",
+        "bounding_box": {
+          "x": 150,
+          "y": 587,
+          "width": 2600,
+          "height": 2371
+        },
+        "page_number": 9,
+        "xml_filename": "page009_article_002.xml"
+      },
+      {
+        "title": "Branding and Masthead",
+        "bounding_box": {
+          "x": 164,
+          "y": 177,
+          "width": 625,
+          "height": 192
+        },
+        "page_number": 9,
+        "xml_filename": "page009_article_004.xml"
+      },
+      {
+        "title": "features",
+        "bounding_box": {
+          "x": 3395,
+          "y": 171,
+          "width": 718,
+          "height": 205
+        },
+        "page_number": 9,
+        "xml_filename": "page009_article_005.xml"
+      },
+      {
+        "title": "Morning Star branding and date",
+        "bounding_box": {
+          "x": 4671,
+          "y": 168,
+          "width": 484,
+          "height": 189
+        },
+        "page_number": 9,
+        "xml_filename": "page009_article_006.xml"
+      },
+      {
+        "title": "Hiroshima 80 years on",
+        "bounding_box": {
+          "x": 1096,
+          "y": 565,
+          "width": 4360,
+          "height": 6300
+        },
+        "page_number": 9,
+        "xml_filename": "page009_article_001.xml"
+      }
+    ],
+    "6": [
+      {
+        "title": "Negotiators try again to seal treaty on plastic pollution",
+        "bounding_box": {
+          "x": 169,
+          "y": 4856,
+          "width": 5227,
+          "height": 1939
+        },
+        "page_number": 6,
+        "xml_filename": "page006_article_003.xml"
+      },
+      {
+        "title": "Eight people missing after gang raid on orphanage",
+        "bounding_box": {
+          "x": 178,
+          "y": 163,
+          "width": 5240,
+          "height": 4457
+        },
+        "page_number": 6,
+        "xml_filename": "page006_article_001.xml"
+      },
+      {
+        "title": "Hiroshima survivors voice dismay at rising threat of nuclear attacks",
+        "bounding_box": {
+          "x": 1047,
+          "y": 661,
+          "width": 4398,
+          "height": 4038
+        },
+        "page_number": 6,
+        "xml_filename": "page006_article_002.xml"
+      }
+    ],
+    "13": [
+      {
+        "title": "The return of anti-fascism",
+        "bounding_box": {
+          "x": 402,
+          "y": 3515,
+          "width": 5021,
+          "height": 3294
+        },
+        "page_number": 13,
+        "xml_filename": "page013_article_002.xml"
+      },
+      {
+        "title": "Branding and Masthead",
+        "bounding_box": {
+          "x": 160,
+          "y": 167,
+          "width": 5207,
+          "height": 202
+        },
+        "page_number": 13,
+        "xml_filename": "page013_article_003.xml"
+      },
+      {
+        "title": "MATTHEW HAWKINS | FOLLOW THE MOVEMENT",
+        "bounding_box": {
+          "x": 166,
+          "y": 572,
+          "width": 5250,
+          "height": 2465
+        },
+        "page_number": 13,
+        "xml_filename": "page013_article_001.xml"
+      }
+    ],
+    "7": [
+      {
+        "title": "Court orders house arrest for far-right ex-president",
+        "bounding_box": {
+          "x": 4554,
+          "y": 2035,
+          "width": 878,
+          "height": 4766
+        },
+        "page_number": 7,
+        "xml_filename": "page007_article_006.xml"
+      },
+      {
+        "title": "World (Branding/Section Header)",
+        "bounding_box": {
+          "x": 3615,
+          "y": 187,
+          "width": 506,
+          "height": 184
+        },
+        "page_number": 7,
+        "xml_filename": "page007_article_008.xml"
+      },
+      {
+        "title": "NETANYAHU LOOKS SET TO ESCALATE GAZA BUTCHERY",
+        "bounding_box": {
+          "x": 1009,
+          "y": 2026,
+          "width": 3561,
+          "height": 4776
+        },
+        "page_number": 7,
+        "xml_filename": "page007_article_007.xml"
+      },
+      {
+        "title": "Yunis sets general election for February",
+        "bounding_box": {
+          "x": 185,
+          "y": 5393,
+          "width": 753,
+          "height": 1345
+        },
+        "page_number": 7,
+        "xml_filename": "page007_article_004.xml"
+      },
+      {
+        "title": "Khartoum says UAE paying mercenaries",
+        "bounding_box": {
+          "x": 190,
+          "y": 2280,
+          "width": 804,
+          "height": 1490
+        },
+        "page_number": 7,
+        "xml_filename": "page007_article_002.xml"
+      },
+      {
+        "title": "Russia ends medium-range missile moratorium",
+        "bounding_box": {
+          "x": 1039,
+          "y": 649,
+          "width": 4376,
+          "height": 1200
+        },
+        "page_number": 7,
+        "xml_filename": "page007_article_005.xml"
+      },
+      {
+        "title": "Lack of power hits banks and offices",
+        "bounding_box": {
+          "x": 202,
+          "y": 635,
+          "width": 764,
+          "height": 1546
+        },
+        "page_number": 7,
+        "xml_filename": "page007_article_001.xml"
+      },
+      {
+        "title": "Rwanda joins US deportation plans",
+        "bounding_box": {
+          "x": 175,
+          "y": 3866,
+          "width": 789,
+          "height": 1417
+        },
+        "page_number": 7,
+        "xml_filename": "page007_article_003.xml"
+      },
+      {
+        "title": "Morning Star Masthead (Branding)",
+        "bounding_box": {
+          "x": 4749,
+          "y": 172,
+          "width": 485,
+          "height": 187
+        },
+        "page_number": 7,
+        "xml_filename": "page007_article_009.xml"
+      }
+    ],
+    "8": [
+      {
+        "title": "No more Hiroshimas - stop the nuclear war drive",
+        "bounding_box": {
+          "x": 1902,
+          "y": 547,
+          "width": 3647,
+          "height": 6122
+        },
+        "page_number": 8,
+        "xml_filename": "page008_article_002.xml"
+      },
+      {
+        "title": "Take leaves out of the book of Chinese economic and social planning",
+        "bounding_box": {
+          "x": 162,
+          "y": 163,
+          "width": 1859,
+          "height": 6640
+        },
+        "page_number": 8,
+        "xml_filename": "page008_article_001.xml"
+      }
+    ],
+    "10": [
+      {
+        "title": "WEATHER OUTLOOK",
+        "bounding_box": {
+          "x": 212,
+          "y": 548,
+          "width": 1553,
+          "height": 910
+        },
+        "page_number": 10,
+        "xml_filename": "page010_article_001.xml"
+      },
+      {
+        "title": "Fighting Fund with Keith Stoddart",
+        "bounding_box": {
+          "x": 1920,
+          "y": 594,
+          "width": 3498,
+          "height": 2121
+        },
+        "page_number": 10,
+        "xml_filename": "page010_article_002.xml"
+      },
+      {
+        "title": "QUIZMASTER",
+        "bounding_box": {
+          "x": 148,
+          "y": 5019,
+          "width": 2531,
+          "height": 1217
+        },
+        "page_number": 10,
+        "xml_filename": "page010_article_006.xml"
+      },
+      {
+        "title": "Johnny’s mission to make his mark on St Helens takes an unexpected turn",
+        "bounding_box": {
+          "x": 137,
+          "y": 2859,
+          "width": 5319,
+          "height": 3947
+        },
+        "page_number": 10,
+        "xml_filename": "page010_article_005.xml"
+      },
+      {
+        "title": "CONTACT US",
+        "bounding_box": {
+          "x": 171,
+          "y": 1925,
+          "width": 1689,
+          "height": 787
+        },
+        "page_number": 10,
+        "xml_filename": "page010_article_003.xml"
+      },
+      {
+        "title": "Branding/Info Bar",
+        "bounding_box": {
+          "x": 218,
+          "y": 170,
+          "width": 5193,
+          "height": 205
+        },
+        "page_number": 10,
+        "xml_filename": "page010_article_008.xml"
+      },
+      {
+        "title": "YESTERDAY'S ANSWERS",
+        "bounding_box": {
+          "x": 179,
+          "y": 6306,
+          "width": 2492,
+          "height": 400
+        },
+        "page_number": 10,
+        "xml_filename": "page010_article_007.xml"
+      }
+    ],
+    "4": [
+      {
+        "title": "CHARTER LAUNCHED TO BOOST WELSH LANGUAGE AT WORK",
+        "bounding_box": {
+          "x": 2767,
+          "y": 599,
+          "width": 2842,
+          "height": 4956
+        },
+        "page_number": 4,
+        "xml_filename": "page004_article_002.xml"
+      },
+      {
+        "title": "‘Most paramedics won’t be offered jobs’",
+        "bounding_box": {
+          "x": 2829,
+          "y": 5727,
+          "width": 2594,
+          "height": 1078
+        },
+        "page_number": 4,
+        "xml_filename": "page004_article_003.xml"
+      },
+      {
+        "title": "Hospitality workers take a stand at historic hotel strike",
+        "bounding_box": {
+          "x": 141,
+          "y": 572,
+          "width": 2629,
+          "height": 4485
+        },
+        "page_number": 4,
+        "xml_filename": "page004_article_001.xml"
+      },
+      {
+        "title": "SERIES DEALS: work/ class/ unions/",
+        "bounding_box": {
+          "x": 229,
+          "y": 5282,
+          "width": 2404,
+          "height": 1495
+        },
+        "page_number": 4,
+        "xml_filename": "page004_article_004.xml"
+      }
+    ],
+    "16": [
+      {
+        "title": "Man United fans announce opening-day protest",
+        "bounding_box": {
+          "x": 173,
+          "y": 4687,
+          "width": 4315,
+          "height": 2127
+        },
+        "page_number": 16,
+        "xml_filename": "page016_article_003.xml"
+      },
+      {
+        "title": "Branding/Publication Info",
+        "bounding_box": {
+          "x": 4425,
+          "y": 6167,
+          "width": 1001,
+          "height": 637
+        },
+        "page_number": 16,
+        "xml_filename": "page016_article_004.xml"
+      },
+      {
+        "title": "Djokovic has pulled out of Cincinnati due to injury",
+        "bounding_box": {
+          "x": 4591,
+          "y": 1775,
+          "width": 827,
+          "height": 3313
+        },
+        "page_number": 16,
+        "xml_filename": "page016_article_002.xml"
+      },
+      {
+        "title": "BELL EYES BIG STAGE AT HOME WORLD CUP",
+        "bounding_box": {
+          "x": 80,
+          "y": 182,
+          "width": 5262,
+          "height": 4380
+        },
+        "page_number": 16,
+        "xml_filename": "page016_article_001.xml"
+      }
+    ],
+    "1": [
+      {
+        "title": "Morning Star",
+        "bounding_box": {
+          "x": 140,
+          "y": 151,
+          "width": 5268,
+          "height": 1348
+        },
+        "page_number": 1,
+        "xml_filename": "page001_article_001.xml"
+      },
+      {
+        "title": "'A GRUBBY TRADE IN HUMAN BEINGS'",
+        "bounding_box": {
+          "x": 147,
+          "y": 1384,
+          "width": 5310,
+          "height": 5468
+        },
+        "page_number": 1,
+        "xml_filename": "page001_article_002.xml"
+      }
+    ]
+  },
+  "page_directories": {
+    "14": "Document-2-processed/page_014",
+    "12": "Document-2-processed/page_012",
+    "15": "Document-2-processed/page_015",
+    "5": "Document-2-processed/page_005",
+    "3": "Document-2-processed/page_003",
+    "2": "Document-2-processed/page_002",
+    "11": "Document-2-processed/page_011",
+    "9": "Document-2-processed/page_009",
+    "6": "Document-2-processed/page_006",
+    "13": "Document-2-processed/page_013",
+    "7": "Document-2-processed/page_007",
+    "8": "Document-2-processed/page_008",
+    "10": "Document-2-processed/page_010",
+    "4": "Document-2-processed/page_004",
+    "16": "Document-2-processed/page_016",
+    "1": "Document-2-processed/page_001"
+  },
+  "cropped_articles": {
+    "14": [
+      {
+        "article_index": 1,
+        "title": "Scottish league kick off ignored",
+        "cropped_pdf_path": "Document-2-processed/page_014/article_001_Scottish_league_kick_off_ignor.pdf",
+        "xml_filename": "page014_article_004.xml",
+        "bounding_box": {
+          "x": 3694,
+          "y": 4353,
+          "width": 1708,
+          "height": 798
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Palestine exists — with or without PM’s ‘recognition’",
+        "cropped_pdf_path": "Document-2-processed/page_014/article_002_Palestine_exists_—_with_or_wit.pdf",
+        "xml_filename": "page014_article_001.xml",
+        "bounding_box": {
+          "x": 155,
+          "y": 584,
+          "width": 3534,
+          "height": 2714
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Renters deserve the right to buy",
+        "cropped_pdf_path": "Document-2-processed/page_014/article_003_Renters_deserve_the_right_to_b.pdf",
+        "xml_filename": "page014_article_002.xml",
+        "bounding_box": {
+          "x": 3707,
+          "y": 624,
+          "width": 1678,
+          "height": 2029
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Billions for war, pennies for our elderly",
+        "cropped_pdf_path": "Document-2-processed/page_014/article_004_Billions_for_war,_pennies_for_.pdf",
+        "xml_filename": "page014_article_006.xml",
+        "bounding_box": {
+          "x": 3685,
+          "y": 5459,
+          "width": 1714,
+          "height": 1310
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Branding & Masthead",
+        "cropped_pdf_path": "Document-2-processed/page_014/article_005_Branding_&_Masthead.pdf",
+        "xml_filename": "page014_article_007.xml",
+        "bounding_box": {
+          "x": 163,
+          "y": 167,
+          "width": 5247,
+          "height": 211
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "Acknowledge Palestine as a state — now",
+        "cropped_pdf_path": "Document-2-processed/page_014/article_006_Acknowledge_Palestine_as_a_sta.pdf",
+        "xml_filename": "page014_article_003.xml",
+        "bounding_box": {
+          "x": 166,
+          "y": 3504,
+          "width": 3515,
+          "height": 781
+        }
+      }
+    ],
+    "12": [
+      {
+        "article_index": 1,
+        "title": "War is dull",
+        "cropped_pdf_path": "Document-2-processed/page_012/article_001_War_is_dull.pdf",
+        "xml_filename": "page012_article_002.xml",
+        "bounding_box": {
+          "x": 164,
+          "y": 3812,
+          "width": 5245,
+          "height": 2995
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "culture / masthead",
+        "cropped_pdf_path": "Document-2-processed/page_012/article_002_culture___masthead.pdf",
+        "xml_filename": "page012_article_003.xml",
+        "bounding_box": {
+          "x": 176,
+          "y": 165,
+          "width": 1860,
+          "height": 215
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "branding / contact",
+        "cropped_pdf_path": "Document-2-processed/page_012/article_003_branding___contact.pdf",
+        "xml_filename": "page012_article_004.xml",
+        "bounding_box": {
+          "x": 4784,
+          "y": 174,
+          "width": 632,
+          "height": 190
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "MIKE COWLEY relishes an exhibition that reminds us, in the teeth of establishment pushback, that lasting change always begins in workplaces, communities and the street",
+        "cropped_pdf_path": "Document-2-processed/page_012/article_004_MIKE_COWLEY_relishes_an_exhibi.pdf",
+        "xml_filename": "page012_article_001.xml",
+        "bounding_box": {
+          "x": 156,
+          "y": 165,
+          "width": 5277,
+          "height": 3470
+        }
+      }
+    ],
+    "15": [
+      {
+        "article_index": 1,
+        "title": "Morning Star Branding",
+        "cropped_pdf_path": "Document-2-processed/page_015/article_001_Morning_Star_Branding.pdf",
+        "xml_filename": "page015_article_007.xml",
+        "bounding_box": {
+          "x": 165,
+          "y": 177,
+          "width": 5226,
+          "height": 202
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "May to miss two Hull KR matches",
+        "cropped_pdf_path": "Document-2-processed/page_015/article_002_May_to_miss_two_Hull_KR_matche.pdf",
+        "xml_filename": "page015_article_004.xml",
+        "bounding_box": {
+          "x": 4608,
+          "y": 3798,
+          "width": 783,
+          "height": 1387
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "FORMER ARSENAL PLAYER BAILED ON RAPE AND SEXUAL ASSAULT CHARGES",
+        "cropped_pdf_path": "Document-2-processed/page_015/article_003_FORMER_ARSENAL_PLAYER_BAILED_O.pdf",
+        "xml_filename": "page015_article_001.xml",
+        "bounding_box": {
+          "x": 146,
+          "y": 591,
+          "width": 4403,
+          "height": 3908
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Record number of reports of abuse revealed by charity",
+        "cropped_pdf_path": "Document-2-processed/page_015/article_004_Record_number_of_reports_of_ab.pdf",
+        "xml_filename": "page015_article_005.xml",
+        "bounding_box": {
+          "x": 157,
+          "y": 4781,
+          "width": 4386,
+          "height": 2017
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Ipswich beat Belle Vue in tie-breaker",
+        "cropped_pdf_path": "Document-2-processed/page_015/article_005_Ipswich_beat_Belle_Vue_in_tie-.pdf",
+        "xml_filename": "page015_article_003.xml",
+        "bounding_box": {
+          "x": 4594,
+          "y": 2220,
+          "width": 779,
+          "height": 1551
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "Jadeja tops batting averages for India",
+        "cropped_pdf_path": "Document-2-processed/page_015/article_006_Jadeja_tops_batting_averages_f.pdf",
+        "xml_filename": "page015_article_006.xml",
+        "bounding_box": {
+          "x": 4608,
+          "y": 5263,
+          "width": 792,
+          "height": 1469
+        }
+      },
+      {
+        "article_index": 7,
+        "title": "Champions League qualifiers continue",
+        "cropped_pdf_path": "Document-2-processed/page_015/article_007_Champions_League_qualifiers_co.pdf",
+        "xml_filename": "page015_article_002.xml",
+        "bounding_box": {
+          "x": 4583,
+          "y": 662,
+          "width": 817,
+          "height": 1520
+        }
+      }
+    ],
+    "5": [
+      {
+        "article_index": 1,
+        "title": "Poem on dementia crowned the winner",
+        "cropped_pdf_path": "Document-2-processed/page_005/article_001_Poem_on_dementia_crowned_the_w.pdf",
+        "xml_filename": "page005_article_005.xml",
+        "bounding_box": {
+          "x": 4608,
+          "y": 2585,
+          "width": 778,
+          "height": 1111
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "G Star / esday / 2025 / 5",
+        "cropped_pdf_path": "Document-2-processed/page_005/article_002_G_Star___esday___2025___5.pdf",
+        "xml_filename": "page005_article_010.xml",
+        "bounding_box": {
+          "x": 4806,
+          "y": 171,
+          "width": 491,
+          "height": 190
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Reflecting on the victims of conflict",
+        "cropped_pdf_path": "Document-2-processed/page_005/article_003_Reflecting_on_the_victims_of_c.pdf",
+        "xml_filename": "page005_article_006.xml",
+        "bounding_box": {
+          "x": 4600,
+          "y": 3769,
+          "width": 778,
+          "height": 1433
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "News Branding",
+        "cropped_pdf_path": "Document-2-processed/page_005/article_004_News_Branding.pdf",
+        "xml_filename": "page005_article_009.xml",
+        "bounding_box": {
+          "x": 3675,
+          "y": 207,
+          "width": 484,
+          "height": 165
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Mass job cuts on the horizon despite major fuel discovery",
+        "cropped_pdf_path": "Document-2-processed/page_005/article_005_Mass_job_cuts_on_the_horizon_d.pdf",
+        "xml_filename": "page005_article_002.xml",
+        "bounding_box": {
+          "x": 2832,
+          "y": 1758,
+          "width": 1711,
+          "height": 3764
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "Culture cuts are leaving museums ‘very vulnerable’",
+        "cropped_pdf_path": "Document-2-processed/page_005/article_006_Culture_cuts_are_leaving_museu.pdf",
+        "xml_filename": "page005_article_001.xml",
+        "bounding_box": {
+          "x": 1061,
+          "y": 1787,
+          "width": 1706,
+          "height": 3593
+        }
+      },
+      {
+        "article_index": 7,
+        "title": "Branding & Info Bar",
+        "cropped_pdf_path": "Document-2-processed/page_005/article_007_Branding_&_Info_Bar.pdf",
+        "xml_filename": "page005_article_008.xml",
+        "bounding_box": {
+          "x": 163,
+          "y": 178,
+          "width": 624,
+          "height": 191
+        }
+      },
+      {
+        "article_index": 8,
+        "title": "Alarm raised on community crisis",
+        "cropped_pdf_path": "Document-2-processed/page_005/article_008_Alarm_raised_on_community_cris.pdf",
+        "xml_filename": "page005_article_004.xml",
+        "bounding_box": {
+          "x": 4603,
+          "y": 1750,
+          "width": 756,
+          "height": 505
+        }
+      },
+      {
+        "article_index": 9,
+        "title": "Party marks century at cultural festival",
+        "cropped_pdf_path": "Document-2-processed/page_005/article_009_Party_marks_century_at_cultura.pdf",
+        "xml_filename": "page005_article_007.xml",
+        "bounding_box": {
+          "x": 4608,
+          "y": 5274,
+          "width": 761,
+          "height": 1462
+        }
+      },
+      {
+        "article_index": 10,
+        "title": "TV host in court after rape charges emerge",
+        "cropped_pdf_path": "Document-2-processed/page_005/article_010_TV_host_in_court_after_rape_ch.pdf",
+        "xml_filename": "page005_article_003.xml",
+        "bounding_box": {
+          "x": 173,
+          "y": 5713,
+          "width": 4309,
+          "height": 1084
+        }
+      }
+    ],
+    "3": [
+      {
+        "article_index": 1,
+        "title": "JEWS RALLY AT DOWNING ST AND SAY: END GENOCIDE COMPLICITY",
+        "cropped_pdf_path": "Document-2-processed/page_003/article_001_JEWS_RALLY_AT_DOWNING_ST_AND_S.pdf",
+        "xml_filename": "page003_article_002.xml",
+        "bounding_box": {
+          "x": 1003,
+          "y": 676,
+          "width": 4412,
+          "height": 4285
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Forbes to stand down as MSP at next election",
+        "cropped_pdf_path": "Document-2-processed/page_003/article_002_Forbes_to_stand_down_as_MSP_at.pdf",
+        "xml_filename": "page003_article_001.xml",
+        "bounding_box": {
+          "x": 148,
+          "y": 586,
+          "width": 858,
+          "height": 4352
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Branding and Masthead",
+        "cropped_pdf_path": "Document-2-processed/page_003/article_003_Branding_and_Masthead.pdf",
+        "xml_filename": "page003_article_005.xml",
+        "bounding_box": {
+          "x": 163,
+          "y": 164,
+          "width": 5223,
+          "height": 208
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Robinson held at airport on serious assault charge",
+        "cropped_pdf_path": "Document-2-processed/page_003/article_004_Robinson_held_at_airport_on_se.pdf",
+        "xml_filename": "page003_article_003.xml",
+        "bounding_box": {
+          "x": 156,
+          "y": 5135,
+          "width": 1681,
+          "height": 1668
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "‘Far to go’ as attainment gap closes",
+        "cropped_pdf_path": "Document-2-processed/page_003/article_005_‘Far_to_go’_as_attainment_gap_.pdf",
+        "xml_filename": "page003_article_004.xml",
+        "bounding_box": {
+          "x": 1897,
+          "y": 5125,
+          "width": 3530,
+          "height": 1578
+        }
+      }
+    ],
+    "2": [
+      {
+        "article_index": 1,
+        "title": "NICK MATTHEWS & SUSAN MORON-GARCIA",
+        "cropped_pdf_path": "Document-2-processed/page_002/article_001_NICK_MATTHEWS_&_SUSAN_MORON-GA.pdf",
+        "xml_filename": "page002_article_004.xml",
+        "bounding_box": {
+          "x": 269,
+          "y": 5378,
+          "width": 1448,
+          "height": 483
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Remembering Hiroshima and Nagasaki",
+        "cropped_pdf_path": "Document-2-processed/page_002/article_002_Remembering_Hiroshima_and_Naga.pdf",
+        "xml_filename": "page002_article_006.xml",
+        "bounding_box": {
+          "x": 990,
+          "y": 5950,
+          "width": 713,
+          "height": 731
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "80 YEARS",
+        "cropped_pdf_path": "Document-2-processed/page_002/article_003_80_YEARS.pdf",
+        "xml_filename": "page002_article_005.xml",
+        "bounding_box": {
+          "x": 244,
+          "y": 6026,
+          "width": 672,
+          "height": 732
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Morning Star Branding & Social",
+        "cropped_pdf_path": "Document-2-processed/page_002/article_004_Morning_Star_Branding_&_Social.pdf",
+        "xml_filename": "page002_article_007.xml",
+        "bounding_box": {
+          "x": 4777,
+          "y": 173,
+          "width": 637,
+          "height": 193
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "BIG HOUSE ON THE PRAIRIE: People view Wakehurst’s American Prairie at Kew",
+        "cropped_pdf_path": "Document-2-processed/page_002/article_005_BIG_HOUSE_ON_THE_PRAIRIE:_Peop.pdf",
+        "xml_filename": "page002_article_003.xml",
+        "bounding_box": {
+          "x": 1930,
+          "y": 4990,
+          "width": 3472,
+          "height": 1796
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "EMPLOYMENT Young ‘cast under bus’ as wage reform postponed",
+        "cropped_pdf_path": "Document-2-processed/page_002/article_006_EMPLOYMENT_Young_‘cast_under_b.pdf",
+        "xml_filename": "page002_article_001.xml",
+        "bounding_box": {
+          "x": 156,
+          "y": 166,
+          "width": 1752,
+          "height": 4917
+        }
+      },
+      {
+        "article_index": 7,
+        "title": "Firm wins approval for rocket launch",
+        "cropped_pdf_path": "Document-2-processed/page_002/article_007_Firm_wins_approval_for_rocket_.pdf",
+        "xml_filename": "page002_article_002.xml",
+        "bounding_box": {
+          "x": 1895,
+          "y": 576,
+          "width": 3516,
+          "height": 4244
+        }
+      }
+    ],
+    "11": [
+      {
+        "article_index": 1,
+        "title": "‘To dispel the suspicion and doubt that create conflicts’",
+        "cropped_pdf_path": "Document-2-processed/page_011/article_001_‘To_dispel_the_suspicion_and_d.pdf",
+        "xml_filename": "page011_article_001.xml",
+        "bounding_box": {
+          "x": 173,
+          "y": 545,
+          "width": 5243,
+          "height": 6270
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "morningstaronline.co.uk",
+        "cropped_pdf_path": "Document-2-processed/page_011/article_002_morningstaronline.co.uk.pdf",
+        "xml_filename": "page011_article_004.xml",
+        "bounding_box": {
+          "x": 159,
+          "y": 177,
+          "width": 630,
+          "height": 188
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Morning Star Wednesday August 6 2025 11",
+        "cropped_pdf_path": "Document-2-processed/page_011/article_003_Morning_Star_Wednesday_August_.pdf",
+        "xml_filename": "page011_article_003.xml",
+        "bounding_box": {
+          "x": 4643,
+          "y": 167,
+          "width": 686,
+          "height": 185
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "features",
+        "cropped_pdf_path": "Document-2-processed/page_011/article_004_features.pdf",
+        "xml_filename": "page011_article_002.xml",
+        "bounding_box": {
+          "x": 3395,
+          "y": 173,
+          "width": 745,
+          "height": 198
+        }
+      }
+    ],
+    "9": [
+      {
+        "article_index": 1,
+        "title": "There is strong support for an open, public debate on the alternative to this deadly war drive",
+        "cropped_pdf_path": "Document-2-processed/page_009/article_001_There_is_strong_support_for_an.pdf",
+        "xml_filename": "page009_article_003.xml",
+        "bounding_box": {
+          "x": 1096,
+          "y": 5868,
+          "width": 678,
+          "height": 886
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "FROM HIROSHIMA STOP THE BOMBS! TO PALESTINE",
+        "cropped_pdf_path": "Document-2-processed/page_009/article_002_FROM_HIROSHIMA_STOP_THE_BOMBS!.pdf",
+        "xml_filename": "page009_article_002.xml",
+        "bounding_box": {
+          "x": 150,
+          "y": 587,
+          "width": 2600,
+          "height": 2371
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Branding and Masthead",
+        "cropped_pdf_path": "Document-2-processed/page_009/article_003_Branding_and_Masthead.pdf",
+        "xml_filename": "page009_article_004.xml",
+        "bounding_box": {
+          "x": 164,
+          "y": 177,
+          "width": 625,
+          "height": 192
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "features",
+        "cropped_pdf_path": "Document-2-processed/page_009/article_004_features.pdf",
+        "xml_filename": "page009_article_005.xml",
+        "bounding_box": {
+          "x": 3395,
+          "y": 171,
+          "width": 718,
+          "height": 205
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Morning Star branding and date",
+        "cropped_pdf_path": "Document-2-processed/page_009/article_005_Morning_Star_branding_and_date.pdf",
+        "xml_filename": "page009_article_006.xml",
+        "bounding_box": {
+          "x": 4671,
+          "y": 168,
+          "width": 484,
+          "height": 189
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "Hiroshima 80 years on",
+        "cropped_pdf_path": "Document-2-processed/page_009/article_006_Hiroshima_80_years_on.pdf",
+        "xml_filename": "page009_article_001.xml",
+        "bounding_box": {
+          "x": 1096,
+          "y": 565,
+          "width": 4360,
+          "height": 6300
+        }
+      }
+    ],
+    "6": [
+      {
+        "article_index": 1,
+        "title": "Negotiators try again to seal treaty on plastic pollution",
+        "cropped_pdf_path": "Document-2-processed/page_006/article_001_Negotiators_try_again_to_seal_.pdf",
+        "xml_filename": "page006_article_003.xml",
+        "bounding_box": {
+          "x": 169,
+          "y": 4856,
+          "width": 5227,
+          "height": 1939
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Eight people missing after gang raid on orphanage",
+        "cropped_pdf_path": "Document-2-processed/page_006/article_002_Eight_people_missing_after_gan.pdf",
+        "xml_filename": "page006_article_001.xml",
+        "bounding_box": {
+          "x": 178,
+          "y": 163,
+          "width": 5240,
+          "height": 4457
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Hiroshima survivors voice dismay at rising threat of nuclear attacks",
+        "cropped_pdf_path": "Document-2-processed/page_006/article_003_Hiroshima_survivors_voice_dism.pdf",
+        "xml_filename": "page006_article_002.xml",
+        "bounding_box": {
+          "x": 1047,
+          "y": 661,
+          "width": 4398,
+          "height": 4038
+        }
+      }
+    ],
+    "13": [
+      {
+        "article_index": 1,
+        "title": "The return of anti-fascism",
+        "cropped_pdf_path": "Document-2-processed/page_013/article_001_The_return_of_anti-fascism.pdf",
+        "xml_filename": "page013_article_002.xml",
+        "bounding_box": {
+          "x": 402,
+          "y": 3515,
+          "width": 5021,
+          "height": 3294
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Branding and Masthead",
+        "cropped_pdf_path": "Document-2-processed/page_013/article_002_Branding_and_Masthead.pdf",
+        "xml_filename": "page013_article_003.xml",
+        "bounding_box": {
+          "x": 160,
+          "y": 167,
+          "width": 5207,
+          "height": 202
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "MATTHEW HAWKINS | FOLLOW THE MOVEMENT",
+        "cropped_pdf_path": "Document-2-processed/page_013/article_003_MATTHEW_HAWKINS_|_FOLLOW_THE_M.pdf",
+        "xml_filename": "page013_article_001.xml",
+        "bounding_box": {
+          "x": 166,
+          "y": 572,
+          "width": 5250,
+          "height": 2465
+        }
+      }
+    ],
+    "7": [
+      {
+        "article_index": 1,
+        "title": "Court orders house arrest for far-right ex-president",
+        "cropped_pdf_path": "Document-2-processed/page_007/article_001_Court_orders_house_arrest_for_.pdf",
+        "xml_filename": "page007_article_006.xml",
+        "bounding_box": {
+          "x": 4554,
+          "y": 2035,
+          "width": 878,
+          "height": 4766
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "World (Branding/Section Header)",
+        "cropped_pdf_path": "Document-2-processed/page_007/article_002_World_(Branding_Section_Header.pdf",
+        "xml_filename": "page007_article_008.xml",
+        "bounding_box": {
+          "x": 3615,
+          "y": 187,
+          "width": 506,
+          "height": 184
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "NETANYAHU LOOKS SET TO ESCALATE GAZA BUTCHERY",
+        "cropped_pdf_path": "Document-2-processed/page_007/article_003_NETANYAHU_LOOKS_SET_TO_ESCALAT.pdf",
+        "xml_filename": "page007_article_007.xml",
+        "bounding_box": {
+          "x": 1009,
+          "y": 2026,
+          "width": 3561,
+          "height": 4776
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Yunis sets general election for February",
+        "cropped_pdf_path": "Document-2-processed/page_007/article_004_Yunis_sets_general_election_fo.pdf",
+        "xml_filename": "page007_article_004.xml",
+        "bounding_box": {
+          "x": 185,
+          "y": 5393,
+          "width": 753,
+          "height": 1345
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Khartoum says UAE paying mercenaries",
+        "cropped_pdf_path": "Document-2-processed/page_007/article_005_Khartoum_says_UAE_paying_merce.pdf",
+        "xml_filename": "page007_article_002.xml",
+        "bounding_box": {
+          "x": 190,
+          "y": 2280,
+          "width": 804,
+          "height": 1490
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "Russia ends medium-range missile moratorium",
+        "cropped_pdf_path": "Document-2-processed/page_007/article_006_Russia_ends_medium-range_missi.pdf",
+        "xml_filename": "page007_article_005.xml",
+        "bounding_box": {
+          "x": 1039,
+          "y": 649,
+          "width": 4376,
+          "height": 1200
+        }
+      },
+      {
+        "article_index": 7,
+        "title": "Lack of power hits banks and offices",
+        "cropped_pdf_path": "Document-2-processed/page_007/article_007_Lack_of_power_hits_banks_and_o.pdf",
+        "xml_filename": "page007_article_001.xml",
+        "bounding_box": {
+          "x": 202,
+          "y": 635,
+          "width": 764,
+          "height": 1546
+        }
+      },
+      {
+        "article_index": 8,
+        "title": "Rwanda joins US deportation plans",
+        "cropped_pdf_path": "Document-2-processed/page_007/article_008_Rwanda_joins_US_deportation_pl.pdf",
+        "xml_filename": "page007_article_003.xml",
+        "bounding_box": {
+          "x": 175,
+          "y": 3866,
+          "width": 789,
+          "height": 1417
+        }
+      },
+      {
+        "article_index": 9,
+        "title": "Morning Star Masthead (Branding)",
+        "cropped_pdf_path": "Document-2-processed/page_007/article_009_Morning_Star_Masthead_(Brandin.pdf",
+        "xml_filename": "page007_article_009.xml",
+        "bounding_box": {
+          "x": 4749,
+          "y": 172,
+          "width": 485,
+          "height": 187
+        }
+      }
+    ],
+    "8": [
+      {
+        "article_index": 1,
+        "title": "No more Hiroshimas - stop the nuclear war drive",
+        "cropped_pdf_path": "Document-2-processed/page_008/article_001_No_more_Hiroshimas_-_stop_the_.pdf",
+        "xml_filename": "page008_article_002.xml",
+        "bounding_box": {
+          "x": 1902,
+          "y": 547,
+          "width": 3647,
+          "height": 6122
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Take leaves out of the book of Chinese economic and social planning",
+        "cropped_pdf_path": "Document-2-processed/page_008/article_002_Take_leaves_out_of_the_book_of.pdf",
+        "xml_filename": "page008_article_001.xml",
+        "bounding_box": {
+          "x": 162,
+          "y": 163,
+          "width": 1859,
+          "height": 6640
+        }
+      }
+    ],
+    "10": [
+      {
+        "article_index": 1,
+        "title": "WEATHER OUTLOOK",
+        "cropped_pdf_path": "Document-2-processed/page_010/article_001_WEATHER_OUTLOOK.pdf",
+        "xml_filename": "page010_article_001.xml",
+        "bounding_box": {
+          "x": 212,
+          "y": 548,
+          "width": 1553,
+          "height": 910
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Fighting Fund with Keith Stoddart",
+        "cropped_pdf_path": "Document-2-processed/page_010/article_002_Fighting_Fund_with_Keith_Stodd.pdf",
+        "xml_filename": "page010_article_002.xml",
+        "bounding_box": {
+          "x": 1920,
+          "y": 594,
+          "width": 3498,
+          "height": 2121
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "QUIZMASTER",
+        "cropped_pdf_path": "Document-2-processed/page_010/article_003_QUIZMASTER.pdf",
+        "xml_filename": "page010_article_006.xml",
+        "bounding_box": {
+          "x": 148,
+          "y": 5019,
+          "width": 2531,
+          "height": 1217
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Johnny’s mission to make his mark on St Helens takes an unexpected turn",
+        "cropped_pdf_path": "Document-2-processed/page_010/article_004_Johnny’s_mission_to_make_his_m.pdf",
+        "xml_filename": "page010_article_005.xml",
+        "bounding_box": {
+          "x": 137,
+          "y": 2859,
+          "width": 5319,
+          "height": 3947
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "CONTACT US",
+        "cropped_pdf_path": "Document-2-processed/page_010/article_005_CONTACT_US.pdf",
+        "xml_filename": "page010_article_003.xml",
+        "bounding_box": {
+          "x": 171,
+          "y": 1925,
+          "width": 1689,
+          "height": 787
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "Branding/Info Bar",
+        "cropped_pdf_path": "Document-2-processed/page_010/article_006_Branding_Info_Bar.pdf",
+        "xml_filename": "page010_article_008.xml",
+        "bounding_box": {
+          "x": 218,
+          "y": 170,
+          "width": 5193,
+          "height": 205
+        }
+      },
+      {
+        "article_index": 7,
+        "title": "YESTERDAY'S ANSWERS",
+        "cropped_pdf_path": "Document-2-processed/page_010/article_007_YESTERDAY'S_ANSWERS.pdf",
+        "xml_filename": "page010_article_007.xml",
+        "bounding_box": {
+          "x": 179,
+          "y": 6306,
+          "width": 2492,
+          "height": 400
+        }
+      }
+    ],
+    "4": [
+      {
+        "article_index": 1,
+        "title": "CHARTER LAUNCHED TO BOOST WELSH LANGUAGE AT WORK",
+        "cropped_pdf_path": "Document-2-processed/page_004/article_001_CHARTER_LAUNCHED_TO_BOOST_WELS.pdf",
+        "xml_filename": "page004_article_002.xml",
+        "bounding_box": {
+          "x": 2767,
+          "y": 599,
+          "width": 2842,
+          "height": 4956
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "‘Most paramedics won’t be offered jobs’",
+        "cropped_pdf_path": "Document-2-processed/page_004/article_002_‘Most_paramedics_won’t_be_offe.pdf",
+        "xml_filename": "page004_article_003.xml",
+        "bounding_box": {
+          "x": 2829,
+          "y": 5727,
+          "width": 2594,
+          "height": 1078
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Hospitality workers take a stand at historic hotel strike",
+        "cropped_pdf_path": "Document-2-processed/page_004/article_003_Hospitality_workers_take_a_sta.pdf",
+        "xml_filename": "page004_article_001.xml",
+        "bounding_box": {
+          "x": 141,
+          "y": 572,
+          "width": 2629,
+          "height": 4485
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "SERIES DEALS: work/ class/ unions/",
+        "cropped_pdf_path": "Document-2-processed/page_004/article_004_SERIES_DEALS:_work__class__uni.pdf",
+        "xml_filename": "page004_article_004.xml",
+        "bounding_box": {
+          "x": 229,
+          "y": 5282,
+          "width": 2404,
+          "height": 1495
+        }
+      }
+    ],
+    "16": [
+      {
+        "article_index": 1,
+        "title": "Man United fans announce opening-day protest",
+        "cropped_pdf_path": "Document-2-processed/page_016/article_001_Man_United_fans_announce_openi.pdf",
+        "xml_filename": "page016_article_003.xml",
+        "bounding_box": {
+          "x": 173,
+          "y": 4687,
+          "width": 4315,
+          "height": 2127
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Branding/Publication Info",
+        "cropped_pdf_path": "Document-2-processed/page_016/article_002_Branding_Publication_Info.pdf",
+        "xml_filename": "page016_article_004.xml",
+        "bounding_box": {
+          "x": 4425,
+          "y": 6167,
+          "width": 1001,
+          "height": 637
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Djokovic has pulled out of Cincinnati due to injury",
+        "cropped_pdf_path": "Document-2-processed/page_016/article_003_Djokovic_has_pulled_out_of_Cin.pdf",
+        "xml_filename": "page016_article_002.xml",
+        "bounding_box": {
+          "x": 4591,
+          "y": 1775,
+          "width": 827,
+          "height": 3313
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "BELL EYES BIG STAGE AT HOME WORLD CUP",
+        "cropped_pdf_path": "Document-2-processed/page_016/article_004_BELL_EYES_BIG_STAGE_AT_HOME_WO.pdf",
+        "xml_filename": "page016_article_001.xml",
+        "bounding_box": {
+          "x": 80,
+          "y": 182,
+          "width": 5262,
+          "height": 4380
+        }
+      }
+    ],
+    "1": [
+      {
+        "article_index": 1,
+        "title": "Morning Star",
+        "cropped_pdf_path": "Document-2-processed/page_001/article_001_Morning_Star.pdf",
+        "xml_filename": "page001_article_001.xml",
+        "bounding_box": {
+          "x": 140,
+          "y": 151,
+          "width": 5268,
+          "height": 1348
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "'A GRUBBY TRADE IN HUMAN BEINGS'",
+        "cropped_pdf_path": "Document-2-processed/page_001/article_002_'A_GRUBBY_TRADE_IN_HUMAN_BEING.pdf",
+        "xml_filename": "page001_article_002.xml",
+        "bounding_box": {
+          "x": 147,
+          "y": 1384,
+          "width": 5310,
+          "height": 5468
+        }
+      }
+    ]
+  },
+  "copied_xml_files": {
+    "14": [
+      "page014_article_004.xml",
+      "page014_article_001.xml",
+      "page014_article_002.xml",
+      "page014_article_006.xml",
+      "page014_article_007.xml",
+      "page014_article_003.xml"
+    ],
+    "12": [
+      "page012_article_002.xml",
+      "page012_article_003.xml",
+      "page012_article_004.xml",
+      "page012_article_001.xml"
+    ],
+    "15": [
+      "page015_article_007.xml",
+      "page015_article_004.xml",
+      "page015_article_001.xml",
+      "page015_article_005.xml",
+      "page015_article_003.xml",
+      "page015_article_006.xml",
+      "page015_article_002.xml"
+    ],
+    "5": [
+      "page005_article_005.xml",
+      "page005_article_010.xml",
+      "page005_article_006.xml",
+      "page005_article_009.xml",
+      "page005_article_002.xml",
+      "page005_article_001.xml",
+      "page005_article_008.xml",
+      "page005_article_004.xml",
+      "page005_article_007.xml",
+      "page005_article_003.xml"
+    ],
+    "3": [
+      "page003_article_002.xml",
+      "page003_article_001.xml",
+      "page003_article_005.xml",
+      "page003_article_003.xml",
+      "page003_article_004.xml"
+    ],
+    "2": [
+      "page002_article_004.xml",
+      "page002_article_006.xml",
+      "page002_article_005.xml",
+      "page002_article_007.xml",
+      "page002_article_003.xml",
+      "page002_article_001.xml",
+      "page002_article_002.xml"
+    ],
+    "11": [
+      "page011_article_001.xml",
+      "page011_article_004.xml",
+      "page011_article_003.xml",
+      "page011_article_002.xml"
+    ],
+    "9": [
+      "page009_article_003.xml",
+      "page009_article_002.xml",
+      "page009_article_004.xml",
+      "page009_article_005.xml",
+      "page009_article_006.xml",
+      "page009_article_001.xml"
+    ],
+    "6": [
+      "page006_article_003.xml",
+      "page006_article_001.xml",
+      "page006_article_002.xml"
+    ],
+    "13": [
+      "page013_article_002.xml",
+      "page013_article_003.xml",
+      "page013_article_001.xml"
+    ],
+    "7": [
+      "page007_article_006.xml",
+      "page007_article_008.xml",
+      "page007_article_007.xml",
+      "page007_article_004.xml",
+      "page007_article_002.xml",
+      "page007_article_005.xml",
+      "page007_article_001.xml",
+      "page007_article_003.xml",
+      "page007_article_009.xml"
+    ],
+    "8": [
+      "page008_article_002.xml",
+      "page008_article_001.xml"
+    ],
+    "10": [
+      "page010_article_001.xml",
+      "page010_article_002.xml",
+      "page010_article_006.xml",
+      "page010_article_005.xml",
+      "page010_article_003.xml",
+      "page010_article_008.xml",
+      "page010_article_007.xml"
+    ],
+    "4": [
+      "page004_article_002.xml",
+      "page004_article_003.xml",
+      "page004_article_001.xml",
+      "page004_article_004.xml"
+    ],
+    "16": [
+      "page016_article_003.xml",
+      "page016_article_004.xml",
+      "page016_article_002.xml",
+      "page016_article_001.xml"
+    ],
+    "1": [
+      "page001_article_001.xml",
+      "page001_article_002.xml"
+    ]
+  },
+  "processing_results": {
+    "cropping_success": true,
+    "copy_success": true,
+    "cropping_errors": [],
+    "copy_errors": []
+  },
+  "structure": {
+    "main_directory": "Document-2-processed",
+    "page_directories": [
+      "page_001",
+      "page_002",
+      "page_003",
+      "page_004",
+      "page_005",
+      "page_006",
+      "page_007",
+      "page_008",
+      "page_009",
+      "page_010",
+      "page_011",
+      "page_012",
+      "page_013",
+      "page_014",
+      "page_015",
+      "page_016"
+    ],
+    "labeled_pdf": "labeled_document.pdf",
+    "summary_report": "processing_summary.json"
+  },
+  "file_formats": {
+    "cropped_articles": "PDF",
+    "labeled_document": "PDF",
+    "xml_files": "XML"
+  }
+}

@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>16</pagenumber>
+    <origin_left>201</origin_left>
+    <origin_top>2726</origin_top>
+    <width>3343</width>
+    <height>139</height>
+    <fulltext>
+      <section type="body" x="201" y="2726" width="3343" height="139">
+        <p>Wanna! manual</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_016_section_13_picture.png" width="3343" height="139" alt="" x="201" y="2726" />
+        <bbox x_min="201" y_min="2726" x_max="3544" y_max="2865" />
+        <caption x="201" y="2865" width="3343" height="0" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="body" x="201" y="2726" width="3343" height="139" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="201" y="2726" width="3343" height="139" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_016_section_13_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Advertisement or Banner</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

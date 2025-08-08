@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>13</pagenumber>
+    <origin_left>160</origin_left>
+    <origin_top>167</origin_top>
+    <width>5207</width>
+    <height>202</height>
+    <fulltext>
+      <section type="body" x="160" y="180" width="627" height="189">
+        <p>morningstaronline.co.uk
+morningstaronline
+@m_star_online</p>
+      </section>
+      <section type="body" x="3449" y="176" width="707" height="189">
+        <p>culture</p>
+      </section>
+      <section type="body" x="4562" y="167" width="805" height="189">
+        <p>Morning Star
+Wednesday
+August 6 2025
+13</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_013_section_1_picture.png" width="627" height="189" alt="" x="160" y="180" />
+        <bbox x_min="160" y_min="180" x_max="787" y_max="368" />
+        <caption x="160" y="369" width="627" height="30" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_013_section_3_picture.png" width="805" height="189" alt="" x="4562" y="167" />
+        <bbox x_min="4562" y_min="167" x_max="5367" y_max="355" />
+        <caption x="4562" y="356" width="805" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="body" x="160" y="180" width="627" height="189" />
+        <content_section id="2" type="body" x="3449" y="176" width="707" height="189" />
+        <content_section id="3" type="body" x="4562" y="167" width="805" height="189" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="160" y="180" width="627" height="189" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_013_section_1_picture.png" />
+        <media_section id="2" type="image" x="4562" y="167" width="805" height="189" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_013_section_3_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Branding and Masthead</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

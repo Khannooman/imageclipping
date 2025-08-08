@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>23</pagenumber>
+    <origin_left>225</origin_left>
+    <origin_top>3209</origin_top>
+    <width>4207</width>
+    <height>2271</height>
+    <fulltext>
+      <section type="title" x="225" y="3209" width="699" height="722">
+        <p>First steps to building the Tower took place</p>
+      </section>
+      <section type="body" x="236" y="3985" width="687" height="1453">
+        <p>An historic photo which records the moment Darwen’s skyline was to change forever.
+Taken on June 2, 1897, it records the moment the Mayor of Darwen cut the first sod for the construction of Darwen Tower, 1,200 feet up on the moors above the town.
+Townsfolk had raised £4,000 for the landmark to celebrate Queen Victoria’s Diamond Jubilee. Before the great and the good headed up on to the moors, there was a procession through the town and a thanksgiving service held at Holy trinity Church.
+The local Rifle Volunteers fired a special salute in the Market Place.
+At the service, Darwen’s growth from a small village to a town of some 38,000 inhabitants during Victoria’s reign was commented upon.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_023_section_11_picture.png" width="3598" height="2249" alt="" x="833" y="3231" />
+        <bbox x_min="833" y_min="3231" x_max="4431" y_max="5480" />
+        <caption x="833" y="5480" width="3598" height="30">No visible text detected within the primary area of the photograph. There is partial, cropped text visible along the far left edge of the image. The visible fragments are as follows: 's', 'g', 'r', 'e', 'it', 'e', 'ne', 'to', 'a’s', 'e', 'rs,', 'ld', 'ers', 'the', 'a’s', 'age'. These fragments appear to be cutoff portions of a larger block of text not fully visible in this image. No other headers, titles, labels, or written signs are visible within the main scene.</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="225" y="3209" width="699" height="722" />
+        <content_section id="2" type="body" x="236" y="3985" width="687" height="1453" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="833" y="3231" width="3598" height="2249" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_023_section_11_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>First steps to building the Tower took place</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

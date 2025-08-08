@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>6</pagenumber>
+    <origin_left>169</origin_left>
+    <origin_top>4856</origin_top>
+    <width>5227</width>
+    <height>1939</height>
+    <fulltext>
+      <section type="title" x="169" y="4864" width="2564" height="387">
+        <p>GLOBAL ENVIRONMENT
+Negotiators try again to seal treaty on plastic pollution</p>
+      </section>
+      <section type="body" x="170" y="5735" width="2603" height="1060">
+        <p>by Our Foreign Desk
+GLOBAL governments gathered in Switzerland yesterday for a sixth attempt to complete a landmark treaty aimed at ending the plastic pollution crisis that affects every ecosystem and person on the planet.
+A key split is over whether the treaty should require a reduction in the production of plastic, with powerful oil-producing nations opposed. Most plastic is made from fossil fuels.
+They claim that redesign, recycling and reuse can solve the problem, but other countries and some major companies say that will not be enough.
+Luis Vayas Valdivieso, the chairman of the negotiating committee that aims to develop a legally binding instrument on plastic pollution, said: “We are pretty sure nobody wants plastic pollution. Still, we have not been able to find a systematic and an effective way to stop it.
+“We are facing a global crisis. Plastic pollution is damaging ecosystems, polluting our oceans and rivers, threatening biodiversity, harming human health and unfairly impacting the most vulnerable. The urgency is real.”
+Talks in South Korea last year were supposed to be the final round, but they were adjourned in December at an impasse over cutting plastic production.
+Between 19 million and 23 million tons of plastic waste leak into aquatic ecosystems annually, which could jump 50 per cent by 2040 without urgent action, the United Nations says.
+Every year, the world makes more than 400 million tons of new plastic — and that could grow by about 70 per cent by 2040 without policy changes.
+‘GLOBAL CRISIS’: Katrin Schneeberger, director of Switzerland’s Federal Office for the Environment, and international negotiating committee chairman Luis Vayas Valdivieso during a press conference at the European headquarters of the United Nations in Geneva yesterday
+international@peoples-press.com</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_006_section_27_picture.png" width="2567" height="1699" alt="" x="2829" y="4856" />
+        <bbox x_min="2829" y_min="4856" x_max="5396" y_max="6555" />
+        <caption x="2829" y="6555" width="2567" height="30">'GLOBAL CRISIS': Katrin Schneeberger, director of Switzerland's Federal Office for the Environment, and international negotiating committee chairman Luis Vayas Valdivieso during a press conference at the European headquarters of the United Nations in Geneva yesterday</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="169" y="4864" width="2564" height="387" />
+        <content_section id="2" type="body" x="170" y="5735" width="2603" height="1060" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2829" y="4856" width="2567" height="1699" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_006_section_27_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Negotiators try again to seal treaty on plastic pollution</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

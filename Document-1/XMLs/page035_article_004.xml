@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>35</pagenumber>
+    <origin_left>3433</origin_left>
+    <origin_top>3003</origin_top>
+    <width>1015</width>
+    <height>691</height>
+    <fulltext>
+      <section type="title" x="3456" y="3003" width="946" height="85">
+        <p>3.00 thirskracecourse.net Handicap (Class 5)
+5f  3yo Only £3,664</p>
+      </section>
+      <section type="body" x="3433" y="3075" width="1015" height="619">
+        <p>(5)  -1628 Dc Cogent 10 (D) B Smart 9-9 .................A Breslin(3)
+(2) 24201 Marajito 25 (D) T Easterby 9-9 .......................D Allan
+(8) 7-360 Glorious Kitty 30 M &amp; D Easterby 9-7 ......B Garrity
+(4) 94-06 Two Shoes 39 (V;D) J Camacho 9-6 ............C Fallon
+(7) 13433 Tiva 11 (T;V;D) D O'Meara 9-6................ D Tudhope
+(6) 61704 Tees Aggregates 10 (D) Adrian Nicholls 9-3 ............
+....................................................................................H Shaw
+(3) 43442 Brazilian Belle 10 (D) M Dods 9-2 .... P Mulrennan
+(1) -1980 Blue Lakota 38 (D) K Ryan 9-1 ..................... T Eaves
+
+024: Ingleby Archie 9 4, Patrick Mathers 4-1 (Adrian Nicholls),
+dawn (7), 8 ran.
+BETTING: 3 Tiva, 7-2 Marajito, 4 Brazilian Belle, 9-2 Dc Cogent, 8
+Tees Aggregates, 10 Glorious Kitty, 16 Two Shoes, 20 Blue Lakota.
+
+8.30 Summer Festival Coming Soon Handicap (5)
+1m 6f 4yo plus £4,187</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3456" y="3003" width="946" height="85" />
+        <content_section id="2" type="body" x="3433" y="3075" width="1015" height="619" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>3.00 thirskracecourse.net Handicap (Class 5)</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

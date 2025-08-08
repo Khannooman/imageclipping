@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>2</pagenumber>
+    <origin_left>1895</origin_left>
+    <origin_top>576</origin_top>
+    <width>3516</width>
+    <height>4244</height>
+    <fulltext>
+      <section type="title" x="1948" y="3210" width="3378" height="293">
+        <p>SCOTLAND
+Firm wins approval for rocket launch</p>
+      </section>
+      <section type="byline" x="1895" y="3616" width="550" height="164">
+        <p>by Matt Kerr
+Scotland reporter</p>
+      </section>
+      <section type="body" x="1918" y="3889" width="3493" height="931">
+        <p>A SCOTTISH space firm has become the first in the country to win a licence to launch satellites from British soil.
+    The Civil Aviation Authority (CAA) has granted the Cumbernauld-based company, Skyrora, permission to launch its suborbital rocket, Skylark, with the search is now on to find a suitable launch pad.
+The 12-metre single-stage rocket would take a 50kg payload to 500 kilometres before returning to Earth, though not the feat – achieved by the Soviet Union almost seven decades ago – of delivering a satellite into orbit.
+In time however, the company hopes to launch a 23-metre XL version as many as eight times a year in a bid to capitalise on demand to deliver new satellites tino space.
+Skyrora’s Volodymyr Levykin said they were looking forward to actually launching, adding: “This is a huge milestone for us because maybe 70 per cent of the work has been done.”
+CAA chief executive Rob Bishton said: “Granting a home-grown company, Skyrora, its launch licence is a major milestone for our space sector and our nation.”
+Scottish government business minister Richard Lochhead hailed it as a “landmark moment,” while Scottish Secretary Ian Murray said: “This launch licence isn’t just one giant leap for land and the wider UK’s space sector.”
+UK space minister Sir Chris Bryant added: “This is an industry that is creating jobs and driving growth right across the UK right now, including Scotland, where Skyrora is based and from where their rockets will launch.
+“As part of our modern industrial strategy, we are determined to unleash the space industry’s full economic potential – rocket-boosting the plan for change.”
+mattkerr@peoples-press.com</p>
+      </section>
+      <section type="body" x="1969" y="576" width="3438" height="2560">
+        <p>TAE INFINITY AND BEYON’: The Scottish space company Skyrora, is celebrating a ‘huge milestone’ after it was granted a launch operator licence for one of its rockets — though is still searching for a pad from which to blast off, with none available this year at least</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_002_section_4_picture.png" width="3438" height="2560" alt="" x="1969" y="576" />
+        <bbox x_min="1969" y_min="576" x_max="5408" y_max="3136" />
+        <caption x="1969" y="3136" width="3438" height="30">TAE INFINITY AND BEYON’: The Scottish space company Skyrora, is celebrating a ‘huge milestone’ after it was granted a launch operator licence for one of its rockets — though is still searching for a pad from which to blast off, with none available this year at least</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1948" y="3210" width="3378" height="293" />
+        <content_section id="2" type="byline" x="1895" y="3616" width="550" height="164" />
+        <content_section id="3" type="body" x="1918" y="3889" width="3493" height="931" />
+        <content_section id="4" type="body" x="1969" y="576" width="3438" height="2560" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1969" y="576" width="3438" height="2560" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_002_section_4_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Firm wins approval for rocket launch</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

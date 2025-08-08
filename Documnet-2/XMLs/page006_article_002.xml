@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>6</pagenumber>
+    <origin_left>1047</origin_left>
+    <origin_top>661</origin_top>
+    <width>4398</width>
+    <height>4038</height>
+    <fulltext>
+      <section type="title" x="1047" y="661" width="4254" height="591">
+        <p>Hiroshima survivors voice dismay at rising threat of nuclear attacks</p>
+      </section>
+      <section type="body" x="1048" y="1319" width="4362" height="3380">
+        <p>by Our Foreign Desk
+EIGHTY years after the atomic bombings of Hiroshima and Nagasaki, many of the remaining survivors are increasingly frustrated by global leaders’ growing acceptance of nuclear weapons and threats to use them.
+The United States’ attacks on Hiroshima on August 6 1945 and three days later on Nagasaki left more than 200,000 people dead by the end of that year. Others survived but with radiation sickness.
+About 100,000 survivors are still alive. Many hid their experiences to protect themselves and their families from discrimination. Others couldn’t talk about what had happened because of the trauma they suffered.
+Some of the ageing survivors have begun to speak out late in their lives, hoping to encourage others to push for the end of nuclear weapons.
+Despite numerous health problems, Kunihiko Iida, 83, has devoted his retirement years to telling his story as a way to push for nuclear disarmament.
+He volunteers as a guide at Hiroshima’s Peace Memorial Park, seeking to raise awareness among visitors to Japan because he feels they lack a good understanding of the bombings.
+When the US dropped a uranium bomb on Hiroshima, Mr Iida, then aged three, was about half a mile away from the hypocentre, at a house where his mother grew up.
+He remembers the intensity of the blast. It was as if he was thrown out of a building. He found himself alone under debris, bleeding from shards of broken glass all over his body. “Mummy, help!” he tried to scream, but his voice didn’t come out. Eventually, he was rescued by his grandfather. Within a month, his 28 year old mother and four-year-old sister died after developing nosebleeds, skin problems and fatigue. Mr Iida had similar radiation effects throughout his time primary school, though he gradually regained his health.
+“The only path to peace is nuclear weapons’ abolishment. There is no other way,” Mr Iida said.
+Fumiko Doi, 86, would not have survived the atomic bombing of Nagasaki if a train she was on had run on time. It was scheduled to arrive at Urakami station at about 11am, just when the bomb was dropped above a nearby cathedral. Thanks to the delay, the train was three miles away. Through the windows Ms Doi, who was six years old, saw the flash. She covered her eyes and bent over as shards of broken windows rained down. Nearby passengers covered her for protection.
+Ms Doi travels from her home in Fukuoka to join anti-war rallies and speaks out against nuclear weapons.
+“Some people have forgotten about the atomic bombings… That’s sad,” she said, noting that some countries still possess and develop nuclear weapons more powerful than those used 80 years ago.
+“If one hits Japan, we will be destroyed. If more are used around the world, that’s the end of the Earth,” she said. ”That’s why I grab every chance to speak out.”
+international@peoples-press.com</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_006_section_9_picture.png" width="3495" height="2139" alt="" x="1950" y="1339" />
+        <bbox x_min="1950" y_min="1339" x_max="5445" y_max="3478" />
+        <caption x="1950" y="3479" width="3495" height="30">NEVER AGAIN: Bonfires being lit by the River Motoyasu in front of the Atomic Bomb Dome in Hiroshima during a remembrance ceremony yesterday</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1047" y="661" width="4254" height="591" />
+        <content_section id="2" type="body" x="1048" y="1319" width="4362" height="3380" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1950" y="1339" width="3495" height="2139" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_006_section_9_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Hiroshima survivors voice dismay at rising threat of nuclear attacks</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

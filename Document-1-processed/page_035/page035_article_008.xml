@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>35</pagenumber>
+    <origin_left>1313</origin_left>
+    <origin_top>2292</origin_top>
+    <width>1153</width>
+    <height>707</height>
+    <fulltext>
+      <section type="title" x="1431" y="2292" width="1035" height="464">
+        <p>PricedUp EBF Maiden Fillies’ Stakes (4)
+6f  3yo plus £5,400</p>
+      </section>
+      <section type="body" x="1431" y="2292" width="1035" height="464">
+        <p>55 Just Queen High 14 D Cunha 3-9-2......K Strydom
+Margoritaitime Steph Hollinshead 3-9-2.R Dawson
+Secret Sonata (H) A Balding 3-9-2....C Hutchinson
+Silver Splash M Appleby 3-9-2..Mr Mason Paetel(5)
+38- Spendmore Lane 253 (H) D Loughnane 3-9-2.......... ....................................................Rossa Ryan
+G: 5-4 Secret Sonata, 11-4 Spendmore Lane, 5 Just Queen High, 5 Silver Splash, 10 Margoritaitime.
+SECRET SONATA Showcasing filly out of Secret Pursuit. SPENDMORE LANE 7-2 (9-0) Soon led and hanging right, ran wide bend over 4f out until</p>
+      </section>
+      <section type="body" x="1313" y="2736" width="1017" height="263">
+        <p>hanging right, ran wide bend over 4f out until switched stands side and headed over 2f out, weakened from over 1f out, last of 8, 18l behind Maui Breeze (9-2) at Southwell 6f 2yo mdn fill (3) in Nov. JUST QUEEN HIGH 33-1 (9-2) Steadied start, held up off the pace in last pair, never involved, 5th of 8, 8l behind Fantasy Obsessor (9-7) at Chelmsford City 7f flls nov stk (5) pol. SILVER SPLASH Mayson filly out of Silver Look. MARGORITATIME Eqtidaar filly out of Kodi Da Capo.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1431" y="2292" width="1035" height="464" />
+        <content_section id="2" type="body" x="1431" y="2292" width="1035" height="464" />
+        <content_section id="3" type="body" x="1313" y="2736" width="1017" height="263" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>NOTTINGHAM TODAY - PricedUp EBF Maiden Fillies’ Stakes (4)</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

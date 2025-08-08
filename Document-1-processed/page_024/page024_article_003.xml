@@ -1,0 +1,48 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>24</pagenumber>
+    <origin_left>216</origin_left>
+    <origin_top>232</origin_top>
+    <width>4191</width>
+    <height>65</height>
+    <fulltext>
+      <section type="header" x="216" y="232" width="660" height="65">
+        <p>24/ Lancashire Telegraph</p>
+      </section>
+      <section type="header" x="2064" y="238" width="579" height="59">
+        <p>lancashiretelegraph.co.uk</p>
+      </section>
+      <section type="header" x="3896" y="232" width="509" height="59">
+        <p>Tuesday July 15, 2025</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="header" x="216" y="232" width="660" height="65"/>
+        <content_section id="2" type="header" x="2064" y="238" width="579" height="59"/>
+        <content_section id="3" type="header" x="3896" y="232" width="509" height="59"/>
+      </content_sections>
+      <media_sections/>
+    </layout_structure>
+    <kicker/>
+    <title>Lancashire Telegraph Masthead &amp; Date</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

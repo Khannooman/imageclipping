@@ -1,0 +1,54 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>32</pagenumber>
+    <origin_left>209</origin_left>
+    <origin_top>974</origin_top>
+    <width>1774</width>
+    <height>1888</height>
+    <fulltext>
+      <section type="title" x="209" y="1074" width="1749" height="350">
+        <p>BARON Caroline</p>
+      </section>
+      <section type="body" x="292" y="1429" width="1291" height="1044">
+        <p>Suddenly on Thursday 3rd July 2025 and of Chorley, formerly of Blackburn, Caroline, aged 48 years. The dearly loved daughter of Esther and Doug a much loved sister of Michael and Wayne. Caroline will be sadly missed by her loving family and many friends. A service will be held at Pleasington Priory Blackburn on Wednesday 23rd July 2025 at 1.15pm prior to cremation at Pleasington. Dress code is anything with bright colours or whatever anyone is comfortable wearing. Family flowers only, or if so desired, donations may be made in memory of Caroline to Night Safe, c/o The Alty Funeral Service. Enq. The Alty Funeral Service, (Family Owned) Broomfield Place, Blackburn, BB2 1XF Tel: 01254 503240 (24hrs) Email: admin@altysfunerals.co.uk</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_032_section_6_picture.png" width="1749" height="350" alt="" x="209" y="1074"/>
+        <bbox x_min="209" y_min="1074" x_max="1958" y_max="1424"/>
+        <caption x="209" y="1424" width="1749" height="30">BARON Caroline Suddenly on Thursday 3rd July 2025 and of Chorley,</caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="209" y="1074" width="1749" height="350"/>
+        <content_section id="2" type="body" x="292" y="1429" width="1291" height="1044"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="209" y="1074" width="1749" height="350" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_032_section_6_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>BARON Caroline</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

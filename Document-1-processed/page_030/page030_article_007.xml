@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>30</pagenumber>
+    <origin_left>3460</origin_left>
+    <origin_top>3403</origin_top>
+    <width>941</width>
+    <height>925</height>
+    <fulltext>
+      <section type="title" x="3669" y="3403" width="491" height="47">
+        <p>KEYWORD CLUE: CODDLE</p>
+      </section>
+      <section type="title" x="3462" y="3495" width="787" height="67">
+        <p>Previous day's solutions</p>
+      </section>
+      <section type="body" x="3460" y="3600" width="427" height="328">
+        <p>DOUBLE CROSSWORD
+Cryptic
+UPTOWN PEPPER
+NAO ALL A
+TIC LEGOFLAMB
+I I F C
+DITCH INSTEAD
+Y O C P B
+ACCUMULATOR</p>
+      </section>
+      <section type="body" x="3949" y="3615" width="427" height="190">
+        <p>WORD WHEEL continued
+tenant, tend, tendon, tenon, tent, toad, toed, tone, toned, tonne, ANNOTATED.</p>
+      </section>
+      <section type="body" x="3846" y="3838" width="359" height="373">
+        <p>SPIRAL
+SETHUG
+IENDEN
+RUTICI
+FAMBIM
+EEUNAB
+BBONSC
+URGNIL
+1 Seth 2 Hugh 3
+4 Sli... 5 Con...</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3669" y="3403" width="491" height="47" />
+        <content_section id="2" type="title" x="3462" y="3495" width="787" height="67" />
+        <content_section id="3" type="body" x="3460" y="3600" width="427" height="328" />
+        <content_section id="4" type="body" x="3949" y="3615" width="427" height="190" />
+        <content_section id="5" type="body" x="3846" y="3838" width="359" height="373" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>KEYWORD CLUE: CODDLE &amp; Previous day's solutions</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

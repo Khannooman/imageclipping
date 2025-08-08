@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>34</pagenumber>
+    <origin_left>1609</origin_left>
+    <origin_top>325</origin_top>
+    <width>1302</width>
+    <height>583</height>
+    <fulltext>
+      <section type="title" x="1621" y="325" width="959" height="400">
+        <p>Other Classified</p>
+      </section>
+      <section type="body" x="1609" y="761" width="1302" height="147">
+        <p>To advertise: 01925 596444
+email: salesnorthwest-northwales@localiq.co.uk</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1621" y="325" width="959" height="400" />
+        <content_section id="2" type="body" x="1609" y="761" width="1302" height="147" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Other Classified</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

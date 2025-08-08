@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>29</pagenumber>
+    <origin_left>240</origin_left>
+    <origin_top>2443</origin_top>
+    <width>790</width>
+    <height>885</height>
+    <fulltext>
+      <section type="title" x="555" y="2443" width="135" height="57">
+        <p>BBC3</p>
+      </section>
+      <section type="body" x="240" y="2516" width="790" height="812">
+        <p>7.00pm Deadly Predators 7.30 The Catch Up 8.00 Top Gear 9.00 FILM: Ben Is Back (2018) Drama, starring Julia Roberts. 10.35 High: Confessions of an Ibiza Drug Mule 11.20 The Tooney and Russo Show 11.55 Ladhood 12.45am Brickies 1.15 Top Gear 2.15 High: Confessions of an Ibiza Drug Mule 3.00 It’s What She Would Have Wanted 3.10-4.00 Ladhood</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="555" y="2443" width="135" height="57" />
+        <content_section id="2" type="body" x="240" y="2516" width="790" height="812" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>BBC3</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

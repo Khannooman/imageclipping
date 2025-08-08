@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>15</pagenumber>
+    <origin_left>157</origin_left>
+    <origin_top>4781</origin_top>
+    <width>4386</width>
+    <height>2017</height>
+    <fulltext>
+      <section type="title" x="171" y="4781" width="4366" height="229">
+        <p>DISCRIMINATION
+Record number of reports of abuse revealed by charity</p>
+      </section>
+      <section type="body" x="2805" y="5084" width="1738" height="1714">
+        <p>by Our Sports Desk
+KICK IT OUT received almost 1,400 reports of discrimination during the 2024-25 season, the anti-discrimination charity has revealed.
+There were 1,398 reports of abuse, which is a new record high, up from 1,332 in the 2023-24 campaign.
+The data shows a rise in sexism, transphobia, and faith-based abuse, with racism remaining the most reported form of discrimination.
+There was a big spike in sexism and misogyny, with the number of complaints rising by 67 per cent, with a rise also in youth football.
+Kick It Out chief executive Samuel Okafor said: “These figures show that discrimination remains deeply embedded across the game, but the rise in abuse in youth football should be a wake-up call.
+“No-one should be facing hostility simply for taking part. What we’re seeing now is that fans aren’t just reporting abuse, they’re demanding action. There’s been a clear shift this season in how people are calling out sexist behaviour, both online and in stadiums, and asking football authorities to act.
+“At the same time, it’s clear that online platforms are still falling short. The volume of abuse remains high, and too often, those responsible face no consequences.
+“Fans are doing their part by speaking up. It’s now up to football authorities, tech companies and government to show they’re listening, and to act.”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_015_section_37_picture.png" width="2571" height="1721" alt="" x="157" y="5066" />
+        <bbox x_min="157" y_min="5066" x_max="2728" y_max="6787" />
+        <caption x="157" y="6787" width="2571" height="21">KICK IT OUT
+TACKLING RACISM &amp; DISCRIMINATION</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="171" y="4781" width="4366" height="229" />
+        <content_section id="2" type="body" x="2805" y="5084" width="1738" height="1714" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="157" y="5066" width="2571" height="1721" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_015_section_37_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Record number of reports of abuse revealed by charity</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

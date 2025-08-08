@@ -1,0 +1,50 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>16</pagenumber>
+    <origin_left>4591</origin_left>
+    <origin_top>1775</origin_top>
+    <width>827</width>
+    <height>3313</height>
+    <fulltext>
+      <section type="title" x="4659" y="1775" width="659" height="310">
+        <p>Djokovic has pulled out of Cincinnati due to injury</p>
+      </section>
+      <section type="body" x="4591" y="2109" width="800" height="2978">
+        <p>NOVAK DJOKOVIC (top) is set to enter the US Open without playing in any warm-up tournaments after he pulled out of the Cincinnati Open on Monday night.
+Djokovic has not played since a comprehensive straight-sets loss to Jannik Sinner in the Wimbledon semi-finals on July 11.
+The 24-time grand slam champion struggled with a left thigh injury during his one-sided defeat at the All England Club and after he missed the Toronto Masters, the Serbian will now sit out another ATP 1000 event in the shape of the Cincinnati Open.
+After being included on the original acceptance list, an updated version on Monday showed Djokovic as a withdrawal.
+The next time Djokovic is expected to return to action will be in the US Open mixed doubles after he partnered with Olga Danilovic. The singles competition is set to begin on August 24.
+He has won four championships at Flushing Meadows, most recently in 2023. That was also his most recent Grand Slam trophy.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="4659" y="1775" width="659" height="310"/>
+        <content_section id="2" type="body" x="4591" y="2109" width="800" height="2978"/>
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>Djokovic has pulled out of Cincinnati due to injury</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

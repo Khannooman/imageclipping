@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>3</pagenumber>
+    <origin_left>1897</origin_left>
+    <origin_top>5125</origin_top>
+    <width>3530</width>
+    <height>1578</height>
+    <fulltext>
+      <section type="title" x="1995" y="5260" width="3364" height="243">
+        <p>‘Far to go’ as attainment gap closes</p>
+      </section>
+      <section type="body" x="1923" y="5544" width="3501" height="1059">
+        <p>by Matt Kerr Scotland reporter
+ATTAINMENT has increased among school children in Scotland, but the poorest continue to be left behind, according to new figures. As results were rolled out across the country, Scottish Qualification Authority (SQA) data showed that students achieving grades A to C at National 5 (broadly equivalent to GCSEs in England) grew from 77.2 to 78.4 per cent, with rates at Higher (A-Level equivalent) progressing from 74.9 to 75.9 per cent, and Advanced Higher from 75.3 to 76.7 per cent. This year, the attainment gap between students from the 20 per cent poorest areas compared with the wealthiest fell from 17.2 per cent to 16.6 per cent at National 5, from 17.2 to 17.1 per cent at Higher, with progress strongest at Advance Higher, where the gap shrunk from 15.5 to 12.8 per cent. While record numbers of school-leavers in Scotland will go to university – growing from 16,650 last year to 17,350 – there too the poverty gap remains stark, with just 16 per cent of pupils from the poorest fifth of areas winning places, compared with 43.6 per cent from the richest. Scottish Labour education spokeswoman Pam Duncan-Glancy said: “In 2015, [then first minister] Nicola Sturgeon said she wanted to be judged on closing the attainment gap, with the SNP promising to ‘substantially eliminate’ it within a decade. “Almost a decade on and SNP ministers are refusing to own up to Scots that they have repeatedly made promises that they are unable to deliver upon. Scotland’s young people are being held back by a failing SNP government.”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_003_section_40_picture.png" width="1038" height="94" alt="" x="1897" y="5125" />
+        <bbox x_min="1897" y_min="5125" x_max="2935" y_max="5219" />
+        <caption x="1897" y="5219" width="1038" height="30">SCOTLAND - EDUCATION</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1995" y="5260" width="3364" height="243" />
+        <content_section id="2" type="body" x="1923" y="5544" width="3501" height="1059" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1897" y="5125" width="1038" height="94" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_003_section_40_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>‘Far to go’ as attainment gap closes</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

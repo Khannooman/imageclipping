@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>9</pagenumber>
+    <origin_left>3717</origin_left>
+    <origin_top>1361</origin_top>
+    <width>712</width>
+    <height>2420</height>
+    <fulltext>
+      <section type="title" x="3742" y="1361" width="678" height="67">
+        <p>Firm to support property project</p>
+      </section>
+      <section type="body" x="3717" y="1568" width="712" height="2212">
+        <p>A Lancashire surveying firm has been hired to support a major property decarbonisation project.
+Ribble Valley-based Viridium will advise on sustainability improvements for around 100 properties in the South East, following its appointment by Indurent, a UK developer and operator of industrial and logistics space.
+Viridium will deliver Energy Performance Certificate (EPC) modelling and improvements, Minimum Energy Efficiency Standards (MEES) compliance, and broader decarbonisation strategies.
+Gemma Cornwall, founder and director of Viridium, said: “We’re proud to have been appointed on this important project that will allow Indurent to significantly improve the energy performance of its properties and ensure its assets are futureproofed.”
+Indurent said Viridium’s services have been instrumental in advancing its environmental, social, and governance (ESG) targets.
+David Tyson, head of MLI (North) at Indurent, said: “Viridium has delivered an efficient and effective service in generating EPCs and providing tailored energy efficiency advice across our MLI portfolio.
+“Their support has been instrumental in helping Indurent progress towards our ESG goals, which include upgrading all EPCs in line with regulation.”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_009_section_10_picture.png" width="696" height="130" alt="" x="3733" y="1437" />
+        <bbox x_min="3733" y_min="1437" x_max="4429" y_max="1567" />
+        <caption x="3733" y="1567" width="696" height="30">jor property decarbonisation project.</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3742" y="1361" width="678" height="67" />
+        <content_section id="2" type="body" x="3717" y="1568" width="712" height="2212" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3733" y="1437" width="696" height="130" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_009_section_10_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Firm to support property project</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

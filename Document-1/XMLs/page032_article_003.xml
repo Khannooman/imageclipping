@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>32</pagenumber>
+    <origin_left>1684</origin_left>
+    <origin_top>974</origin_top>
+    <width>1305</width>
+    <height>1027</height>
+    <fulltext>
+      <section type="title" x="1684" y="974" width="1296" height="69">
+        <p>JENKINSON Irene (formerly Jackson)</p>
+      </section>
+      <section type="body" x="1684" y="1082" width="1305" height="919">
+        <p>Peacefully on Friday 27th June 2025 of Boxwood Drive, Blackburn and formerly of Hazel Close Blackburn, Irene aged 82 years, beloved wife of Dave, much loved mum of Jason, Gail and the late Derek and Kerry, devoted grandma and great-grandma and friend to many. Requiem Mass will take place at St Anne of the Gem R/C Church Blackburn on Friday 18th July at 12 noon, prior to interment at Pleasington Crematorium. Enquiries Blackburn Funeral Services. Tel: 01254 260005</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1684" y="974" width="1296" height="69" />
+        <content_section id="2" type="body" x="1684" y="1082" width="1305" height="919" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>JENKINSON Irene (formerly Jackson)</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

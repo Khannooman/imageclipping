@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>7</pagenumber>
+    <origin_left>4554</origin_left>
+    <origin_top>2035</origin_top>
+    <width>878</width>
+    <height>4766</height>
+    <fulltext>
+      <section type="title" x="4622" y="2035" width="337" height="84">
+        <p>BRAZIL
+Court orders house arrest for far-right ex-president</p>
+      </section>
+      <section type="body" x="4578" y="2128" width="854" height="3287">
+        <p>Court orders house arrest for far-right ex-president
+BRAZIL’S Supreme Court has ordered that former president Jair Bolsonaro be placed under house arrest. The far-right politician is on trial for allegedly masterminding a coup attempt in the wake of his 2022 election defeat.
+Justice Alexandre de Moraes, who is overseeing the case, said in his decision on Monday that the 70-year-old had violated precautionary measures imposed on him by spreading content through his three sons.
+In a statement, Mr Bolsonaro’s lawyers said he would appeal against the court’s order.
+They claimed that his words “good afternoon, Copacabana, good afternoon my Brazil, a hug to everyone, this is for our freedom” – broadcast from the phone of one of his sons during a protest in Rio de Janeiro on Sunday – could not “be regarded as ignoring precautionary measures or as a criminal act.”
+The trial has received renewed attention in the United States after President Donald Trump directly tied a 50 per cent tariff on imports from Brazil to his ally’s judicial situation.</p>
+      </section>
+      <section type="caption" x="4554" y="6736" width="626" height="65">
+        <p>ACCUSED: Jair Bolsonaro</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="4622" y="2035" width="337" height="84" />
+        <content_section id="2" type="body" x="4578" y="2128" width="854" height="3287" />
+        <content_section id="3" type="caption" x="4554" y="6736" width="626" height="65" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Court orders house arrest for far-right ex-president</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

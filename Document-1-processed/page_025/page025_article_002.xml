@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>25</pagenumber>
+    <origin_left>221</origin_left>
+    <origin_top>2861</origin_top>
+    <width>680</width>
+    <height>3623</height>
+    <fulltext>
+      <section type="title" x="221" y="2861" width="637" height="301">
+        <p>‘Postcode lottery’ for cancer care</p>
+      </section>
+      <section type="body" x="236" y="3745" width="665" height="1739">
+        <p>THERE is a “postcode lottery” in cancer services that focus on improving patients’ quality of life and providing urgent care for people with the disease, experts have warned. The Royal College of Physicians (RCP), the Royal College of Radiologists (RCR), the UK Association of Supportive Care in Cancer (UKASCC) and the Association for Palliative Medicine (APM) have called for urgent investment in supportive and acute oncology. These services must be “essential components of modern cancer care” and not “optional extras”, as more people live with the disease for longer, they said. An RCR report said that while there are “some excellent supportive oncology services developing”, implementation is patchy, with a “postcode lottery” for care.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_025_section_16_picture.png" width="655" height="483" alt="" x="231" y="3218" />
+        <bbox x_min="231" y_min="3218" x_max="886" y_max="3701" />
+        <caption x="231" y="3701" width="655" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="221" y="2861" width="637" height="301" />
+        <content_section id="2" type="body" x="236" y="3745" width="665" height="1739" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="231" y="3218" width="655" height="483" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_025_section_16_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>‘Postcode lottery’ for cancer care</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

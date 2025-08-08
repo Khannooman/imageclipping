@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>14</pagenumber>
+    <origin_left>3707</origin_left>
+    <origin_top>624</origin_top>
+    <width>1678</width>
+    <height>2029</height>
+    <fulltext>
+      <section type="title" x="3748" y="624" width="1360" height="476">
+        <p>HOUSING
+Renters deserve the right to buy</p>
+      </section>
+      <section type="body" x="3707" y="1131" width="1678" height="1443">
+        <p>YES, abolish Right to Buy for rented, social houses, but at the same time, allow private renters the right to buy at heavily discounted prices according to their length of tenure — just like socialist-smasher Thatcher did, helping unscrupulous capitalist speculators move into buying lots of our council houses cheaply and then renting them out at up to four times the old council rents or selling them after a few years for big profits.
+Come on Morning Star, surely we can get the new political progressives umbrella party, with Jeremy Corbyn part of the leadership, to do this?
+sal of spiv-led, speculative housing capitalist investors making vast fortunes out of such a basic essential need as housing.
+Mind you, in true socialist manner — while trying to survive the fast-accelerating present “sixth extinction” of all life on planet Earth — all new-build housing and old-build renovations are provided on the necessary new platform of “communal” and “kibbutzim” (one thing to learn from old-style Israelis in the 1950s and ’60s), where shared living has to replace outdated private individual housing.
+ALAN DERENHAM</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_014_section_30_picture.png" width="267" height="65" alt="" x="4584" y="2588" />
+        <bbox x_min="4584" y_min="2588" x_max="4850" y_max="2653" />
+        <caption x="4584" y="2654" width="267" height="30">Taunton</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3748" y="624" width="1360" height="476" />
+        <content_section id="2" type="body" x="3707" y="1131" width="1678" height="1443" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="4584" y="2588" width="267" height="65" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_014_section_30_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Renters deserve the right to buy</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

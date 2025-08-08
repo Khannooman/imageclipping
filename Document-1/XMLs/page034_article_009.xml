@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>34</pagenumber>
+    <origin_left>1701</origin_left>
+    <origin_top>4082</origin_top>
+    <width>1307</width>
+    <height>1380</height>
+    <fulltext>
+      <section type="title" x="1702" y="4083" width="817" height="389">
+        <p>Public Notice Portal</p>
+      </section>
+      <section type="body" x="2523" y="4097" width="485" height="1117">
+        <p>Planning Notices
+Traffic Notices
+Church and Religious Notices
+Probate Notices
+Other Notices
+Tenders and Contracts
+Legal Notices
+Goods Vehicle Operator Licences
+Join over 150,000 USERS to find out who’s applying for permits in your community.
+Visit: publicnoticeportal.uk</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_034_section_46_picture.png" width="817" height="389" alt="" x="1702" y="4083" />
+        <bbox x_min="1702" y_min="4083" x_max="2518" y_max="4472" />
+        <caption x="1702" y="4472" width="817" height="30">Public Notice Portal</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1702" y="4083" width="817" height="389" />
+        <content_section id="2" type="body" x="2523" y="4097" width="485" height="1117" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1702" y="4083" width="817" height="389" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_034_section_46_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Public Notice Portal</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

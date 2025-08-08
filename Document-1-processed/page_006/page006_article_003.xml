@@ -1,0 +1,67 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>6</pagenumber>
+    <origin_left>237</origin_left>
+    <origin_top>3714</origin_top>
+    <width>3387</width>
+    <height>1869</height>
+    <fulltext>
+      <section type="title" x="238" y="3714" width="3316" height="211">
+        <p>Student rocks up to prom in £200,000 supercar</p>
+      </section>
+      <section type="body" x="238" y="4024" width="3316" height="1461">
+        <p>ONE student rolled up to his prom in style making him the envy of his classmates.
+For the youngster turned up to the social event of the school year in a rare supercar worth a whopping £200,000.
+Lucius, who attends Colne Park High School, joined friends at his prom held at the Crow Wood Hotel in Burnley.
+Prices for the Porsche 911 GT3 RS vary across the world. In the UK, it costs from £192,600 including VAT, while in Germany, the starting price is from €248,157.
+Whilst students have found novel ways to arrive at their prom this year, the supercar remains a firm favourite for many but finding the perfect car is not so easy.
+Romey Hussain from One Stop Vehicle Solutions, who provided the car, said: “We always try to get something unique for people for their special occasions.
+"The Porsche GT3RS is a statement in itself and is a blend of luxury, power, and undeniable style. The car turned heads and dropped jaws as it pulled into the venue."
+The first 911 GT3 RS was launched in 2003 as a more track-focused GT car. The car can accelerate from 0-62mph in 4.4 seconds and had a top speed of 190mph.
+In recent years hiring a unique supercar has been a task in itself. In 2022, one Year 11 pupil arrived at his prom in the ultimate supercar - a multi-million pound Bugatti Chiron.
+That car was said to be the 'fastest, most powerful, and exclusive' in Bugatti's history said to be worth a staggering £3million.
+"The Porsche GT3RS is a statement in itself and is a blend of luxury, power, and undeniable style. The car turned heads and dropped jaws as it pulled into the venue."
+The first 911 GT3 RS was launched in 2003 as a more track-focused GT car. The car can accelerate from 0-62mph in 4.4 seconds and had a top speed of 190mph.
+In recent years hiring a unique supercar has been a task in itself. In 2022, one Year 11 pupil arrived at his prom in the ultimate supercar - a multi-million pound Bugatti Chiron.
+That car was said to be the 'fastest, most powerful, and exclusive production super sports car' in Bugatti's history said to be worth a staggering £3million.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_006_section_31_picture.png" width="1702" height="1339" alt="" x="1922" y="4036"/>
+        <bbox x_min="1922" y_min="4036" x_max="3624" y_max="5375"/>
+        <caption x="1922" y="5375" width="1702" height="30">Finding a supercar can be a mission in itself</caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="238" y="3714" width="3316" height="211"/>
+        <content_section id="2" type="body" x="238" y="4024" width="3316" height="1461"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1922" y="4036" width="1702" height="1339" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_006_section_31_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>Student rocks up to prom in £200,000 supercar</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

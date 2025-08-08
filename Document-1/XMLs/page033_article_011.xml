@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>33</pagenumber>
+    <origin_left>1735</origin_left>
+    <origin_top>5023</origin_top>
+    <width>1143</width>
+    <height>410</height>
+    <fulltext>
+      <section type="title" x="1735" y="5023" width="1143" height="107">
+        <p>Are you the next Picasso?</p>
+      </section>
+      <section type="body" x="1745" y="5139" width="1094" height="294">
+        <p>To advertise your ‘decorating’ business contact the team today
+t: 01925 596444
+e: salesnorthwest-northwales@localiq.co.uk</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1735" y="5023" width="1143" height="107" />
+        <content_section id="2" type="body" x="1745" y="5139" width="1094" height="294" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Are you the next Picasso?</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

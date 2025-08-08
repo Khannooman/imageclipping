@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>12</pagenumber>
+    <origin_left>204</origin_left>
+    <origin_top>4226</origin_top>
+    <width>4175</width>
+    <height>1024</height>
+    <fulltext>
+      <section type="title" x="1086" y="4226" width="553" height="64">
+        <p>CONTACT US</p>
+      </section>
+      <section type="body" x="204" y="4293" width="4174" height="955">
+        <p>All Advertising: 01925 596444
+Advertising:
+classifiednorthwest@localiq.uk
+Newsdesk:
+lancsnews@nqnw.co.uk
+01254 298205
+For Family Notices:
+familynoticesnwne@localiq.uk
+01925 596444
+Editorial - News:
+Group editor:
+Richard Duggan
+richard.duggan@newsquest.co.uk
+Print editor:
+Roger Airey
+roger.airey@nqnw.co.uk
+News editors:
+David Jagger
+David.Jagger@nqyne.co.uk
+Melanie Disley
+melanie.disley@newsquest.co.uk
+Sport:
+Sports editor
+David Pye
+david.pye@nqnw.co.uk
+Advertising contacts:
+Sales director
+Donna Maddock
+donna.maddock@localiq.co.uk
+Motors:
+John Fisher 07767 756049
+Group Partnership Manager:
+Mark Fry 07703 313970
+mark.fry@localiq.co.uk
+Home Delivery: 0800 781 4754
+Retail: 01325 505151
+Subscriptions 0800 138 1420
+deliveries@nqe.com
+E-edition 01254 298118
+Promotions, Competitions and Events 0845 313 9463
+(Calls charged at local rate)
+Subscription copies of the Lancashire Telegraph are available for next day delivery call 0800 138 1420 or email deliveries@nqe.com. For home deliveries contact 0800 781 4754
+The Lancashire Telegraph adheres to the Editors’ Code of Practice (which you can find at www.ipso.co.uk. We are regulated by the Independent Press Standards Organisation. Complaints about stories should be referred firstly to the editor by email at: complaints@lancashiretelegraph.co.uk or by post at Lancashire Telegraph, Suite 6, Freckleton Business Centre, Freckleton Street, Blackburn, BB2 2AL
+it is essential that your email or letters is headed ‘Complaint’ in the subject line and contains the following information.
+■ Your name, email address, postal address and daytime telephone number.
+■ The newspaper title or website, preferably a copy of the story or at least the date, page number or website address of the article and any headline.
+■ A full explanation of your complaint by reference to the Editors’ Code.
+If you do not provide any of the information above, this may delay or prevent us dealing with your complaint. Your personal details will only be used for administration purposes.
+If we cannot reach a resolution between us then your can contact IPSO by email at complaints@ipso.co.uk or by post at 10 Eastcheap, London, EC3M 1AJ.
+If complaining about third-party comments on our website articles, you should use the ‘report this post’ function online next to the comment.
+LOVE PAPER®
+www.lovepaper.org</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1086" y="4226" width="553" height="64" />
+        <content_section id="2" type="body" x="204" y="4293" width="4174" height="955" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>CONTACT US / COMPLAINTS: WHO TO CONTACT</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,45 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>29</pagenumber>
+    <origin_left>2684</origin_left>
+    <origin_top>1675</origin_top>
+    <width>1689</width>
+    <height>695</height>
+    <fulltext>
+      <section type="title" x="2684" y="1675" width="778" height="189">
+        <p>Bake Off: The Professionals, Channel 4 8pm</p>
+      </section>
+      <section type="body" x="2727" y="1870" width="1644" height="499">
+        <p>This week’s edition of the contest is out of this world – or at least it should be if the teams get everything right; watching elaborate creations collapse once is, admittedly, quite entertaining, but it’s not what we want to see on a regular basis. We’re now at the quarter-final stage, and Benoit Blin and Cherish Finden want those left in the running to devise a huge amount of desserts before tackling an extraterrestrial challenge, which involves making alien-themed showpieces that must incorporate jelly art.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2684" y="1675" width="778" height="189"/>
+        <content_section id="2" type="body" x="2727" y="1870" width="1644" height="499"/>
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>Bake Off: The Professionals, Channel 4 8pm</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

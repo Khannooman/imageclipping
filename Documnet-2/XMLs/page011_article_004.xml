@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>11</pagenumber>
+    <origin_left>159</origin_left>
+    <origin_top>177</origin_top>
+    <width>630</width>
+    <height>188</height>
+    <fulltext>
+      <section type="body" x="159" y="177" width="630" height="188">
+        <p>morningstaronline.co.uk
+morningstaronline
+@m_star_online</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="body" x="159" y="177" width="630" height="188" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>morningstaronline.co.uk</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

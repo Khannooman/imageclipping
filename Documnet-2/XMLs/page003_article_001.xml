@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>3</pagenumber>
+    <origin_left>148</origin_left>
+    <origin_top>586</origin_top>
+    <width>858</width>
+    <height>4352</height>
+    <fulltext>
+      <section type="title" x="148" y="586" width="790" height="743">
+        <p>Forbes to stand down as MSP at next election</p>
+      </section>
+      <section type="body" x="159" y="1333" width="847" height="2157">
+        <p>SCOTTISH Deputy First Minister Kate Forbes has called for a more family friendly Holyrood, after announcing she would stand down at next year’s elections. Speaking to BBC Radio Scotland yesterday following her decision to stand down, Ms Forbes (pictured), who made history as the first cabinet minister to take maternity leave in 2022, insisted she did not want to “miss any more of the precious early years of family life.” Citing an “eight-hour return trip” from her constituency to Holyrood, she said: “So many parents know the pressures and the guilt of balancing all of this, and I’m totally in the same camp as them. Arguing that “Parliament could do more and do better,” not least at its creche, which is open just three hours a day, three days a week, she added: “I don’t know anybody who only works three hours per day, so that doesn’t make sense. I’m certainly not advocating for the job to be any less demanding or any less all-consuming. But if we can’t even get some of the basic support right, then it will always be difficult for mums and dads.”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_003_section_23_picture.png" width="815" height="868" alt="" x="165" y="4070" />
+        <bbox x_min="165" y_min="4070" x_max="980" y_max="4938" />
+        <caption x="165" y="4938" width="815" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="148" y="586" width="790" height="743" />
+        <content_section id="2" type="body" x="159" y="1333" width="847" height="2157" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="165" y="4070" width="815" height="868" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_003_section_23_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Forbes to stand down as MSP at next election</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

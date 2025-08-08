@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>34</pagenumber>
+    <origin_left>1603</origin_left>
+    <origin_top>1003</origin_top>
+    <width>1363</width>
+    <height>1028</height>
+    <fulltext>
+      <section type="title" x="1631" y="1003" width="726" height="74">
+        <p>MISCELLANEOUS Sales</p>
+      </section>
+      <section type="body" x="1603" y="1122" width="875" height="909">
+        <p>BEST SELLER! SAVE UP TO £3.00 TODAY
+Professional Quality Heavy Duty Pots
+✔ LARGE POTS Perfect when you want to grow something a little larger than usual
+✔ VERSATILE These plastic plant pots are perfect for all garden jobs
+✓ DURABLE Tough and durable, made from UV stable, frost resistant plastic
+3 Pots
+ITEM: 130002
+£12.99
+SAVE £2
+4 Pots
+ITEM: 130011
+£16.99
+SAVE £3
+Calls cost 5p per min plus your network’s access charge. Despatched within you garden gardening for every</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_034_section_18_picture.png" width="1169" height="295" alt="" x="1603" y="1122" />
+        <bbox x_min="1603" y_min="1122" x_max="2773" y_max="1417" />
+        <caption x="1603" y="1417" width="1169" height="30">BEST SELLER! SAVE UP TO £3.00 TODAY
+Professional Quality Heavy Duty Pots</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_034_section_30_picture.png" width="546" height="204" alt="" x="2420" y="1827" />
+        <bbox x_min="2420" y_min="1827" x_max="2966" y_max="2031" />
+        <caption x="2420" y="2031" width="546" height="30">Calls cost 5p per min plus your network’s access charge.</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1631" y="1003" width="726" height="74" />
+        <content_section id="2" type="body" x="1603" y="1122" width="875" height="909" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1603" y="1122" width="1169" height="295" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_034_section_18_picture.png" />
+        <media_section id="2" type="image" x="2420" y="1827" width="546" height="204" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_034_section_30_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>MISCELLANEOUS Sales</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

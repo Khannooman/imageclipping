@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>13</pagenumber>
+    <origin_left>3032</origin_left>
+    <origin_top>3841</origin_top>
+    <width>1309</width>
+    <height>1486</height>
+    <fulltext>
+      <section type="title" x="3044" y="3990" width="587" height="53">
+        <p>VE DAY 80: POPPIES AT THE TOWER OF LONDON
+Departing Sat 20 Sep ‘25</p>
+      </section>
+      <section type="body" x="3057" y="4062" width="1284" height="652">
+        <p>Join us at the Tower of London to commemorate the 80th anniversary of the end of the Second World War with a spectacular poppy installation. This new display represents the sacrifice made by so many and a symbol of resilience against overwhelming odds.
+SO MUCH INCLUDED...
+✔ Return coach travel from Blackburn
+✔ Overnight stay at a selected hotel outside London (JG3 or JG4 rating) with breakfast
+✔ Admission to the Tower of London &amp; the Poppies at the Tower installation
+✔ Free time in London for shopping &amp; sightseeing</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_013_section_37_picture.png" width="1297" height="138" alt="" x="3032" y="3841" />
+        <bbox x_min="3032" y_min="3841" x_max="4329" y_max="3979" />
+        <caption x="3032" y="3979" width="1297" height="30">VE DAY 80: POPPIES AT THE TOWER OF LONDON</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3044" y="3990" width="587" height="53" />
+        <content_section id="2" type="body" x="3057" y="4062" width="1284" height="652" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3032" y="3841" width="1297" height="138" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_013_section_37_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>VE DAY 80: POPPIES AT THE TOWER OF LONDON</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

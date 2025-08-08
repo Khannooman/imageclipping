@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>6</pagenumber>
+    <origin_left>3739</origin_left>
+    <origin_top>663</origin_top>
+    <width>698</width>
+    <height>4813</height>
+    <fulltext>
+      <section type="title" x="3740" y="663" width="619" height="595">
+        <p>Bedsits plan is rejected by councillors</p>
+      </section>
+      <section type="body" x="3747" y="1441" width="689" height="4035">
+        <p>145 Nairne Street, Burnley.
+PLANS to turn a family house into bedsits have been rejected by councillors after objections.
+On Thursday, Burnley's development control committee debated a proposal by JC Turner Ltd to create a small house in multiple occupation at 145 Nairne Street in Trinity ward.
+A planning officer's report argued that the scheme be approved with conditions.
+But councillors overruled the recommendation and voted to refuse the application.
+They heard that there had been four objections from nearby residents on grounds including that there are already six HMOs on the block, its impact on parking, problems with police chasing drug addicts and dealers, the street is in an unfit state of repair, and there are not enough rented family properties in the area.
+Burnley Central West’s new Reform Lancashire County Councillor Liam Thompson had also objected to the application on grounds including parking, increased noise, fly-tipping, the safety of children, and not wanting potential migrants to live in the area.
+The planning officer’s report says: “The property is a three bedroom, two-storey coursed stone and blue slate end-terrace house of traditional construction, on a row with other terraced properties within a predominately residential area.
+“The immediate surrounding area contains 10 small HMOs that are within 100 metres of the application site and located in the Trinity Ward.
+“The proposed change of use to create a four-bedroom single occupancy small HMO may have the potential to create additional intensity of the site, however a large family could occupy the building.
+“In conclusion, the proposal is acceptable in principle and is considered to be within a sustainable location.”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_006_section_15_picture.png" width="646" height="1414" alt="" x="3754" y="1441" />
+        <bbox x_min="3754" y_min="1441" x_max="4400" y_max="2855" />
+        <caption x="3754" y="2856" width="646" height="30">145 Nairne Street, Burnley.</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3740" y="663" width="619" height="595" />
+        <content_section id="2" type="body" x="3747" y="1441" width="689" height="4035" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3754" y="1441" width="646" height="1414" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_006_section_15_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Bedsits plan is rejected by councillors</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

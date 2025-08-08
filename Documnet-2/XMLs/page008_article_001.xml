@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>8</pagenumber>
+    <origin_left>162</origin_left>
+    <origin_top>163</origin_top>
+    <width>1859</width>
+    <height>6640</height>
+    <fulltext>
+      <section type="title" x="180" y="903" width="1569" height="572">
+        <p>Take leaves out of the book of Chinese economic and social planning</p>
+      </section>
+      <section type="body" x="162" y="1588" width="1599" height="5215">
+        <p>IN 1931 the London publishers Jonathan Cape brought out a 218 page book Moscow has Plan. Strikingly illustrated in Futurist style by the Australian graphic artist William Kermode it contrasted the crisis conditions in the Depression-era economies of the capitalist West with the great progress being made in constructing the Soviet Union’s socialist economy.
+
+Remarkably free of hyperbole and grounded in the hard-headed realism of people directly building socialism it made clear where they lagged behind in technology and modern methods – while charting the remarkable growth in labour productivity, improving health and literacy, reducing child mortality and raising life expectancy – to give voice to confidence in their socialist plan.
+
+Today China is preparing for the next stage in its economic and social development with its fourteenth economic plan. The conditions are vastly different but understanding the continuities between the stellar success of the early Soviet economy and China’s contemporary achievements is critical.
+
+The foundation of the Soviet success was socialist ownership of the key branches of the economy combined with state planning. To these objective factors we can add two critical subjective factors – the vast mobilisation of the working class and the peasant masses and the organising social role of the working class party.
+
+In the year the book was published in an English translation Stalin warned the Soviet peoples that they had a decade in which to prepare for an attack from the West. It was to the success of their planned socialist economy – combined with a vast patriotic and internationalist mobilisation – that the Nazi extermination machine was itself exterminated.
+
+A quarter of all World War Two casualties were Chinese with 20 million dead and the Chinese communists took power in a backward country ruined by Japanese occupation and civil war. People and party were determined never again to be subject to foreign domination and the basis of their success in the decades since has been precisely the combination of public ownership and a planned economy.
+
+Of course, global economic realities are different today and especially since the negation of the socialist economies of Europe and the Soviet Union by counter revolution.
+
+The Chinese have been remarkably creative in finding ways to integrate into the global capitalist economy, tap into advanced technologies, find markets for their expanding industries and have leveraged the socialist and planned elements in their economic management to challenge the capitalist world.
+
+Particularly striking in their presentation of their plan is the emphasis on expanding the social security, health and education sectors, in perfecting urban planning and in shifting to a carbon neutral economy.
+It is in the latter that the combination of state planning and social ownership is most vital and there are many leaves our country can take out of the book of Chinese economic and social planning.
+Amidst these great advances there are, of course great problems. Integration into the global capitalist economy with the concessions to bourgeois materialism and consumer culture that this, of necessity, entails raises great ideological challenges to China’s communists. And every extension of capitalist property relations carries with its new ideological problems and the inevitable clash of class interests.
+This is a great creative endeavour taking place in an exceedingly dangerous global climate of confrontation and competition in which our country is complicit in imperialism’s strategy to defeat Chinese socialism.
+China’s friends view these processes with intense interests and in solidarity. But should also examine it closely to see how, in the transition from capitalism to a Socialism with British characteristics we can leverage social ownership of our productive economy and public services with a united front government that can open the way to working-class power and socialism.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_008_section_1_picture.png" width="1858" height="220" alt="" x="163" y="163" />
+        <bbox x_min="163" y_min="163" x_max="2021" y_max="383" />
+        <caption x="163" y="383" width="1858" height="30">8 Morning Star Wednesday August 6 2025 feature</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_008_section_14_picture.png" width="211" height="108" alt="" x="906" y="4478" />
+        <bbox x_min="906" y_min="4478" x_max="1117" y_max="4586" />
+        <caption x="906" y="4586" width="211" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="180" y="903" width="1569" height="572" />
+        <content_section id="2" type="body" x="162" y="1588" width="1599" height="5215" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="163" y="163" width="1858" height="220" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_008_section_1_picture.png" />
+        <media_section id="2" type="image" x="906" y="4478" width="211" height="108" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_008_section_14_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Take leaves out of the book of Chinese economic and social planning</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

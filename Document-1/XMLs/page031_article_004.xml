@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>31</pagenumber>
+    <origin_left>2698</origin_left>
+    <origin_top>4882</origin_top>
+    <width>1543</width>
+    <height>449</height>
+    <fulltext>
+      <section type="title" x="2698" y="4882" width="1543" height="449">
+        <p>CALL TODAY FOR A FREE BROCHURE PACK INCLUDING THE HEALTHY POSTURE GUIDE</p>
+      </section>
+      <section type="body" x="2698" y="4882" width="1543" height="449">
+        <p>0800 68 99 722
+www.adjustable-beds.uk</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2698" y="4882" width="1543" height="449" />
+        <content_section id="2" type="body" x="2698" y="4882" width="1543" height="449" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>CALL TODAY FOR A FREE BROCHURE PACK INCLUDING THE HEALTHY POSTURE GUIDE</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

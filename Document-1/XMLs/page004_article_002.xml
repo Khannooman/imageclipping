@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>4</pagenumber>
+    <origin_left>331</origin_left>
+    <origin_top>3834</origin_top>
+    <width>1634</width>
+    <height>1610</height>
+    <fulltext>
+      <section type="title" x="375" y="3834" width="1267" height="333">
+        <p>Do you want to be a journalist?</p>
+      </section>
+      <section type="body" x="331" y="4276" width="1634" height="413">
+        <p>Get involved in Newsquest Media Group’s Young Reporter Scheme – providing young people with education and the opportunity to publish a story that matters to you.
+• Open to school years 10 to 13
+• All academic abilities welcome
+• Online training
+• Press events
+If this sounds like it might be of interest to someone you know spread the word or GET IN TOUCH
+info@youngreporter.co.uk
+0208 722 6378
+www.youngreporter.co.uk</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_004_section_36_picture.png" width="485" height="131" alt="" x="1399" y="4292" />
+        <bbox x_min="1399" y_min="4292" x_max="1884" y_max="4423" />
+        <caption x="1399" y="4424" width="485" height="31">• Open to school
+years 10 to 13</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_004_section_41_picture.png" width="610" height="132" alt="" x="1243" y="4851" />
+        <bbox x_min="1243" y_min="4851" x_max="1853" y_max="4983" />
+        <caption x="1243" y="4984" width="610" height="31">NEWSQUEST</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_004_section_42_picture.png" width="775" height="430" alt="" x="1138" y="5014" />
+        <bbox x_min="1138" y_min="5014" x_max="1913" y_max="5444" />
+        <caption x="1138" y="5445" width="775" height="31">Media Group
+Young Reporter</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="375" y="3834" width="1267" height="333" />
+        <content_section id="2" type="body" x="331" y="4276" width="1634" height="413" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1399" y="4292" width="485" height="131" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_004_section_36_picture.png" />
+        <media_section id="2" type="image" x="1243" y="4851" width="610" height="132" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_004_section_41_picture.png" />
+        <media_section id="3" type="image" x="1138" y="5014" width="775" height="430" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_004_section_42_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Do you want to be a journalist?</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

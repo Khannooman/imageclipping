@@ -1,0 +1,64 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>13</pagenumber>
+    <origin_left>227</origin_left>
+    <origin_top>235</origin_top>
+    <width>4198</width>
+    <height>384</height>
+    <fulltext>
+      <section type="title" x="227" y="235" width="4198" height="62">
+        <p>Top Branding and Info</p>
+      </section>
+      <section type="body" x="227" y="235" width="4198" height="223">
+        <p>Tuesday July 15, 2025
+lancashiretelegraph.co.uk
+Lancashire Telegraph / 13
+NEWS</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_013_section_3_picture.png" width="509" height="62" alt="" x="227" y="235"/>
+        <bbox x_min="227" y_min="235" x_max="736" y_max="297"/>
+        <caption x="227" y="297" width="509" height="62">Tuesday July 15, 2025</caption>
+        <media_producer/>
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_013_section_4_picture.png" width="450" height="130" alt="" x="3970" y="328"/>
+        <bbox x_min="3970" y_min="328" x_max="4420" y_max="458"/>
+        <caption x="3970" y="458" width="450" height="130">NEWS</caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="227" y="235" width="4198" height="62"/>
+        <content_section id="2" type="body" x="227" y="235" width="4198" height="223"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="227" y="235" width="509" height="62" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_013_section_3_picture.png"/>
+        <media_section id="2" type="image" x="3970" y="328" width="450" height="130" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_013_section_4_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>Advertisements &amp; Branding</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

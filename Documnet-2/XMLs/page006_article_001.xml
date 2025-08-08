@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>6</pagenumber>
+    <origin_left>178</origin_left>
+    <origin_top>163</origin_top>
+    <width>5240</width>
+    <height>4457</height>
+    <fulltext>
+      <section type="title" x="200" y="601" width="708" height="747">
+        <p>HAITI
+Eight people missing after gang raid on orphanage</p>
+      </section>
+      <section type="body" x="181" y="725" width="808" height="3895">
+        <p>EIGHT people, including an Irish missionary and a three-year-old child, remained missing yesterday after gunmen stormed an orphanage in Haiti at the weekend.
+Authorities scrambled to relocate dozens of children and staff from the Saint-Helene orphanage, run by Nos Petits Freres et Soeurs, an international charity with offices in Mexico and France. The orphanage cares for more than 240 children, according to its website.
+No-one has so far claimed responsibility for the attack early on Sunday. The area is controlled by a gang federation known as Viv Ansanm, which this year the United States designated as a foreign terrorist organisation.
+Among those abducted was Gena Heraty, an Irish missionary who has worked in Haiti since 1993 and oversaw the orphanage's special needs programme for children and adults.
+Her family issued a statement on Monday, saying they were "absolutely devastated" by Sunday's kidnappings and adding: "The situation is evolving and deeply worrying."
+Irish Deputy Prime Minister Simon Harris said in a statement that the kidnapping of Ms Heraty and the others was "deeply worrying." He called for their immediate release.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_006_section_1_picture.png" width="1764" height="222" alt="" x="178" y="163" />
+        <bbox x_min="178" y_min="163" x_max="1942" y_max="385" />
+        <caption x="178" y="385" width="1764" height="30" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_006_section_2_picture.png" width="636" height="189" alt="" x="4782" y="173" />
+        <bbox x_min="4782" y_min="173" x_max="5418" y_max="362" />
+        <caption x="4782" y="362" width="636" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="200" y="601" width="708" height="747" />
+        <content_section id="2" type="body" x="181" y="725" width="808" height="3895" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="178" y="163" width="1764" height="222" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_006_section_1_picture.png" />
+        <media_section id="2" type="image" x="4782" y="173" width="636" height="189" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_006_section_2_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Eight people missing after gang raid on orphanage</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

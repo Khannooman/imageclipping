@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>20</pagenumber>
+    <origin_left>1923</origin_left>
+    <origin_top>3307</origin_top>
+    <width>2722</width>
+    <height>2022</height>
+    <fulltext>
+      <section type="caption" x="1923" y="3307" width="2722" height="56">
+        <p>Barry Holden and Glen Stead give a martial arts demonstration at St Peter’s CE Primary School, Darwen in 1991 as part of the s</p>
+      </section>
+      <section type="title" x="1959" y="3421" width="2476" height="327">
+        <p>It's back to school</p>
+      </section>
+      <section type="body" x="1926" y="3870" width="784" height="965">
+        <p>If you were a primary school pupil in Darwen in the early 1990s, then this selection of photos from the archive will bring back a few memories.
+From clowns in the classroom to pole cats for pupils to play with, it would appear there was a lot going on in Darwen’s schools in that period.
+If you have any photos of events atb your primary school from back in the day, we’d love to share them with Looking Back readers
+Perhaps you are on one of the photos or recognise someone who
+Don’t forget, you can email your memories and photos to bygones@nqnw.co.uk.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_020_section_13_picture.png" width="1667" height="1445" alt="" x="2789" y="3884" />
+        <bbox x_min="2789" y_min="3884" x_max="4456" y_max="5330" />
+        <caption x="2789" y="5330" width="1667" height="30">Hand mit Gemacht von: Christina Riederer; Drehscheibe, gespielt von: Susanne Heldin</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="caption" x="1923" y="3307" width="2722" height="56" />
+        <content_section id="2" type="title" x="1959" y="3421" width="2476" height="327" />
+        <content_section id="3" type="body" x="1926" y="3870" width="784" height="965" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2789" y="3884" width="1667" height="1445" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_020_section_13_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>It's back to school</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

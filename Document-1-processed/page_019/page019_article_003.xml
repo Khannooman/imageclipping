@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>19</pagenumber>
+    <origin_left>3380</origin_left>
+    <origin_top>327</origin_top>
+    <width>1033</width>
+    <height>4144</height>
+    <fulltext>
+      <section type="title" x="3380" y="327" width="1033" height="145">
+        <p>LOOKING BACK</p>
+      </section>
+      <section type="body" x="3542" y="758" width="835" height="3712">
+        <p>JULY 15
+862 St Swithin, Saxon Bishop of Winchester, died. He asked to be buried outside where rain could fall on his grave. Some 108 years later on this day, devoted monks decided to move the body. A sudden deluge drenched the funeral party and it rained for nearly seven weeks afterwards. The exhumation was abandoned.
+1099 Jerusalem was captured by the Crusaders, ending centuries of Muslim rule.
+1573 Inigo Jones, classical-style architect, was born in London.
+1606 Rembrandt (Harmenszoon van Rijn), Dutch painter, was born.
+1685 The Duke of Monmouth was executed for leading a rebellion against his uncle, James II.
+1815 Napoleon surrendered to Captain Maitland of the ship Bellerophon at Rochefort.
+1849 The first air raid in history occurred as Austria launched pilotless balloons against the city of Venice.
+1869 Margarine was patented in France by Hippolyte Mege Mouries of Paris.
+1912 National Insurance or social payment, devised by Lloyd George, began in Britain.
+1948 Alcoholics Anonymous was founded in London, having been in existence in America since 1935.
+1965 Close-up pictures of Mars were transmitted by TV from the Mariner IV satellite.
+1983 An attack at Orly Airport in Paris was launched by Armenian militant organisation ASALA, leaving eight people dead and 55 injured.
+2006 Twitter, later one of the largest social media platforms in the world, was launched.
+2014 A train derailed on the Moscow Metro, killing at least 24 and injuring more than 160 others.
+2018 France won their second World Cup title, defeating Croatia 4–2.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3380" y="327" width="1033" height="145" />
+        <content_section id="2" type="body" x="3542" y="758" width="835" height="3712" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>LOOKING BACK / ON THIS DAY</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

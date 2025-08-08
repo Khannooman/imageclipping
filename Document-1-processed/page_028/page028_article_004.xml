@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>28</pagenumber>
+    <origin_left>1935</origin_left>
+    <origin_top>597</origin_top>
+    <width>821</width>
+    <height>4898</height>
+    <fulltext>
+      <section type="title" x="2096" y="597" width="520" height="222">
+        <p>itv1</p>
+      </section>
+      <section type="body" x="1935" y="849" width="762" height="4646">
+        <p>6.00am Good Morning Britain News, current affairs and lifestyle features. (S) 9.00 Lorraine (S) 10.00 This Morning (S) 12.30pm Loose Women Topical debate from a female perspective. (S) 1.30 ITV News; Weather (S) 1.55 Regional News; Weather (S) 2.00 James Martin’s Midweek Menu The host gives a masterclass in salt-baking fish. (S) 3.00 Lingo Quiz, hosted by Adil Ray. (S) (R) 3.59 Local Weather (S) 4.00 Tipping Point Quiz, hosted by Ben Shephard. (S) (R) 5.00 The Chase Quiz show, hosted by Bradley Walsh. (S) (R) 6.00 Regional News; Weather (S) 6.30 ITV News; Weather (S) 7.30 Emmerdale Sarah thinks all hope is lost, Charity makes an offer, and John feels terrible about the week ahead. (S) 8.00 Midsomer Murders The annual Scarecrow Festival takes a grisly turn as bodies begin appearing on poles displayed alongside their straw creations. Barnaby and Winter’s investigation reveals rivalries that run deep and shows people will do just about anything to win. Neil Dudgeon stars. (S) (R) 10.00 ITV News At Ten (S) 10.30 Regional News (S) 10.45 Sycamore Gap: Britain’s Lost Landmark Tom Barton tells the full story of what happened on the night in September 2023 when Daniel Graham and Adam Carruthers cut down one of the nation’s best-known and best-loved trees. (S) 11.15 Noel Edmonds’ Kiwi Adventure Noel and Liz face new challenges as they fight to turn their business around, and the TV veteran’s love for cars and his legacy project are put to the test. Last in the series. (S) (R) 12.05am Tour De France Highlights A look back at the first 10 stages. (S) (R) 12.55 Shop On TV 3.00 Long Lost Family: Born Without Trace (S) (R) 3.50 Unwind With ITV (S) 5.05 Ninja Warrior UK Obstacle-course challenge. (S) (R)</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_028_section_10_picture.png" width="520" height="222" alt="" x="2096" y="597" />
+        <bbox x_min="2096" y_min="597" x_max="2616" y_max="819" />
+        <caption x="2096" y="819" width="520" height="22" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2096" y="597" width="520" height="222" />
+        <content_section id="2" type="body" x="1935" y="849" width="762" height="4646" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2096" y="597" width="520" height="222" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_028_section_10_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>itv1</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

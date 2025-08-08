@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>31</pagenumber>
+    <origin_left>389</origin_left>
+    <origin_top>4864</origin_top>
+    <width>3907</width>
+    <height>540</height>
+    <fulltext>
+      <section type="title" x="1155" y="4891" width="891" height="287">
+        <p>Finance from only £25.52 per month^</p>
+      </section>
+      <section type="body" x="389" y="4864" width="2032" height="540">
+        <p>ADJUSTAMATIC
+COMFORT YOU CONTROL
+*Terms and conditions apply. Selected products only. See website for more details.
+"Authorised and Regulated by the Financial Conduct Authority. Adjustamatic Beds Ltd - FCA AUTH is an introducer appointed representative of Propensio (a trading name of Propensio Finance UK Ltd). Finance available subject to status. The rate offered is always provisional and will depend upon your personal circumstances, the loan amount and term. Example based on £1,098. Sale Price, £0 deposit, 60 months, 14.9% APR, total repayable £1,531.20. Cost of borrowing is £433.20.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_031_section_15_picture.png" width="602" height="236" alt="" x="389" y="4865" />
+        <bbox x_min="389" y_min="4865" x_max="991" y_max="5101" />
+        <caption x="389" y="5101" width="602" height="30">ADJUSTAMATIC</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1155" y="4891" width="891" height="287" />
+        <content_section id="2" type="body" x="389" y="4864" width="2032" height="540" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="389" y="4865" width="602" height="236" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_031_section_15_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Finance from only £25.52 per month^</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

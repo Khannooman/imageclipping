@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>28</pagenumber>
+    <origin_left>236</origin_left>
+    <origin_top>609</origin_top>
+    <width>871</width>
+    <height>4878</height>
+
+    <fulltext>
+      <section type="title" x="524" y="609" width="279" height="205">
+        <p>BBC ONE</p>
+      </section>
+      <section type="body" x="236" y="813" width="811" height="4674">
+        <p>6.00am Breakfast (S) 9.30 Rip Off Britain: Scams (S) (R) 10.15 Fraud Squad (S) 10.45 Crimewatch Caught (S) (R) 11.15 Homes Under The Hammer (S) 12.15pm Bargain Hunt (S) (R) 1.00 BBC News At One; Weather (S) 1.35 Regional News; Weather (S) 1.45 BBC News At One; Weather (S) 2.00 Money For Nothing (S) 2.45 Escape To The Country A couple swap their London flat for something bigger in the East Midlands. (S) (R) 3.45 Garden Rescue (S) (R) 4.30 Bridge Of Lies (S) 5.15 Pointless Presented by Alexander Armstrong and Gok Wan. (S) (R) 6.00 BBC News At Six (S) 6.30 Regional News (S) 7.00 The World's Oldest Railway: Our Lives The work of the volunteers who keep the Tanfield Railway in Gateshead going, as they prepare for a special celebration for its 300th anniversary. (S) 7.30 EastEnders Julie arrives in Walford and demands to know what has happened to Nigel. When Jack talks to Oscar, he discovers more about his difficult relationship with his parents. (S) 8.00 EastEnders Phil and Julie continue to clash over her plan to take Nigel back to Scotland. (S) 8.30 Garden Rescue Charlie Dimmock and Lee Burkhill create a seaside inspired garden. (S) (R) 9.00 The Great British Sewing Bee New series. Sara Pascoe presents as a dozen new sewers show off their skills, starting by tackling tie-front blouses and using pleats in the made-to-measure challenge. (S) 10.00 BBC News At Ten (S) 10.30 Regional News (S) 10.40 FILM: Scent Of A Woman (1992) A blind former soldier pays a timid college student to accompany him on a wild weekend after which he plans to kill himself. Comedy drama, starring Al Pacino, Chris O’Donnell, Gabrielle Anwar and Philip Seymour Hoffman. (S) ★★★★ 1.10am Weather For The Week Ahead (S) 1.15 BBC News (S)</p>
+      </section>
+    </fulltext>
+
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_028_section_20_picture.png" width="849" height="633" alt="" x="258" y="2058" />
+        <bbox x_min="258" y_min="2058" x_max="1106" y_max="2691" />
+        <caption x="258" y="2691" width="849" height="33" />
+        <media_producer />
+      </media>
+    </medias>
+
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="524" y="609" width="279" height="205" />
+        <content_section id="2" type="body" x="236" y="813" width="811" height="4674" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="258" y="2058" width="849" height="633" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_028_section_20_picture.png" />
+      </media_sections>
+    </layout_structure>
+
+    <kicker />
+    <title>BBC ONE</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

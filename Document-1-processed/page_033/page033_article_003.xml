@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>33</pagenumber>
+    <origin_left>356</origin_left>
+    <origin_top>3304</origin_top>
+    <width>1146</width>
+    <height>877</height>
+    <fulltext>
+      <section type="title" x="423" y="3305" width="1020" height="393">
+        <p>Painter Decorator Interior Exterior,
+Quick Service</p>
+      </section>
+      <section type="body" x="356" y="3696" width="1145" height="485">
+        <p>30 years experience.
+Honest, reliable and local
+Contact Barry
+01254 457012  •  07794569070
+01282 500 330</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="423" y="3305" width="1020" height="393" />
+        <content_section id="2" type="body" x="356" y="3696" width="1145" height="485" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Painter Decorator Interior Exterior, Quick Service</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

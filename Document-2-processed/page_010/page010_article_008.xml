@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>10</pagenumber>
+    <origin_left>218</origin_left>
+    <origin_top>170</origin_top>
+    <width>5193</width>
+    <height>205</height>
+    <fulltext>
+      <section type="branding" x="218" y="172" width="742" height="197">
+        <p>Morning Star
+Wednesday
+August 6 2025</p>
+      </section>
+      <section type="branding" x="1542" y="170" width="1545" height="205">
+        <p>info | entertainment</p>
+      </section>
+      <section type="branding" x="4774" y="175" width="637" height="186">
+        <p>morningstaronline.co.uk
+morningstaronline
+@m_star_online</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_010_section_1_picture.png" width="742" height="197" alt="" x="218" y="172" />
+        <bbox x_min="218" y_min="172" x_max="959" y_max="369" />
+        <caption x="218" y="370" width="742" height="30">Morning Star | Wednesday August 6 2025</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_010_section_3_picture.png" width="637" height="186" alt="" x="4774" y="175" />
+        <bbox x_min="4774" y_min="175" x_max="5411" y_max="361" />
+        <caption x="4774" y="361" width="637" height="30">morningstaronline.co.uk
+morningstaronline
+@m_star_online</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="branding" x="218" y="172" width="742" height="197" />
+        <content_section id="2" type="branding" x="1542" y="170" width="1545" height="205" />
+        <content_section id="3" type="branding" x="4774" y="175" width="637" height="186" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="218" y="172" width="742" height="197" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_010_section_1_picture.png" />
+        <media_section id="2" type="image" x="4774" y="175" width="637" height="186" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_010_section_3_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Branding/Info Bar</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

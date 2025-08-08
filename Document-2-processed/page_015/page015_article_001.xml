@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>15</pagenumber>
+    <origin_left>146</origin_left>
+    <origin_top>591</origin_top>
+    <width>4403</width>
+    <height>3908</height>
+    <fulltext>
+      <section type="title" x="146" y="591" width="4403" height="680">
+        <p>MEN'S FOOTBALL
+FORMER ARSENAL PLAYER BAILED ON RAPE AND SEXUAL ASSAULT CHARGES</p>
+      </section>
+      <section type="body" x="156" y="1319" width="4381" height="3180">
+        <p>by Our Sports Desk
+FORMER Arsenal footballer Thomas Partey was granted conditional bail yesterday after appearing in court on rape and sexual assault charges.
+The Ghanaian midfielder, 32, has been charged with five counts of rape against two women, as well as a charge of sexual assault against a third woman.
+The alleged offences took place between 2021 and 2022, when he was an Arsenal player.
+Partey stood with his arms behind his back in the dock at Westminster magistrates’ court yesterday, wearing a black zip-neck jumper.
+The footballer, who gave his address as Potters Bar, showed no reaction as the charges were read out and was not asked to enter any pleas.
+His bail conditions include that he cannot contact any of the three women and must notify police of any permanent changes of address or international travel.
+It comes amid reports that Partey is set to join Spanish club Villarreal.
+As bail conditions were discussed in court, Chief Magistrate Paul Goldspring said: “I understand he’s no longer employed in this country and playing in Spain now.”
+Partey is due to appear at the Old Bailey on September 2.
+He was charged four days after leaving Arsenal when his contract expired at the end of June.
+A spokeswoman for Arsenal Supporters Against Sexual Violence said they were “profoundly disappointed” in the north London club for their handling of the matter.
+Speaking outside court, Honor Barber told the PA news agency: “We never wanted to be in a situation where the club that we love and the club that has values that we believe in was playing, week-in week-out, a player who is now facing court appearances on six counts of sexual violence.
+We protested outside almost every home game last season because we wanted to disrupt the wall of silence that the club has put up around this issue, and we did that because we want to support our club and feel happy and comfortable supporting our club.”
+Members of the group held a banner which read “Arsenal said: ‘We do the right thing’ then did nothing.”
+Barber said the group wanted Arsenal to publish their sexual violence policies, “suspend anyone under investigation for sexual offences” and “properly support the survivors.”
+The Metropolitan Police said it first received reports of an allegation of rape in February 2022.
+Partey’s lawyer Jenny Wiltshire previously said he “denies all the charges against him,” adding that he welcomed “the opportunity to finally clear his name.”
+He joined Arsenal from Atletico Madrid in 2020 in a transfer worth around £45 million. The defensive midfielder signed for the Spanish club in 2012 and made 188 appearances, as well as going out on loan to Mallorca and Leganes.
+He played 35 games for the north London club in the Premier League last season, scoring four goals.
+Partey has also made more than 50 appearances for Ghana including at the World Cup and the Africa Cup of Nations.
+An Arsenal spokesperson previously said: “The player's contract ended on June 30. Due to ongoing legal proceedings the club is unable to comment on the case”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_015_section_7_picture.png" width="3512" height="1991" alt="" x="1025" y="1312" />
+        <bbox x_min="1025" y_min="1312" x_max="4537" y_max="3303" />
+        <caption x="1025" y="3303" width="3512" height="30">SPEAKING UP: Members of Arsenal Supporters Against Sexual Violence outside of London’s magistrates’ court in Westminster yesterday. Arsenal Said: 'We Do the Right Thing' Then Did Nothing. (Banner shown in image). Background text repeated: love arsenal, hate rapists.</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="146" y="591" width="4403" height="680" />
+        <content_section id="2" type="body" x="156" y="1319" width="4381" height="3180" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1025" y="1312" width="3512" height="1991" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_015_section_7_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>FORMER ARSENAL PLAYER BAILED ON RAPE AND SEXUAL ASSAULT CHARGES</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

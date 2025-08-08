@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>19</pagenumber>
+    <origin_left>1058</origin_left>
+    <origin_top>3774</origin_top>
+    <width>2405</width>
+    <height>1689</height>
+    <fulltext>
+      <section type="title" x="1091" y="3774" width="2262" height="171">
+        <p>Civic hall looking good in summer sun</p>
+      </section>
+      <section type="body" x="1108" y="5312" width="2329" height="151">
+        <p>The flowers were in full bloom when this photo was taken of Whitworth Civic Hall in the summer of 1975. The civic centre had opened two years previously and would serve the town for 40 years before being destroyed in a fire in January 2013</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_019_section_19_picture.png" width="2405" height="1304" alt="" x="1058" y="3966" />
+        <bbox x_min="1058" y_min="3966" x_max="3462" y_max="5270" />
+        <caption x="1058" y="5270" width="2405" height="30">PETERHEAD CANTEEN HALL</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1091" y="3774" width="2262" height="171" />
+        <content_section id="2" type="body" x="1108" y="5312" width="2329" height="151" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1058" y="3966" width="2405" height="1304" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_019_section_19_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Civic hall looking good in summer sun</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

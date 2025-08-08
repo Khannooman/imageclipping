@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>33</pagenumber>
+    <origin_left>1676</origin_left>
+    <origin_top>3066</origin_top>
+    <width>1267</width>
+    <height>1844</height>
+    <fulltext>
+      <section type="title" x="1724" y="3066" width="1219" height="350">
+        <p>ROOF AND GUTTER REPAIRS</p>
+      </section>
+      <section type="body" x="1676" y="3431" width="1226" height="1479">
+        <p>• Small Jobs daily  • Rated tradesman
+• References available
+• All work guaranteed
+• Friendly, local and reliable
+• Affordable
+Check out our Google reviews
+Call Mr K McWilliams on:
+01254 492364 | 07568425666</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_033_section_63_picture.png" width="952" height="748" alt="" x="1850" y="3865" />
+        <bbox x_min="1850" y_min="3865" x_max="2802" y_max="4613" />
+        <caption x="1850" y="4613" width="952" height="0" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1724" y="3066" width="1219" height="350" />
+        <content_section id="2" type="body" x="1676" y="3431" width="1226" height="1479" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1850" y="3865" width="952" height="748" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_033_section_63_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>ROOF AND GUTTER REPAIRS</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

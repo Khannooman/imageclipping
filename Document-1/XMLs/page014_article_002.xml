@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>14</pagenumber>
+    <origin_left>293</origin_left>
+    <origin_top>2885</origin_top>
+    <width>2899</width>
+    <height>2506</height>
+
+    <fulltext>
+      <section type="title" x="293" y="2973" width="1330" height="165">
+        <p>NEW &amp; EXCLUSIVE! Pansy 'Top Wave'</p>
+      </section>
+      <section type="body" x="293" y="2973" width="2825" height="2409">
+        <p>The world’s FIRST fully trailing pansy with full sized fragrant XXL blooms!
+YouGarden has this variety on a WORLD EXCLUSIVE basis for 2025
+✔ EXCLUSIVE to YouGarden.
+✔ The world’s first large-flowered trailing pansy!
+✔ More vigorous and with 25% bigger blooms
+✔ Fast growing and totally reliable, with colour from autumn to spring
+✔ Perfect in baskets and containers
+✔ BUY 10, GET 10 FREE
+Say hello to a garden game-changer, Pansy ‘Top Wave’! The latest trailing pansy with full-sized flowers. See cascading waves of colour that last for months. Imagine the same vigorous trailing habit of Pansy ‘Cool Wave’, but with dramatically bigger, bolder blooms... Now 25% bigger!
+Pansy 'Top Wave' ITEM: 410233
+Supplied as 2 X 10 GARDEN READY PLANTS
+BUY 10 GET 10 FREE! £17.99 SAVE £17.99
+EXTRA BONUS OFFER BUY 10, GET 10 FREE
+Wallflower 'Sugar Rush'
+This breakthrough in autumn and winter bedding delivers astonishing results with little effort. Supplied as 2 x 10 garden ready plants. ITEM: 410019
+BUY 10 GET 10 FREE! JUST £14.99 SAVE £14.99!
+Full flowers for 10 months of the year - I’ve seen it with my own eyes! Totally cold weather resistant and the biggest pansy flowers I’ve ever seen
+Head Gardener, Peter McDermott
+We’ve got you covered with the YOUGARDEN DOUBLE GUARANTEE
+1 Unhappy with your order? Return it within 30 days and we’ll replace or refund in full. 2 Should any winter hardy plants perish thereafter, we’ll replace for free, you just pay the P&amp;P.
+★★★★★ 10 YEARS TRUSTED SERVICE with 136,000+ reviews feefo</p>
+      </section>
+    </fulltext>
+
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_014_section_33_picture.png" width="1365" height="1358" alt="" x="1827" y="2885" />
+        <bbox x_min="1827" y_min="2885" x_max="3192" y_max="4243" />
+        <caption x="1827" y="4243" width="1365" height="30">Pansy 'Top Wave' BUY 10, GET 10 FREE Top Wave 10 x Garden Ready £17.99 + P&amp;P BUY 10 GET 10 FREE SAVE £17.99</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_014_section_40_picture.png" width="600" height="405" alt="" x="320" y="4986" />
+        <bbox x_min="320" y_min="4986" x_max="920" y_max="5391" />
+        <caption x="320" y="5391" width="600" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="293" y="2973" width="1330" height="165" />
+        <content_section id="2" type="body" x="293" y="2973" width="2825" height="2409" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1827" y="2885" width="1365" height="1358" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_014_section_33_picture.png" />
+        <media_section id="2" type="image" x="320" y="4986" width="600" height="405" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_014_section_40_picture.png" />
+      </media_sections>
+    </layout_structure>
+
+    <kicker />
+    <title>NEW &amp; EXCLUSIVE! Pansy 'Top Wave'</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

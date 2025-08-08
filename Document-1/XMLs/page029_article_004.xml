@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>29</pagenumber>
+    <origin_left>964</origin_left>
+    <origin_top>2443</origin_top>
+    <width>907</width>
+    <height>1619</height>
+    <fulltext>
+      <section type="title" x="994" y="2443" width="126" height="62">
+        <p>ITV2</p>
+      </section>
+      <section type="body" x="964" y="2518" width="907" height="1544">
+        <p>6.00am CITV 7.45 Dinner Date 8.35 Georgia and Tommy: Baby Steps 9.30 The Only Way Is Essex 10.15 The Real Housewives of Miami 11.05 The Real Housewives of Salt Lake City 12.05pm Dinner Date 1.05 Georgia and Tommy: Baby Steps 2.05 The Only Way Is Essex 3.05 Million Dollar Listing: LA 4.00 The Real Housewives of Miami 5.00 The Real Housewives of Salt Lake City 6.00 Celebrity Catchphrase 7.00 Deal or No Deal 8.00 Million Dollar Listing: LA 9.00 Love Island 10.05 Transaction 10.35 Family Guy 11.35 American Dad! 12.35am Bob’s Burgers 1.05 Plebs 1.35 Transaction 2.05 Totally Bonkers Guinness World Records 2.35 Unwind with ITV 3.00 Teleshopping 4.00 Unwind with ITV 4.30 Teleshopping 5.00 Unwind with ITV</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="994" y="2443" width="126" height="62" />
+        <content_section id="2" type="body" x="964" y="2518" width="907" height="1544" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>ITV2</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

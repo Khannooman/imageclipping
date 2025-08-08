@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>10</pagenumber>
+    <origin_left>229</origin_left>
+    <origin_top>618</origin_top>
+    <width>4198</width>
+    <height>2194</height>
+    <fulltext>
+      <section type="title" x="246" y="618" width="4172" height="573">
+        <p>Great feeling for Abby as she works on celebrated series</p>
+      </section>
+      <section type="body" x="229" y="1302" width="2287" height="1510">
+        <p>By Shuaib Khan
+skhan@ngnw.co.uk
+
+AN ACCRINGTON film graduate has said she was ‘privileged’ to have worked on Channel 5’s All Creatures Great and Small.
+
+Abby Ward, 21, gained work experience in May and June this year on series six of the reboot of the popular series.
+The show has become a flagship series for Channel 5 in the UK and is also shown on PBS in the USA.
+Last week Abby graduated from the University of Central Lancashire with a BA (Hons) Filmmaking First Class Degree and said she had not realised how popular the show was.
+She said: “I had heard of the show and knew Channel 5 had created a reboot but honestly hadn’t realised just how big a following All Creatures Great and Small has.”
+
+Abby, who attended St Christopher's Church of England High School in Accrington and Burnley College, said: “People who’ve read the book or watched the original BBC series in the eighties love the new show.
+I feel unbelievably privileged to have had an opportunity to work on such a much-loved series. I met the whole crew in the studio in Yorkshire and while out on location around the Dales. I was even invited to the cast and crew quiz night in the local pub.”
+
+Film Buddy, who offer opportunities for work experience and one to one mentoring in the TV and film industry, encouraged Abby to take up the opportunity on All Creatures Great and Small.
+
+Abby added: “If you’re considering studying filmmaking, I would definitely recommend the course at the University of Central Lancashire. I have grown so much over the course and I feel much more confident entering the TV and film industry now.
+
+"The course leaders are enthusiastic and instilled a passion in me that I wanted to pursue. The Media Factory on the campus is also great and has all the equipment you need to explore your interests within filmmaking - from a TV studio to edit suites and a new cinema room.
+
+"I have an incredibly supportive girlfriend, Cara, who has been my cheerleader during my time at university.
+
+"It’s sad that my time at the University of Central Lancashire has come to an end but I’m really excited to see where my next chapter will take me."</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_010_section_9_picture.png" width="1877" height="1434" alt="" x="2550" y="1307" />
+        <bbox x_min="2550" y_min="1307" x_max="4427" y_max="2741" />
+        <caption x="2550" y="2741" width="1877" height="30">Abby Ward. Image: UCLan</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="246" y="618" width="4172" height="573" />
+        <content_section id="2" type="body" x="229" y="1302" width="2287" height="1510" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2550" y="1307" width="1877" height="1434" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_010_section_9_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Great feeling for Abby as she works on celebrated series</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

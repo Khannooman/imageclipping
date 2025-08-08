@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>2</pagenumber>
+    <origin_left>229</origin_left>
+    <origin_top>3072</origin_top>
+    <width>918</width>
+    <height>2067</height>
+    <fulltext>
+      <section type="title" x="242" y="3072" width="816" height="319">
+        <p>Whinney Hill clarification</p>
+      </section>
+      <section type="body" x="239" y="4434" width="895" height="705">
+        <p>On July 8, an article stated Whinney Hill tip would be closing.
+We would like to clarify the tip is not closing, but when Lancashire County Council’s contract with Suez expires in 2026, Lancs rubbish will no longer be taken at the site. It will continue to operate as a waste site operated by Suez.
+We would also like to clarify the landfill at the site will remain in situ for at least several decades, and will not cease to exist.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_002_section_21_picture.png" width="918" height="821" alt="" x="229" y="3468" />
+        <bbox x_min="229" y_min="3468" x_max="1147" y_max="4289" />
+        <caption x="229" y="4289" width="918" height="30">KITA
+
+WARNING</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="242" y="3072" width="816" height="319" />
+        <content_section id="2" type="body" x="239" y="4434" width="895" height="705" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="229" y="3468" width="918" height="821" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_002_section_21_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Whinney Hill clarification</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

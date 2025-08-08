@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>8</pagenumber>
+    <origin_left>227</origin_left>
+    <origin_top>4285</origin_top>
+    <width>4183</width>
+    <height>1179</height>
+    <fulltext>
+      <section type="body" x="227" y="4293" width="2063" height="1086">
+        <p />
+      </section>
+      <section type="body" x="2368" y="4285" width="2042" height="1096">
+        <p />
+      </section>
+      <section type="caption" x="247" y="5408" width="1905" height="56">
+        <p>Hundreds took part in the Shelter Colour run at Witton Park in Blackburn. Image: Nq/LT</p>
+      </section>
+      <section type="caption" x="2345" y="5408" width="846" height="55">
+        <p>The Shelter Colour run at Witton Park.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_008_section_30_picture.png" width="2063" height="1086" alt="" x="227" y="4293" />
+        <bbox x_min="227" y_min="4293" x_max="2290" y_max="5379" />
+        <caption x="227" y="5379" width="2063" height="30" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_008_section_32_picture.png" width="2042" height="1096" alt="" x="2368" y="4285" />
+        <bbox x_min="2368" y_min="4285" x_max="4411" y_max="5381" />
+        <caption x="2368" y="5381" width="2042" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="body" x="227" y="4293" width="2063" height="1086" />
+        <content_section id="2" type="body" x="2368" y="4285" width="2042" height="1096" />
+        <content_section id="3" type="caption" x="247" y="5408" width="1905" height="56" />
+        <content_section id="4" type="caption" x="2345" y="5408" width="846" height="55" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="227" y="4293" width="2063" height="1086" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_008_section_30_picture.png" />
+        <media_section id="2" type="image" x="2368" y="4285" width="2042" height="1096" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_008_section_32_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Shelter Colour Run Gallery</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

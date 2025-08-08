@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>17</pagenumber>
+    <origin_left>2357</origin_left>
+    <origin_top>278</origin_top>
+    <width>2032</width>
+    <height>1141</height>
+    <fulltext>
+      <section type="title" x="2357" y="1223" width="1988" height="196">
+        <p>FORMER TESXTILE MILL GIVEN NEW LIFE AS MUSEUM PAGE 24</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_017_section_3_picture.png" width="2016" height="893" alt="" x="2373" y="278" />
+        <bbox x_min="2373" y_min="278" x_max="4388" y_max="1171" />
+        <caption x="2373" y="1172" width="2016" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2357" y="1223" width="1988" height="196" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2373" y="278" width="2016" height="893" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_017_section_3_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>FORMER TESXTILE MILL GIVEN NEW LIFE AS MUSEUM</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

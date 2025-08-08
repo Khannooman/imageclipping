@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>25</pagenumber>
+    <origin_left>961</origin_left>
+    <origin_top>2859</origin_top>
+    <width>2699</width>
+    <height>1368</height>
+    
+    <fulltext>
+      <section type="title" x="964" y="2859" width="2669" height="150">
+        <p>Four dead after air accident at airport</p>
+      </section>
+      <section type="body" x="961" y="3098" width="1787" height="1129">
+        <p>FOUR people on board a plane that crashed shortly after taking off from London Southend Airport on Sunday died, the PA news agency understands.
+The crash, which happened at around 3.48pm, involved “one 12-metre plane”, Essex Police said.
+Images posted on social media showed a plume of fire and black smoke coming from the crash site, while witnesses described seeing a “fireball”.
+Zeusch Aviation, based at Lelystad Airport in the Netherlands, confirmed its SUZ1 flight had been “involved in an accident” at the airport. The statement said the company was “actively supporting the authorities with the investigation”, adding: “Our thoughts are with everyone who has been affected.”
+Zeusch Aviation’s website says the plane – a Beechcraft B200 Super King Air – can be used for medical flights to transport patients or organs. It has also been deployed for aerial mapping flights.
+The plane had flown from the Greek capital Athens to Pula in Croatia on Sunday before heading to Southend. It was scheduled to return to Lelystad on Sunday night.
+Southend Airport said its “thoughts are with those affected” by the crash.
+John Johnson, who was at the airport with his children and wife on Sunday, said they saw a “big fireball” after the plane crashed “headfirst into the ground”.
+Mr Johnson, from Billericay, told PA: “It took off and about three or four seconds after taking off, it started to bank heavily to its left, and then within a few seconds of that happening, it more or less inverted and crashed just headfirst into the ground. There was a big fireball.
+I’d say that we’re pretty shaken up. I just feel sad for the people who were on the plane and, of course, their loved ones and their family, our thoughts are with them.”
+An Air Accidents Investigation Branch spokeswoman said it has started an investigation into what happened.
+By Neil Lancefield and Sam Russell Press Association
+Zeusch Aviation’s website says the plane – a Beechcraft B200 Super King Air – can be used for medical flights to transport patients or organs. It has also been deployed for aerial mapping flights.</p>
+      </section>
+      <section type="body" x="2844" y="3088" width="816" height="1131">
+        <p>ort with his children and wife on unday, said they saw a “big fireball” fter the plane crashed “headfirst nto the ground”. Mr Johnson, from Billericay, told PA: “It took off and about three or four seconds after taking off, it started to bank heavily to its left, and then within a few seconds of that happening, it more or less inverted and crashed just headfirst into the ground. There was a big fireball. I’d say that we’re pretty shaken up. I just feel sad for the people who were on the plane and, of course, their loved ones and their family, our thoughts are with them.” An Air Accidents Investigation Branch spokeswoman said it has started an investigation into what happened.</p>
+      </section>
+    </fulltext>
+    
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="964" y="2859" width="2669" height="150" />
+        <content_section id="2" type="body" x="961" y="3098" width="1787" height="1129" />
+        <content_section id="3" type="body" x="2844" y="3088" width="816" height="1131" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    
+    <kicker />
+    <title>Four dead after air accident at airport</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>4</pagenumber>
+    <origin_left>222</origin_left>
+    <origin_top>621</origin_top>
+    <width>4205</width>
+    <height>3186</height>
+    <fulltext>
+      <section type="title" x="225" y="621" width="4190" height="604">
+        <p>‘Best Barber’ winner celebrates with his most loyal customer, 83</p>
+      </section>
+      <section type="body" x="222" y="1283" width="4205" height="1565">
+        <p>By Shuiaib Khan
+skhan@nqnw.co.uk
+A Blackburn barber was named the region’s best and he celebrated with a customer who has been coming to him for more than 40 years.
+Mick’s Barbers, in Johnson Street, came out on top in the Lancashire Telegraph competition to find the ‘Best Barber’. The competition aimed to shine a light on local businesses.
+Next year Mick Passerini will celebrate 40 years at the same location on the corner of Edmundson Street.
+One of his most loyal customers has been Sidney Hoyle, 83.
+Mr Hoyle said he was 18 when he first went to the barbers in the town centre in 1957. It was run by Ray Parsons and then Passerinis took over.
+“I first got my haircut by Mick when he was an apprentice. And then when he moved to Johnson Street I came here.
+“I am delighted that Mick has won. You can’t go wrong coming here. He is pleasant and he can do his job. It’s as simple as that.
+“I used to come every fortnight but now I come every three weeks.”
+Even more remarkable was that Mr Hoyle, who still has a full head of hair, has had the same haircut for 61 years.
+“I have always had a crew cut. Even through the seventies and the eighties. All the way through.
+“I used to play football so I guess it suited me.”
+Mick said: “He changed at Covid but it was always a crew cut.”
+Mr Hoyle, a father of three children who has five grandchildren and is a great grandad to one added, “It is lovely to be invited here to see Mick win this.”
+Mick’s is far more than just another barbers and has taken on an almost ‘iconic’ status of its own. It hosts one of the most unique interiors in the borough and is adorned with an array of classic Italian images from a bygone era of film and football.
+The shop has been revamped several times over the years but still includes some of Mick’s famous football and movie images, which adorn the walls.
+Mick opened the barbers in September 1986, just months after finishing school and said he charged 75p a cut.
+Mick said: “It is wonderful to be recognised in this way, and I would like to thank all our loyal customers who have supported us. But we have quite a few and too many to mention. I wish I could mention all of them.”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_004_section_5_picture.png" width="765" height="891" alt="" x="1062" y="1285" />
+        <bbox x_min="1062" y_min="1285" x_max="1827" y_max="2176" />
+        <caption x="1062" y="2176" width="765" height="30">Mick with Mr Hoyle, 83.</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_004_section_7_picture.png" width="1638" height="1140" alt="" x="2789" y="1282" />
+        <bbox x_min="2789" y_min="1282" x_max="4427" y_max="2422" />
+        <caption x="2789" y="2422" width="1638" height="30">Instagram BEST BARBER SHOP 2023 WINNER HAIR RAISERS, BRIXTON</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_004_section_28_picture.png" width="1778" height="856" alt="" x="256" y="2951" />
+        <bbox x_min="256" y_min="2951" x_max="2034" y_max="3807" />
+        <caption x="256" y="3807" width="1778" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="225" y="621" width="4190" height="604" />
+        <content_section id="2" type="body" x="222" y="1283" width="4205" height="1565" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1062" y="1285" width="765" height="891" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_004_section_5_picture.png" />
+        <media_section id="2" type="image" x="2789" y="1282" width="1638" height="1140" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_004_section_7_picture.png" />
+        <media_section id="3" type="image" x="256" y="2951" width="1778" height="856" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_004_section_28_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>‘Best Barber’ winner celebrates with his most loyal customer, 83</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

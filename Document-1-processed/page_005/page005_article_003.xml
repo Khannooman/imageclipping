@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>5</pagenumber>
+    <origin_left>222</origin_left>
+    <origin_top>4293</origin_top>
+    <width>2235</width>
+    <height>1194</height>
+    <fulltext>
+      <section type="title" x="222" y="4293" width="2093" height="59">
+        <p>Classrooms 'alight with purposeful learning' at this East Lancs school</p>
+      </section>
+      <section type="body" x="237" y="4460" width="2220" height="1027">
+        <p>AN East Lancashire primary, where “classrooms are alight with purposeful learning”, has been celebrated by Ofsted following a recent inspection.
+Ofsted no longer gives overall judgements to state-funded schools, but Sacred Heart Roman Catholic Academy, in Red Lane, Colne, was deemed to have maintained the standards set out at the previous inspection.
+Prior to the school converting to an academy in 2022, it had been graded as ‘good’, with this rating given across all five judgement criteria.
+In the most recent inspection, Ofsted praised how the school encouraged pupils to be curious about the world around them and to “let their light shine”.
+Inspectors said: “This school had high ambitions for pupils’ learning and development. Pupils rise to meet these expectations.
+Pupils are polite and respectful. They build positive relationships with one another and with staff. Pupils listen attentively and show high levels of respect.
+Classrooms are alight with purposeful learning. Pupils encourage each other diligently”.
+Ofsted noted that the school’s curriculum had been developed to foster a love of learning.
+This has been achieved carefully structured programme which identified the knowledge pupils are expected to learn.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_005_section_36_picture.png" width="755" height="691" alt="" x="944" y="4441" />
+        <bbox x_min="944" y_min="4441" x_max="1699" y_max="5132" />
+        <caption x="944" y="5133" width="755" height="30">Sacred Heart RC Academy.</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="222" y="4293" width="2093" height="59" />
+        <content_section id="2" type="body" x="237" y="4460" width="2220" height="1027" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="944" y="4441" width="755" height="691" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_005_section_36_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Classrooms 'alight with purposeful learning' at this East Lancs school</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>10</pagenumber>
+    <origin_left>346</origin_left>
+    <origin_top>2989</origin_top>
+    <width>4017</width>
+    <height>2478</height>
+    <fulltext>
+      <section type="title" x="388" y="3070" width="1807" height="385">
+        <p>Put the sure in your travel insurance!</p>
+      </section>
+      <section type="body" x="415" y="3526" width="1780" height="1941">
+        <p>Join over 12 million people we’ve helped feel travel-sure, including those with pre-existing medical conditions.
+- Pre-existing medical condition cover
+- Unlimited medical emergency expenses
+- Cancellation cover up to £15,000*
+- 24/7 medical emergency support
+- No upper age limits
+
+Trustpilot
+Over 440,000 Reviews Rated Excellent
+Eight Time Winner BRITISH TRAVEL AWARDS 2024 BEST COMPANY FOR TRAVEL INSURANCE
+0333 014 1185
+staysure.co.uk</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_010_section_27_picture.png" width="1624" height="792" alt="" x="2334" y="2989" />
+        <bbox x_min="2334" y_min="2989" x_max="3958" y_max="3781" />
+        <caption x="2334" y="3782" width="1624" height="30" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_010_section_28_picture.png" width="833" height="735" alt="" x="3510" y="3071" />
+        <bbox x_min="3510" y_min="3071" x_max="4343" y_max="3806" />
+        <caption x="3510" y="3807" width="833" height="30" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_010_section_29_picture.png" width="2079" height="1610" alt="" x="2284" y="3830" />
+        <bbox x_min="2284" y_min="3830" x_max="4363" y_max="5440" />
+        <caption x="2284" y="5441" width="2079" height="30">Staysure™</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_010_section_30_picture.png" width="1298" height="1030" alt="" x="346" y="4239" />
+        <bbox x_min="346" y_min="4239" x_max="1644" y_max="5269" />
+        <caption x="346" y="5270" width="1298" height="30">✓ No upper age limits
+Trustpilot
+Over 440,000 Reviews
+Rated Excellent
+Eight Time Winner
+BRITISH TRAVEL AWARDS 2023
+BEST COMPANY FOR TRAVEL INSURANCE
+0333 014 1185
+staysure.co.uk</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="388" y="3070" width="1807" height="385" />
+        <content_section id="2" type="body" x="415" y="3526" width="1780" height="1941" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2334" y="2989" width="1624" height="792" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_010_section_27_picture.png" />
+        <media_section id="2" type="image" x="3510" y="3071" width="833" height="735" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_010_section_28_picture.png" />
+        <media_section id="3" type="image" x="2284" y="3830" width="2079" height="1610" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_010_section_29_picture.png" />
+        <media_section id="4" type="image" x="346" y="4239" width="1298" height="1030" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_010_section_30_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Put the sure in your travel insurance!</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

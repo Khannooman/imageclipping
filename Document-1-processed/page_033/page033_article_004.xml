@@ -1,0 +1,47 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>33</pagenumber>
+    <origin_left>278</origin_left>
+    <origin_top>4232</origin_top>
+    <width>1296</width>
+    <height>572</height>
+    <fulltext>
+      <section type="title" x="278" y="4354" width="1296" height="20">
+        <p>PLASTERING WORK WANTED</p>
+      </section>
+      <section type="body" x="278" y="4374" width="1296" height="430">
+        <p>Plus Painting and Decorating. Flatpack Building Available. Pointing, Flagging and small brickwork jobs. Tiling. Plus Garden Work and any odd jobs.
+Call: Mr Mawdsley 01254 879470
+NVQ Level 3 / 30 Years Experience</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="278" y="4354" width="1296" height="20"/>
+        <content_section id="2" type="body" x="278" y="4374" width="1296" height="430"/>
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>PLASTERING WORK WANTED</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,60 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>38</pagenumber>
+    <origin_left>999</origin_left>
+    <origin_top>4019</origin_top>
+    <width>3460</width>
+    <height>2475</height>
+    <fulltext>
+      <section type="title" x="999" y="4019" width="3459" height="174">
+        <p>Squad’s ESC slots explained and potential transfer impact</p>
+      </section>
+      <section type="body" x="999" y="4019" width="3459" height="1463">
+        <p>ROVERS have one ESC slot left to use this summer as they continue their European transfer policy. Head coach Valerien Ismael has three new faces in his squad, Dion De Neve, Sidnei Tavares and Ryan Alebiosu. And there will be more incomings and outgoings in the next seven weeks of the transfer window.
+With another surge of foreign imports, Rovers fans have been wondering how this impacts their ESC slots. For those unfamiliar, an ESC slot allows clubs to sign a player who does not meet the threshold for a GBE work permit after changes to the law following Brexit. Entering the summer, Rovers are believed to have one slot available. That is because Yuki Ohashi has played a significant enough portion of league minutes to have his ESC slot converted into a GBE work permit, as per the rules.
+That was not the case for Augustus would occupy their final ESC slot. That result means the balance and could rumble on after concerns surrounding his medical. If Rovers pursued it, they would be unable to sign anyone else who does not automatically qualify for a GBE work permit, without an exit.
+Three players cannot convert, as Ohashi did, until next summer. So the only way to free up more slots would be to sell those three players. Regardless, it leaves Rovers with one place still available.
+Fortunately, De Neve, Tavares and Alebiosu all qualify for GBE work permits as they played in Band 1-5 leagues when they were signed. Tavares and Alebiosu spent their youth careers in England at Leicester City and Arsenal, respectively, which helps, too.
+The defender qualifies due to the Polish club’s run in Europe last season. However, as a new European campaign has begun, his eligibility will soon be dictated by how Legia perform in the 2025/26 iteration of the competition.
+This information is not publicly available and so while it is deducible from the criteria set out, only Rovers know exactly how the land lies.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_038_section_37_picture.png" width="854" height="1108" alt="" x="1002" y="4246"/>
+        <bbox x_min="1002" y_min="4246" x_max="1856" y_max="5354"/>
+        <caption x="1002" y="5354" width="854" height="30">New Blackburn Rovers signing, Ryan Alebiosu</caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="999" y="4019" width="3459" height="174"/>
+        <content_section id="2" type="body" x="999" y="4019" width="3459" height="1463"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1002" y="4246" width="854" height="1108" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_038_section_37_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>Squad’s ESC slots explained and potential transfer impact</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

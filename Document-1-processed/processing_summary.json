@@ -1,0 +1,5223 @@
+{
+  "output_directory": "Document-1-processed",
+  "total_pages": 40,
+  "total_articles": 203,
+  "articles_by_page": {
+    "34": [
+      {
+        "title": "FOR SALE",
+        "bounding_box": {
+          "x": 1720,
+          "y": 2175,
+          "width": 1195,
+          "height": 685
+        },
+        "page_number": 34,
+        "xml_filename": "page034_article_005.xml"
+      },
+      {
+        "title": "WALSH’S ROOFING AND PROPERTY MAINTENANCE",
+        "bounding_box": {
+          "x": 275,
+          "y": 432,
+          "width": 1314,
+          "height": 1560
+        },
+        "page_number": 34,
+        "xml_filename": "page034_article_001.xml"
+      },
+      {
+        "title": "MOTORS Trade",
+        "bounding_box": {
+          "x": 1706,
+          "y": 3266,
+          "width": 1315,
+          "height": 749
+        },
+        "page_number": 34,
+        "xml_filename": "page034_article_011.xml"
+      },
+      {
+        "title": "MISCELLANEOUS Sales",
+        "bounding_box": {
+          "x": 1603,
+          "y": 1003,
+          "width": 1363,
+          "height": 1028
+        },
+        "page_number": 34,
+        "xml_filename": "page034_article_004.xml"
+      },
+      {
+        "title": "Are you a tradesperson looking to advertise",
+        "bounding_box": {
+          "x": 3207,
+          "y": 649,
+          "width": 1056,
+          "height": 706
+        },
+        "page_number": 34,
+        "xml_filename": "page034_article_006.xml"
+      },
+      {
+        "title": "Hire Smarter, Not Harder with jobs24",
+        "bounding_box": {
+          "x": 375,
+          "y": 4492,
+          "width": 1105,
+          "height": 877
+        },
+        "page_number": 34,
+        "xml_filename": "page034_article_008.xml"
+      },
+      {
+        "title": "TRAVEL Services",
+        "bounding_box": {
+          "x": 250,
+          "y": 2340,
+          "width": 1270,
+          "height": 1087
+        },
+        "page_number": 34,
+        "xml_filename": "page034_article_007.xml"
+      },
+      {
+        "title": "LOCALiQ Advert",
+        "bounding_box": {
+          "x": 3312,
+          "y": 3263,
+          "width": 837,
+          "height": 2026
+        },
+        "page_number": 34,
+        "xml_filename": "page034_article_012.xml"
+      },
+      {
+        "title": "Public Notice Portal",
+        "bounding_box": {
+          "x": 1701,
+          "y": 4082,
+          "width": 1307,
+          "height": 1380
+        },
+        "page_number": 34,
+        "xml_filename": "page034_article_009.xml"
+      },
+      {
+        "title": "Other Classified",
+        "bounding_box": {
+          "x": 1609,
+          "y": 325,
+          "width": 1302,
+          "height": 583
+        },
+        "page_number": 34,
+        "xml_filename": "page034_article_003.xml"
+      },
+      {
+        "title": "PROBATE & Trustee",
+        "bounding_box": {
+          "x": 1642,
+          "y": 4749,
+          "width": 480,
+          "height": 713
+        },
+        "page_number": 34,
+        "xml_filename": "page034_article_010.xml"
+      }
+    ],
+    "13": [
+      {
+        "title": "Advertisements & Branding",
+        "bounding_box": {
+          "x": 227,
+          "y": 235,
+          "width": 4198,
+          "height": 384
+        },
+        "page_number": 13,
+        "xml_filename": "page013_article_006.xml"
+      },
+      {
+        "title": "VE DAY 80: POPPIES AT THE TOWER OF LONDON",
+        "bounding_box": {
+          "x": 3032,
+          "y": 3841,
+          "width": 1309,
+          "height": 1486
+        },
+        "page_number": 13,
+        "xml_filename": "page013_article_005.xml"
+      },
+      {
+        "title": "Football club in talks with council over land purchase",
+        "bounding_box": {
+          "x": 533,
+          "y": 623,
+          "width": 3953,
+          "height": 2204
+        },
+        "page_number": 13,
+        "xml_filename": "page013_article_002.xml"
+      },
+      {
+        "title": "DURHAM HOLY ISLAND & BEAMISH",
+        "bounding_box": {
+          "x": 283,
+          "y": 3234,
+          "width": 1344,
+          "height": 1361
+        },
+        "page_number": 13,
+        "xml_filename": "page013_article_003.xml"
+      },
+      {
+        "title": "Family tickets extended",
+        "bounding_box": {
+          "x": 231,
+          "y": 623,
+          "width": 4255,
+          "height": 2196
+        },
+        "page_number": 13,
+        "xml_filename": "page013_article_001.xml"
+      },
+      {
+        "title": "HEART OF ENGLAND STAMFORD, STRATFORD & RUTLAND WATER CRUISE",
+        "bounding_box": {
+          "x": 1666,
+          "y": 3794,
+          "width": 1328,
+          "height": 1113
+        },
+        "page_number": 13,
+        "xml_filename": "page013_article_004.xml"
+      }
+    ],
+    "27": [
+      {
+        "title": "Hood than a horse’s rear end!",
+        "bounding_box": {
+          "x": 176,
+          "y": 863,
+          "width": 4259,
+          "height": 4628
+        },
+        "page_number": 27,
+        "xml_filename": "page027_article_001.xml"
+      },
+      {
+        "title": "Fondness for past coach outings",
+        "bounding_box": {
+          "x": 2689,
+          "y": 3041,
+          "width": 1692,
+          "height": 2395
+        },
+        "page_number": 27,
+        "xml_filename": "page027_article_002.xml"
+      },
+      {
+        "title": "Do you have a memory you’d like to share on this topic?",
+        "bounding_box": {
+          "x": 2687,
+          "y": 420,
+          "width": 1734,
+          "height": 339
+        },
+        "page_number": 27,
+        "xml_filename": "page027_article_003.xml"
+      }
+    ],
+    "35": [
+      {
+        "title": "3.00 thirskracecourse.net Handicap (Class 5)",
+        "bounding_box": {
+          "x": 3433,
+          "y": 3003,
+          "width": 1015,
+          "height": 691
+        },
+        "page_number": 35,
+        "xml_filename": "page035_article_004.xml"
+      },
+      {
+        "title": "THIRSK TODAY",
+        "bounding_box": {
+          "x": 2407,
+          "y": 2293,
+          "width": 946,
+          "height": 795
+        },
+        "page_number": 35,
+        "xml_filename": "page035_article_003.xml"
+      },
+      {
+        "title": "NOTTINGHAM TODAY - Army Benevolent Fund Nursery (Class 5)",
+        "bounding_box": {
+          "x": 2395,
+          "y": 3218,
+          "width": 987,
+          "height": 423
+        },
+        "page_number": 35,
+        "xml_filename": "page035_article_006.xml"
+      },
+      {
+        "title": "Branding and Date Header",
+        "bounding_box": {
+          "x": 220,
+          "y": 230,
+          "width": 4180,
+          "height": 68
+        },
+        "page_number": 35,
+        "xml_filename": "page035_article_005.xml"
+      },
+      {
+        "title": "NOTTINGHAM TODAY - PricedUp EBF Maiden Fillies’ Stakes (4)",
+        "bounding_box": {
+          "x": 1313,
+          "y": 2292,
+          "width": 1153,
+          "height": 707
+        },
+        "page_number": 35,
+        "xml_filename": "page035_article_008.xml"
+      },
+      {
+        "title": "Branding: Section Labels (Green Bars)",
+        "bounding_box": {
+          "x": 0,
+          "y": 367,
+          "width": 4659,
+          "height": 47
+        },
+        "page_number": 35,
+        "xml_filename": "page035_article_007.xml"
+      },
+      {
+        "title": "NOTTINGHAM TODAY",
+        "bounding_box": {
+          "x": 228,
+          "y": 2135,
+          "width": 1059,
+          "height": 1359
+        },
+        "page_number": 35,
+        "xml_filename": "page035_article_002.xml"
+      }
+    ],
+    "12": [
+      {
+        "title": "Most read",
+        "bounding_box": {
+          "x": 265,
+          "y": 2861,
+          "width": 793,
+          "height": 1275
+        },
+        "page_number": 12,
+        "xml_filename": "page012_article_002.xml"
+      },
+      {
+        "title": "Picture of the day",
+        "bounding_box": {
+          "x": 1215,
+          "y": 1127,
+          "width": 3240,
+          "height": 1945
+        },
+        "page_number": 12,
+        "xml_filename": "page012_article_003.xml"
+      },
+      {
+        "title": "CONTACT US / COMPLAINTS: WHO TO CONTACT",
+        "bounding_box": {
+          "x": 204,
+          "y": 4226,
+          "width": 4175,
+          "height": 1024
+        },
+        "page_number": 12,
+        "xml_filename": "page012_article_005.xml"
+      },
+      {
+        "title": "OUR POLICY",
+        "bounding_box": {
+          "x": 266,
+          "y": 5338,
+          "width": 4152,
+          "height": 144
+        },
+        "page_number": 12,
+        "xml_filename": "page012_article_006.xml"
+      },
+      {
+        "title": "Why is hot weather such a problem?",
+        "bounding_box": {
+          "x": 1211,
+          "y": 3315,
+          "width": 3207,
+          "height": 855
+        },
+        "page_number": 12,
+        "xml_filename": "page012_article_004.xml"
+      },
+      {
+        "title": "Online views",
+        "bounding_box": {
+          "x": 247,
+          "y": 1155,
+          "width": 878,
+          "height": 1708
+        },
+        "page_number": 12,
+        "xml_filename": "page012_article_001.xml"
+      }
+    ],
+    "5": [
+      {
+        "title": "Branding/Date/Website",
+        "bounding_box": {
+          "x": 224,
+          "y": 235,
+          "width": 4211,
+          "height": 227
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_005.xml"
+      },
+      {
+        "title": "Two held after crash man hurt",
+        "bounding_box": {
+          "x": 3724,
+          "y": 744,
+          "width": 705,
+          "height": 2012
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_002.xml"
+      },
+      {
+        "title": "New restaurant brings an Afghan taste to town",
+        "bounding_box": {
+          "x": 218,
+          "y": 624,
+          "width": 3857,
+          "height": 3268
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_001.xml"
+      },
+      {
+        "title": "BLACKPOOL BY COACH / HALF BOARD WEEKEND BREAKS AT THE ELGIN",
+        "bounding_box": {
+          "x": 2650,
+          "y": 2959,
+          "width": 1709,
+          "height": 2528
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_004.xml"
+      },
+      {
+        "title": "Classrooms 'alight with purposeful learning' at this East Lancs school",
+        "bounding_box": {
+          "x": 222,
+          "y": 4293,
+          "width": 2235,
+          "height": 1194
+        },
+        "page_number": 5,
+        "xml_filename": "page005_article_003.xml"
+      }
+    ],
+    "18": [
+      {
+        "title": "LOOKING BACK",
+        "bounding_box": {
+          "x": 237,
+          "y": 336,
+          "width": 1068,
+          "height": 146
+        },
+        "page_number": 18,
+        "xml_filename": "page018_article_003.xml"
+      },
+      {
+        "title": "Showtime for the county",
+        "bounding_box": {
+          "x": 265,
+          "y": 3803,
+          "width": 4098,
+          "height": 1619
+        },
+        "page_number": 18,
+        "xml_filename": "page018_article_002.xml"
+      },
+      {
+        "title": "Lancashire Telegraph Branding & Date",
+        "bounding_box": {
+          "x": 221,
+          "y": 238,
+          "width": 4181,
+          "height": 66
+        },
+        "page_number": 18,
+        "xml_filename": "page018_article_004.xml"
+      },
+      {
+        "title": "East Lancashire from the air",
+        "bounding_box": {
+          "x": 233,
+          "y": 669,
+          "width": 4185,
+          "height": 3074
+        },
+        "page_number": 18,
+        "xml_filename": "page018_article_001.xml"
+      }
+    ],
+    "32": [
+      {
+        "title": "Family Announcements",
+        "bounding_box": {
+          "x": 240,
+          "y": 429,
+          "width": 2771,
+          "height": 475
+        },
+        "page_number": 32,
+        "xml_filename": "page032_article_001.xml"
+      },
+      {
+        "title": "Our team are here to help and guide you and your family during this difficult time",
+        "bounding_box": {
+          "x": 293,
+          "y": 2588,
+          "width": 1283,
+          "height": 803
+        },
+        "page_number": 32,
+        "xml_filename": "page032_article_005.xml"
+      },
+      {
+        "title": "In loving memory of those who are forever in our hearts...",
+        "bounding_box": {
+          "x": 1715,
+          "y": 2175,
+          "width": 1212,
+          "height": 920
+        },
+        "page_number": 32,
+        "xml_filename": "page032_article_006.xml"
+      },
+      {
+        "title": "PEMBERTON Lilian (née Orr)",
+        "bounding_box": {
+          "x": 3096,
+          "y": 485,
+          "width": 1287,
+          "height": 2137
+        },
+        "page_number": 32,
+        "xml_filename": "page032_article_004.xml"
+      },
+      {
+        "title": "To remember your loved one is to never forget them..",
+        "bounding_box": {
+          "x": 3089,
+          "y": 2749,
+          "width": 1037,
+          "height": 642
+        },
+        "page_number": 32,
+        "xml_filename": "page032_article_007.xml"
+      },
+      {
+        "title": "BARON Caroline",
+        "bounding_box": {
+          "x": 209,
+          "y": 974,
+          "width": 1774,
+          "height": 1888
+        },
+        "page_number": 32,
+        "xml_filename": "page032_article_002.xml"
+      },
+      {
+        "title": "ALDEN PUB / ALDERSON & HORAN FUNERAL SERVICES",
+        "bounding_box": {
+          "x": 3162,
+          "y": 3687,
+          "width": 1114,
+          "height": 1683
+        },
+        "page_number": 32,
+        "xml_filename": "page032_article_009.xml"
+      },
+      {
+        "title": "FUNERAL Directors",
+        "bounding_box": {
+          "x": 244,
+          "y": 3477,
+          "width": 2759,
+          "height": 1929
+        },
+        "page_number": 32,
+        "xml_filename": "page032_article_008.xml"
+      },
+      {
+        "title": "JENKINSON Irene (formerly Jackson)",
+        "bounding_box": {
+          "x": 1684,
+          "y": 974,
+          "width": 1305,
+          "height": 1027
+        },
+        "page_number": 32,
+        "xml_filename": "page032_article_003.xml"
+      }
+    ],
+    "23": [
+      {
+        "title": "First steps to building the Tower took place",
+        "bounding_box": {
+          "x": 225,
+          "y": 3209,
+          "width": 4207,
+          "height": 2271
+        },
+        "page_number": 23,
+        "xml_filename": "page023_article_002.xml"
+      },
+      {
+        "title": "Tuesday July 15, 2025",
+        "bounding_box": {
+          "x": 230,
+          "y": 238,
+          "width": 518,
+          "height": 59
+        },
+        "page_number": 23,
+        "xml_filename": "page023_article_005.xml"
+      },
+      {
+        "title": "lancashiretelegraph.co.uk",
+        "bounding_box": {
+          "x": 2094,
+          "y": 248,
+          "width": 543,
+          "height": 57
+        },
+        "page_number": 23,
+        "xml_filename": "page023_article_004.xml"
+      },
+      {
+        "title": "Lancashire Telegraph / 23",
+        "bounding_box": {
+          "x": 3785,
+          "y": 236,
+          "width": 619,
+          "height": 59
+        },
+        "page_number": 23,
+        "xml_filename": "page023_article_003.xml"
+      },
+      {
+        "title": "LOOKING BACK",
+        "bounding_box": {
+          "x": 163,
+          "y": 329,
+          "width": 4336,
+          "height": 2807
+        },
+        "page_number": 23,
+        "xml_filename": "page023_article_001.xml"
+      }
+    ],
+    "29": [
+      {
+        "title": "ITV3",
+        "bounding_box": {
+          "x": 1096,
+          "y": 4090,
+          "width": 801,
+          "height": 396
+        },
+        "page_number": 29,
+        "xml_filename": "page029_article_007.xml"
+      },
+      {
+        "title": "RADIO",
+        "bounding_box": {
+          "x": 240,
+          "y": 4556,
+          "width": 4156,
+          "height": 926
+        },
+        "page_number": 29,
+        "xml_filename": "page029_article_010.xml"
+      },
+      {
+        "title": "SKY SPORTS MAIN EVENT",
+        "bounding_box": {
+          "x": 2739,
+          "y": 3393,
+          "width": 1697,
+          "height": 1105
+        },
+        "page_number": 29,
+        "xml_filename": "page029_article_008.xml"
+      },
+      {
+        "title": "BBC3",
+        "bounding_box": {
+          "x": 240,
+          "y": 2443,
+          "width": 790,
+          "height": 885
+        },
+        "page_number": 29,
+        "xml_filename": "page029_article_003.xml"
+      },
+      {
+        "title": "Coronation Street / ITV3 / FILM4",
+        "bounding_box": {
+          "x": 1922,
+          "y": 2428,
+          "width": 1555,
+          "height": 2057
+        },
+        "page_number": 29,
+        "xml_filename": "page029_article_005.xml"
+      },
+      {
+        "title": "ITV2",
+        "bounding_box": {
+          "x": 964,
+          "y": 2443,
+          "width": 907,
+          "height": 1619
+        },
+        "page_number": 29,
+        "xml_filename": "page029_article_004.xml"
+      },
+      {
+        "title": "Bake Off: The Professionals, Channel 4 8pm",
+        "bounding_box": {
+          "x": 2684,
+          "y": 1675,
+          "width": 1689,
+          "height": 695
+        },
+        "page_number": 29,
+        "xml_filename": "page029_article_002.xml"
+      },
+      {
+        "title": "STREAMING HIGHLIGHT",
+        "bounding_box": {
+          "x": 3610,
+          "y": 2443,
+          "width": 737,
+          "height": 1188
+        },
+        "page_number": 29,
+        "xml_filename": "page029_article_009.xml"
+      },
+      {
+        "title": "TODAY'S TV NEWS",
+        "bounding_box": {
+          "x": 239,
+          "y": 611,
+          "width": 4204,
+          "height": 1763
+        },
+        "page_number": 29,
+        "xml_filename": "page029_article_001.xml"
+      },
+      {
+        "title": "BBC4",
+        "bounding_box": {
+          "x": 228,
+          "y": 3350,
+          "width": 812,
+          "height": 1136
+        },
+        "page_number": 29,
+        "xml_filename": "page029_article_006.xml"
+      }
+    ],
+    "28": [
+      {
+        "title": "BBC ONE",
+        "bounding_box": {
+          "x": 236,
+          "y": 609,
+          "width": 871,
+          "height": 4878
+        },
+        "page_number": 28,
+        "xml_filename": "page028_article_002.xml"
+      },
+      {
+        "title": "BBC TWO",
+        "bounding_box": {
+          "x": 1073,
+          "y": 616,
+          "width": 1047,
+          "height": 4873
+        },
+        "page_number": 28,
+        "xml_filename": "page028_article_003.xml"
+      },
+      {
+        "title": "TODAY'S TELEVISION",
+        "bounding_box": {
+          "x": 224,
+          "y": 231,
+          "width": 4189,
+          "height": 306
+        },
+        "page_number": 28,
+        "xml_filename": "page028_article_001.xml"
+      },
+      {
+        "title": "Branding and Date",
+        "bounding_box": {
+          "x": 225,
+          "y": 231,
+          "width": 4186,
+          "height": 69
+        },
+        "page_number": 28,
+        "xml_filename": "page028_article_007.xml"
+      },
+      {
+        "title": "4",
+        "bounding_box": {
+          "x": 2761,
+          "y": 593,
+          "width": 837,
+          "height": 4895
+        },
+        "page_number": 28,
+        "xml_filename": "page028_article_005.xml"
+      },
+      {
+        "title": "itv1",
+        "bounding_box": {
+          "x": 1935,
+          "y": 597,
+          "width": 821,
+          "height": 4898
+        },
+        "page_number": 28,
+        "xml_filename": "page028_article_004.xml"
+      }
+    ],
+    "3": [
+      {
+        "title": "Lancashire Telegraph / NEWS",
+        "bounding_box": {
+          "x": 3804,
+          "y": 235,
+          "width": 623,
+          "height": 226
+        },
+        "page_number": 3,
+        "xml_filename": "page003_article_002.xml"
+      },
+      {
+        "title": "10% OFF YOUR FIRST PURCHASE WITH A DIY CARD Brewer's",
+        "bounding_box": {
+          "x": 2679,
+          "y": 4594,
+          "width": 1670,
+          "height": 825
+        },
+        "page_number": 3,
+        "xml_filename": "page003_article_006.xml"
+      },
+      {
+        "title": "Showing pride in blazing heat",
+        "bounding_box": {
+          "x": 223,
+          "y": 2862,
+          "width": 2303,
+          "height": 3625
+        },
+        "page_number": 3,
+        "xml_filename": "page003_article_001.xml"
+      },
+      {
+        "title": "paint & wallpaper",
+        "bounding_box": {
+          "x": 2632,
+          "y": 2899,
+          "width": 1807,
+          "height": 1403
+        },
+        "page_number": 3,
+        "xml_filename": "page003_article_005.xml"
+      },
+      {
+        "title": "Tuesday July 15, 2025",
+        "bounding_box": {
+          "x": 245,
+          "y": 236,
+          "width": 520,
+          "height": 63
+        },
+        "page_number": 3,
+        "xml_filename": "page003_article_003.xml"
+      },
+      {
+        "title": "PHOTO FEATURE",
+        "bounding_box": {
+          "x": 214,
+          "y": 637,
+          "width": 4209,
+          "height": 2045
+        },
+        "page_number": 3,
+        "xml_filename": "page003_article_004.xml"
+      }
+    ],
+    "36": [
+      {
+        "title": "Umpires can move",
+        "bounding_box": {
+          "x": 191,
+          "y": 290,
+          "width": 752,
+          "height": 5163
+        },
+        "page_number": 36,
+        "xml_filename": "page036_article_001.xml"
+      },
+      {
+        "title": "Read in the box seat after Social Circle’s slip",
+        "bounding_box": {
+          "x": 968,
+          "y": 1289,
+          "width": 3440,
+          "height": 3144
+        },
+        "page_number": 36,
+        "xml_filename": "page036_article_002.xml"
+      },
+      {
+        "title": "Tuesday July 15, 2025",
+        "bounding_box": {
+          "x": 3881,
+          "y": 234,
+          "width": 528,
+          "height": 63
+        },
+        "page_number": 36,
+        "xml_filename": "page036_article_006.xml"
+      },
+      {
+        "title": "Green stars with bat and ball as Red Rose bounce back",
+        "bounding_box": {
+          "x": 1013,
+          "y": 4294,
+          "width": 3423,
+          "height": 1180
+        },
+        "page_number": 36,
+        "xml_filename": "page036_article_003.xml"
+      },
+      {
+        "title": "lancashiretelegraph.co.uk",
+        "bounding_box": {
+          "x": 2054,
+          "y": 234,
+          "width": 597,
+          "height": 64
+        },
+        "page_number": 36,
+        "xml_filename": "page036_article_005.xml"
+      },
+      {
+        "title": "CRICKET",
+        "bounding_box": {
+          "x": 249,
+          "y": 289,
+          "width": 633,
+          "height": 133
+        },
+        "page_number": 36,
+        "xml_filename": "page036_article_004.xml"
+      }
+    ],
+    "38": [
+      {
+        "title": "Lancashire Telegraph OVED",
+        "bounding_box": {
+          "x": 252,
+          "y": 265,
+          "width": 572,
+          "height": 136
+        },
+        "page_number": 38,
+        "xml_filename": "page038_article_004.xml"
+      },
+      {
+        "title": "Kristi eyeing challenge for a regular first-team spot",
+        "bounding_box": {
+          "x": 975,
+          "y": 656,
+          "width": 3466,
+          "height": 3283
+        },
+        "page_number": 38,
+        "xml_filename": "page038_article_002.xml"
+      },
+      {
+        "title": "lancashiretelegraph.co.uk",
+        "bounding_box": {
+          "x": 2074,
+          "y": 241,
+          "width": 575,
+          "height": 59
+        },
+        "page_number": 38,
+        "xml_filename": "page038_article_005.xml"
+      },
+      {
+        "title": "Ismael is hoping key duo stay put",
+        "bounding_box": {
+          "x": 210,
+          "y": 636,
+          "width": 725,
+          "height": 4846
+        },
+        "page_number": 38,
+        "xml_filename": "page038_article_001.xml"
+      },
+      {
+        "title": "Squad’s ESC slots explained and potential transfer impact",
+        "bounding_box": {
+          "x": 999,
+          "y": 4019,
+          "width": 3460,
+          "height": 2475
+        },
+        "page_number": 38,
+        "xml_filename": "page038_article_003.xml"
+      },
+      {
+        "title": "Tuesday July 15, 2025",
+        "bounding_box": {
+          "x": 3906,
+          "y": 239,
+          "width": 510,
+          "height": 59
+        },
+        "page_number": 38,
+        "xml_filename": "page038_article_006.xml"
+      }
+    ],
+    "21": [
+      {
+        "title": "LOOKING BACK",
+        "bounding_box": {
+          "x": 0,
+          "y": 238,
+          "width": 4436,
+          "height": 5236
+        },
+        "page_number": 21,
+        "xml_filename": "page021_article_001.xml"
+      }
+    ],
+    "2": [
+      {
+        "title": "Weather Watch North West",
+        "bounding_box": {
+          "x": 1145,
+          "y": 3900,
+          "width": 3305,
+          "height": 1424
+        },
+        "page_number": 2,
+        "xml_filename": "page002_article_004.xml"
+      },
+      {
+        "title": "FOR ALL THE LATEST INFORMATION ON PLANNING PROPOSALS, TRAFFIC NOTICES, GOODS VEHICLE OPERATOR LICENCES, LICENCES TO SELL ALCOHOL AND PROBATE NOTICES, YOU CAN TURN TO THE LOCAL LISTINGS AND PUBLIC NOTICES SECTION TOWARDS THE BACK OF THE NEWSPAPER, JUST BEFORE THE SPORTS PAGES",
+        "bounding_box": {
+          "x": 369,
+          "y": 5220,
+          "width": 3899,
+          "height": 217
+        },
+        "page_number": 2,
+        "xml_filename": "page002_article_005.xml"
+      },
+      {
+        "title": "Whinney Hill clarification",
+        "bounding_box": {
+          "x": 229,
+          "y": 3072,
+          "width": 918,
+          "height": 2067
+        },
+        "page_number": 2,
+        "xml_filename": "page002_article_003.xml"
+      },
+      {
+        "title": "Police deny officer was ‘stabbed’",
+        "bounding_box": {
+          "x": 226,
+          "y": 609,
+          "width": 923,
+          "height": 2417
+        },
+        "page_number": 2,
+        "xml_filename": "page002_article_001.xml"
+      },
+      {
+        "title": "Funeral directors to flats conversion can go ahead",
+        "bounding_box": {
+          "x": 1187,
+          "y": 636,
+          "width": 3285,
+          "height": 3221
+        },
+        "page_number": 2,
+        "xml_filename": "page002_article_002.xml"
+      }
+    ],
+    "11": [
+      {
+        "title": "Vintage Cash Cow buys your old items - the UK's brilliant way to make space in one go!",
+        "bounding_box": {
+          "x": 427,
+          "y": 252,
+          "width": 3836,
+          "height": 2262
+        },
+        "page_number": 11,
+        "xml_filename": "page011_article_001.xml"
+      },
+      {
+        "title": "To get free postage labels scan the QR code or call FREE 0800 246 5398",
+        "bounding_box": {
+          "x": 263,
+          "y": 5255,
+          "width": 4132,
+          "height": 194
+        },
+        "page_number": 11,
+        "xml_filename": "page011_article_005.xml"
+      },
+      {
+        "title": "Jewellery, Silver, Cameras, Watches, Gold - + MUCH MORE",
+        "bounding_box": {
+          "x": 399,
+          "y": 4624,
+          "width": 3801,
+          "height": 575
+        },
+        "page_number": 11,
+        "xml_filename": "page011_article_004.xml"
+      },
+      {
+        "title": "Promotional Offers & Features",
+        "bounding_box": {
+          "x": 2857,
+          "y": 2865,
+          "width": 1342,
+          "height": 1676
+        },
+        "page_number": 11,
+        "xml_filename": "page011_article_003.xml"
+      },
+      {
+        "title": "Vintage Cash Cow – advertorial branding & testimonials",
+        "bounding_box": {
+          "x": 232,
+          "y": 2623,
+          "width": 4177,
+          "height": 2916
+        },
+        "page_number": 11,
+        "xml_filename": "page011_article_002.xml"
+      }
+    ],
+    "9": [
+      {
+        "title": "6 months free business broadband",
+        "bounding_box": {
+          "x": 213,
+          "y": 3857,
+          "width": 4214,
+          "height": 445
+        },
+        "page_number": 9,
+        "xml_filename": "page009_article_003.xml"
+      },
+      {
+        "title": "Firm to support property project",
+        "bounding_box": {
+          "x": 3717,
+          "y": 1361,
+          "width": 712,
+          "height": 2420
+        },
+        "page_number": 9,
+        "xml_filename": "page009_article_002.xml"
+      },
+      {
+        "title": "business broadband",
+        "bounding_box": {
+          "x": 380,
+          "y": 4663,
+          "width": 3885,
+          "height": 724
+        },
+        "page_number": 9,
+        "xml_filename": "page009_article_004.xml"
+      },
+      {
+        "title": "Killer who knifed woman had severe mental illness",
+        "bounding_box": {
+          "x": 222,
+          "y": 619,
+          "width": 4082,
+          "height": 3165
+        },
+        "page_number": 9,
+        "xml_filename": "page009_article_001.xml"
+      }
+    ],
+    "6": [
+      {
+        "title": "Student rocks up to prom in £200,000 supercar",
+        "bounding_box": {
+          "x": 237,
+          "y": 3714,
+          "width": 3387,
+          "height": 1869
+        },
+        "page_number": 6,
+        "xml_filename": "page006_article_003.xml"
+      },
+      {
+        "title": "Condemned house now being bought by council",
+        "bounding_box": {
+          "x": 212,
+          "y": 720,
+          "width": 3380,
+          "height": 2879
+        },
+        "page_number": 6,
+        "xml_filename": "page006_article_001.xml"
+      },
+      {
+        "title": "Bedsits plan is rejected by councillors",
+        "bounding_box": {
+          "x": 3739,
+          "y": 663,
+          "width": 698,
+          "height": 4813
+        },
+        "page_number": 6,
+        "xml_filename": "page006_article_002.xml"
+      }
+    ],
+    "33": [
+      {
+        "title": "LANCASHIRE BEDROOMS FITTED BEDROOMS",
+        "bounding_box": {
+          "x": 224,
+          "y": 976,
+          "width": 613,
+          "height": 559
+        },
+        "page_number": 33,
+        "xml_filename": "page033_article_001.xml"
+      },
+      {
+        "title": "ROOF AND GUTTER REPAIRS",
+        "bounding_box": {
+          "x": 1676,
+          "y": 3066,
+          "width": 1267,
+          "height": 1844
+        },
+        "page_number": 33,
+        "xml_filename": "page033_article_005.xml"
+      },
+      {
+        "title": "JK ROOFING",
+        "bounding_box": {
+          "x": 1648,
+          "y": 970,
+          "width": 1458,
+          "height": 2027
+        },
+        "page_number": 33,
+        "xml_filename": "page033_article_006.xml"
+      },
+      {
+        "title": "STAY INFORMED ABOUT INFRASTRUCTURE PLANS FOR YOUR COMMUNITY.",
+        "bounding_box": {
+          "x": 327,
+          "y": 4914,
+          "width": 1205,
+          "height": 569
+        },
+        "page_number": 33,
+        "xml_filename": "page033_article_010.xml"
+      },
+      {
+        "title": "Open up to new customers....",
+        "bounding_box": {
+          "x": 3168,
+          "y": 5031,
+          "width": 1122,
+          "height": 411
+        },
+        "page_number": 33,
+        "xml_filename": "page033_article_012.xml"
+      },
+      {
+        "title": "NICE & TIDY LANDSCAPING AND GARDEN SERVICES",
+        "bounding_box": {
+          "x": 246,
+          "y": 1575,
+          "width": 1371,
+          "height": 1522
+        },
+        "page_number": 33,
+        "xml_filename": "page033_article_002.xml"
+      },
+      {
+        "title": "AV Roofing & PROPERTY SOLUTIONS",
+        "bounding_box": {
+          "x": 3121,
+          "y": 2560,
+          "width": 1265,
+          "height": 278
+        },
+        "page_number": 33,
+        "xml_filename": "page033_article_008.xml"
+      },
+      {
+        "title": "FV ROOFING LTD",
+        "bounding_box": {
+          "x": 3214,
+          "y": 1787,
+          "width": 1122,
+          "height": 592
+        },
+        "page_number": 33,
+        "xml_filename": "page033_article_007.xml"
+      },
+      {
+        "title": "PLASTERING WORK WANTED",
+        "bounding_box": {
+          "x": 278,
+          "y": 4232,
+          "width": 1296,
+          "height": 572
+        },
+        "page_number": 33,
+        "xml_filename": "page033_article_004.xml"
+      },
+      {
+        "title": "Are you the next Picasso?",
+        "bounding_box": {
+          "x": 1735,
+          "y": 5023,
+          "width": 1143,
+          "height": 410
+        },
+        "page_number": 33,
+        "xml_filename": "page033_article_011.xml"
+      },
+      {
+        "title": "Painter Decorator Interior Exterior, Quick Service",
+        "bounding_box": {
+          "x": 356,
+          "y": 3304,
+          "width": 1146,
+          "height": 877
+        },
+        "page_number": 33,
+        "xml_filename": "page033_article_003.xml"
+      },
+      {
+        "title": "Approved Roofing & Guttering",
+        "bounding_box": {
+          "x": 3139,
+          "y": 4031,
+          "width": 1219,
+          "height": 920
+        },
+        "page_number": 33,
+        "xml_filename": "page033_article_009.xml"
+      }
+    ],
+    "37": [
+      {
+        "title": "Colne edge win as Wiggin strikes",
+        "bounding_box": {
+          "x": 1916,
+          "y": 628,
+          "width": 2511,
+          "height": 2191
+        },
+        "page_number": 37,
+        "xml_filename": "page037_article_002.xml"
+      },
+      {
+        "title": "Mead's praise for Toone",
+        "bounding_box": {
+          "x": 233,
+          "y": 648,
+          "width": 1639,
+          "height": 2157
+        },
+        "page_number": 37,
+        "xml_filename": "page037_article_001.xml"
+      },
+      {
+        "title": "THE BRITISH & IRISH LIONS SERIES",
+        "bounding_box": {
+          "x": 243,
+          "y": 3783,
+          "width": 4148,
+          "height": 1674
+        },
+        "page_number": 37,
+        "xml_filename": "page037_article_003.xml"
+      }
+    ],
+    "39": [
+      {
+        "title": "Dolan’s camp confirm Rovers departure",
+        "bounding_box": {
+          "x": 236,
+          "y": 626,
+          "width": 3153,
+          "height": 792
+        },
+        "page_number": 39,
+        "xml_filename": "page039_article_001.xml"
+      },
+      {
+        "title": "Reshuffle sees long-serving coach Lowe exits Ewood",
+        "bounding_box": {
+          "x": 3487,
+          "y": 640,
+          "width": 956,
+          "height": 3902
+        },
+        "page_number": 39,
+        "xml_filename": "page039_article_002.xml"
+      },
+      {
+        "title": "Ismael is not taking any risks after Carter knock",
+        "bounding_box": {
+          "x": 230,
+          "y": 1518,
+          "width": 3212,
+          "height": 3956
+        },
+        "page_number": 39,
+        "xml_filename": "page039_article_003.xml"
+      },
+      {
+        "title": "SUPERCHARGE YOUR BUSINESS",
+        "bounding_box": {
+          "x": 3526,
+          "y": 4662,
+          "width": 883,
+          "height": 785
+        },
+        "page_number": 39,
+        "xml_filename": "page039_article_004.xml"
+      }
+    ],
+    "24": [
+      {
+        "title": "LOOKING BACK",
+        "bounding_box": {
+          "x": 223,
+          "y": 361,
+          "width": 4200,
+          "height": 2852
+        },
+        "page_number": 24,
+        "xml_filename": "page024_article_001.xml"
+      },
+      {
+        "title": "Lancashire Telegraph Masthead & Date",
+        "bounding_box": {
+          "x": 216,
+          "y": 232,
+          "width": 4191,
+          "height": 65
+        },
+        "page_number": 24,
+        "xml_filename": "page024_article_003.xml"
+      },
+      {
+        "title": "RUSTON BUCYRUS",
+        "bounding_box": {
+          "x": 243,
+          "y": 3347,
+          "width": 4179,
+          "height": 2128
+        },
+        "page_number": 24,
+        "xml_filename": "page024_article_002.xml"
+      }
+    ],
+    "25": [
+      {
+        "title": "Uber rolling out ‘senior accounts’",
+        "bounding_box": {
+          "x": 3772,
+          "y": 3456,
+          "width": 660,
+          "height": 2021
+        },
+        "page_number": 25,
+        "xml_filename": "page025_article_006.xml"
+      },
+      {
+        "title": "Four dead after air accident at airport",
+        "bounding_box": {
+          "x": 961,
+          "y": 2859,
+          "width": 2699,
+          "height": 1368
+        },
+        "page_number": 25,
+        "xml_filename": "page025_article_005.xml"
+      },
+      {
+        "title": "‘Postcode lottery’ for cancer care",
+        "bounding_box": {
+          "x": 221,
+          "y": 2861,
+          "width": 680,
+          "height": 3623
+        },
+        "page_number": 25,
+        "xml_filename": "page025_article_002.xml"
+      },
+      {
+        "title": "A hosepipe ban looms for millions",
+        "bounding_box": {
+          "x": 209,
+          "y": 612,
+          "width": 705,
+          "height": 2256
+        },
+        "page_number": 25,
+        "xml_filename": "page025_article_001.xml"
+      },
+      {
+        "title": "The King to host Trump for state visit",
+        "bounding_box": {
+          "x": 3749,
+          "y": 627,
+          "width": 705,
+          "height": 2797
+        },
+        "page_number": 25,
+        "xml_filename": "page025_article_004.xml"
+      },
+      {
+        "title": "Report upholds 45 claims against Wallace",
+        "bounding_box": {
+          "x": 960,
+          "y": 4320,
+          "width": 2746,
+          "height": 1161
+        },
+        "page_number": 25,
+        "xml_filename": "page025_article_007.xml"
+      },
+      {
+        "title": "‘Swan is not amused’ at 12th-century ritual",
+        "bounding_box": {
+          "x": 1007,
+          "y": 631,
+          "width": 2758,
+          "height": 1648
+        },
+        "page_number": 25,
+        "xml_filename": "page025_article_003.xml"
+      }
+    ],
+    "30": [
+      {
+        "title": "SUDOKU",
+        "bounding_box": {
+          "x": 265,
+          "y": 2770,
+          "width": 1281,
+          "height": 2628
+        },
+        "page_number": 30,
+        "xml_filename": "page030_article_004.xml"
+      },
+      {
+        "title": "SPIRAL",
+        "bounding_box": {
+          "x": 3400,
+          "y": 1890,
+          "width": 1001,
+          "height": 1350
+        },
+        "page_number": 30,
+        "xml_filename": "page030_article_003.xml"
+      },
+      {
+        "title": "WORD WHEEL",
+        "bounding_box": {
+          "x": 3424,
+          "y": 619,
+          "width": 955,
+          "height": 1238
+        },
+        "page_number": 30,
+        "xml_filename": "page030_article_002.xml"
+      },
+      {
+        "title": "TOTALIZE",
+        "bounding_box": {
+          "x": 1621,
+          "y": 4547,
+          "width": 1787,
+          "height": 866
+        },
+        "page_number": 30,
+        "xml_filename": "page030_article_006.xml"
+      },
+      {
+        "title": "CODEWORD",
+        "bounding_box": {
+          "x": 1617,
+          "y": 2860,
+          "width": 1797,
+          "height": 1630
+        },
+        "page_number": 30,
+        "xml_filename": "page030_article_005.xml"
+      },
+      {
+        "title": "KEYWORD CLUE: CODDLE & Previous day's solutions",
+        "bounding_box": {
+          "x": 3460,
+          "y": 3403,
+          "width": 941,
+          "height": 925
+        },
+        "page_number": 30,
+        "xml_filename": "page030_article_007.xml"
+      },
+      {
+        "title": "DOUBLE CROSSWORD",
+        "bounding_box": {
+          "x": 271,
+          "y": 622,
+          "width": 2962,
+          "height": 2138
+        },
+        "page_number": 30,
+        "xml_filename": "page030_article_001.xml"
+      }
+    ],
+    "17": [
+      {
+        "title": "Looking Back",
+        "bounding_box": {
+          "x": 250,
+          "y": 1514,
+          "width": 4145,
+          "height": 814
+        },
+        "page_number": 17,
+        "xml_filename": "page017_article_003.xml"
+      },
+      {
+        "title": "FORMER TESXTILE MILL GIVEN NEW LIFE AS MUSEUM",
+        "bounding_box": {
+          "x": 2357,
+          "y": 278,
+          "width": 2032,
+          "height": 1141
+        },
+        "page_number": 17,
+        "xml_filename": "page017_article_002.xml"
+      },
+      {
+        "title": "Schooldays in Darwen in the 90s",
+        "bounding_box": {
+          "x": 210,
+          "y": 2418,
+          "width": 4217,
+          "height": 3073
+        },
+        "page_number": 17,
+        "xml_filename": "page017_article_004.xml"
+      },
+      {
+        "title": "SPOT THE LANDMARKS IN AERIAL PHOTO OF BURNLEY",
+        "bounding_box": {
+          "x": 305,
+          "y": 279,
+          "width": 1989,
+          "height": 1146
+        },
+        "page_number": 17,
+        "xml_filename": "page017_article_001.xml"
+      }
+    ],
+    "14": [
+      {
+        "title": "Ex-cricketer walking 523 miles to raise money for charity",
+        "bounding_box": {
+          "x": 222,
+          "y": 613,
+          "width": 4219,
+          "height": 2192
+        },
+        "page_number": 14,
+        "xml_filename": "page014_article_001.xml"
+      },
+      {
+        "title": "NEW & EXCLUSIVE! Pansy 'Top Wave'",
+        "bounding_box": {
+          "x": 293,
+          "y": 2885,
+          "width": 2899,
+          "height": 2506
+        },
+        "page_number": 14,
+        "xml_filename": "page014_article_002.xml"
+      }
+    ],
+    "19": [
+      {
+        "title": "Civic hall looking good in summer sun",
+        "bounding_box": {
+          "x": 1058,
+          "y": 3774,
+          "width": 2405,
+          "height": 1689
+        },
+        "page_number": 19,
+        "xml_filename": "page019_article_002.xml"
+      },
+      {
+        "title": "The way we were ...",
+        "bounding_box": {
+          "x": 201,
+          "y": 656,
+          "width": 3211,
+          "height": 4745
+        },
+        "page_number": 19,
+        "xml_filename": "page019_article_001.xml"
+      },
+      {
+        "title": "Birthdays",
+        "bounding_box": {
+          "x": 3523,
+          "y": 4501,
+          "width": 853,
+          "height": 937
+        },
+        "page_number": 19,
+        "xml_filename": "page019_article_004.xml"
+      },
+      {
+        "title": "Branding & Date Bar",
+        "bounding_box": {
+          "x": 227,
+          "y": 237,
+          "width": 4177,
+          "height": 61
+        },
+        "page_number": 19,
+        "xml_filename": "page019_article_005.xml"
+      },
+      {
+        "title": "LOOKING BACK / ON THIS DAY",
+        "bounding_box": {
+          "x": 3380,
+          "y": 327,
+          "width": 1033,
+          "height": 4144
+        },
+        "page_number": 19,
+        "xml_filename": "page019_article_003.xml"
+      }
+    ],
+    "22": [
+      {
+        "title": "Junction that looks much the same",
+        "bounding_box": {
+          "x": 222,
+          "y": 3204,
+          "width": 4214,
+          "height": 2252
+        },
+        "page_number": 22,
+        "xml_filename": "page022_article_002.xml"
+      },
+      {
+        "title": "Pub had been taken over by Tetley's whehn photo was taken",
+        "bounding_box": {
+          "x": 180,
+          "y": 358,
+          "width": 4291,
+          "height": 2758
+        },
+        "page_number": 22,
+        "xml_filename": "page022_article_001.xml"
+      }
+    ],
+    "40": [
+      {
+        "title": "lancashiretelegraph.co.uk",
+        "bounding_box": {
+          "x": 244,
+          "y": 808,
+          "width": 944,
+          "height": 100
+        },
+        "page_number": 40,
+        "xml_filename": "page040_article_003.xml"
+      },
+      {
+        "title": "THE FULL RACECARDS",
+        "bounding_box": {
+          "x": 236,
+          "y": 4379,
+          "width": 808,
+          "height": 741
+        },
+        "page_number": 40,
+        "xml_filename": "page040_article_007.xml"
+      },
+      {
+        "title": "ROVERS WAIT ON DUO'S DECISIONS",
+        "bounding_box": {
+          "x": 1081,
+          "y": 1022,
+          "width": 3346,
+          "height": 1839
+        },
+        "page_number": 40,
+        "xml_filename": "page040_article_005.xml"
+      },
+      {
+        "title": "SPORT",
+        "bounding_box": {
+          "x": 236,
+          "y": 266,
+          "width": 1637,
+          "height": 484
+        },
+        "page_number": 40,
+        "xml_filename": "page040_article_001.xml"
+      },
+      {
+        "title": "Ismael confirms club’s Travis and Tronstad offers",
+        "bounding_box": {
+          "x": 1160,
+          "y": 3311,
+          "width": 1411,
+          "height": 2025
+        },
+        "page_number": 40,
+        "xml_filename": "page040_article_006.xml"
+      },
+      {
+        "title": "Kristi’s aim for regular selection",
+        "bounding_box": {
+          "x": 252,
+          "y": 1043,
+          "width": 744,
+          "height": 2165
+        },
+        "page_number": 40,
+        "xml_filename": "page040_article_004.xml"
+      },
+      {
+        "title": "The Lancashire Telegraph, established 1886, is published by Newsquest Media Group Ltd",
+        "bounding_box": {
+          "x": 239,
+          "y": 5173,
+          "width": 777,
+          "height": 302
+        },
+        "page_number": 40,
+        "xml_filename": "page040_article_008.xml"
+      },
+      {
+        "title": "Social Circle slip lets Read extend their lead",
+        "bounding_box": {
+          "x": 2011,
+          "y": 283,
+          "width": 1747,
+          "height": 405
+        },
+        "page_number": 40,
+        "xml_filename": "page040_article_002.xml"
+      }
+    ],
+    "8": [
+      {
+        "title": "Charity sees the 'colour' of money at run",
+        "bounding_box": {
+          "x": 234,
+          "y": 1974,
+          "width": 4212,
+          "height": 2193
+        },
+        "page_number": 8,
+        "xml_filename": "page008_article_002.xml"
+      },
+      {
+        "title": "Lancashire Telegraph NEWS",
+        "bounding_box": {
+          "x": 259,
+          "y": 232,
+          "width": 4150,
+          "height": 264
+        },
+        "page_number": 8,
+        "xml_filename": "page008_article_001.xml"
+      },
+      {
+        "title": "Shelter Colour Run Photo Spread",
+        "bounding_box": {
+          "x": 221,
+          "y": 648,
+          "width": 4206,
+          "height": 1289
+        },
+        "page_number": 8,
+        "xml_filename": "page008_article_003.xml"
+      },
+      {
+        "title": "Shelter Colour Run Gallery",
+        "bounding_box": {
+          "x": 227,
+          "y": 4285,
+          "width": 4183,
+          "height": 1179
+        },
+        "page_number": 8,
+        "xml_filename": "page008_article_004.xml"
+      }
+    ],
+    "31": [
+      {
+        "title": "CALL TODAY FOR A FREE BROCHURE PACK INCLUDING THE HEALTHY POSTURE GUIDE",
+        "bounding_box": {
+          "x": 2698,
+          "y": 4882,
+          "width": 1543,
+          "height": 449
+        },
+        "page_number": 31,
+        "xml_filename": "page031_article_004.xml"
+      },
+      {
+        "title": "Finance from only £25.52 per month^",
+        "bounding_box": {
+          "x": 389,
+          "y": 4864,
+          "width": 3907,
+          "height": 540
+        },
+        "page_number": 31,
+        "xml_filename": "page031_article_003.xml"
+      },
+      {
+        "title": "Discover Ultimate Comfort",
+        "bounding_box": {
+          "x": 218,
+          "y": 3013,
+          "width": 4127,
+          "height": 1772
+        },
+        "page_number": 31,
+        "xml_filename": "page031_article_002.xml"
+      },
+      {
+        "title": "WANT YOUR NEWSPAPER DELIVERED?",
+        "bounding_box": {
+          "x": 199,
+          "y": 303,
+          "width": 4258,
+          "height": 2551
+        },
+        "page_number": 31,
+        "xml_filename": "page031_article_001.xml"
+      }
+    ],
+    "10": [
+      {
+        "title": "Great feeling for Abby as she works on celebrated series",
+        "bounding_box": {
+          "x": 229,
+          "y": 618,
+          "width": 4198,
+          "height": 2194
+        },
+        "page_number": 10,
+        "xml_filename": "page010_article_001.xml"
+      },
+      {
+        "title": "Put the sure in your travel insurance!",
+        "bounding_box": {
+          "x": 346,
+          "y": 2989,
+          "width": 4017,
+          "height": 2478
+        },
+        "page_number": 10,
+        "xml_filename": "page010_article_002.xml"
+      }
+    ],
+    "15": [
+      {
+        "title": "Want to drive more response? Let us help build your presence and increase your response.",
+        "bounding_box": {
+          "x": 437,
+          "y": 4290,
+          "width": 1357,
+          "height": 259
+        },
+        "page_number": 15,
+        "xml_filename": "page015_article_004.xml"
+      },
+      {
+        "title": "Remembering the victims on 30th Srebrenica anniversary",
+        "bounding_box": {
+          "x": 206,
+          "y": 623,
+          "width": 4223,
+          "height": 2207
+        },
+        "page_number": 15,
+        "xml_filename": "page015_article_001.xml"
+      },
+      {
+        "title": "LOCALIQ Digital Marketing Simplified.",
+        "bounding_box": {
+          "x": 2133,
+          "y": 4954,
+          "width": 379,
+          "height": 483
+        },
+        "page_number": 15,
+        "xml_filename": "page015_article_005.xml"
+      },
+      {
+        "title": "New issue on sale now",
+        "bounding_box": {
+          "x": 2650,
+          "y": 3052,
+          "width": 1779,
+          "height": 2372
+        },
+        "page_number": 15,
+        "xml_filename": "page015_article_003.xml"
+      },
+      {
+        "title": "Grow your business",
+        "bounding_box": {
+          "x": 177,
+          "y": 2895,
+          "width": 1907,
+          "height": 2398
+        },
+        "page_number": 15,
+        "xml_filename": "page015_article_002.xml"
+      }
+    ],
+    "26": [
+      {
+        "title": "Better to be a half-mast Robin",
+        "bounding_box": {
+          "x": 216,
+          "y": 343,
+          "width": 4209,
+          "height": 5146
+        },
+        "page_number": 26,
+        "xml_filename": "page026_article_001.xml"
+      },
+      {
+        "title": "26    Tuesday July 15, 2025",
+        "bounding_box": {
+          "x": 239,
+          "y": 231,
+          "width": 661,
+          "height": 68
+        },
+        "page_number": 26,
+        "xml_filename": "page026_article_002.xml"
+      }
+    ],
+    "4": [
+      {
+        "title": "Do you want to be a journalist?",
+        "bounding_box": {
+          "x": 331,
+          "y": 3834,
+          "width": 1634,
+          "height": 1610
+        },
+        "page_number": 4,
+        "xml_filename": "page004_article_002.xml"
+      },
+      {
+        "title": "Man who created iconic Adidas range honoured",
+        "bounding_box": {
+          "x": 2139,
+          "y": 2944,
+          "width": 2318,
+          "height": 2544
+        },
+        "page_number": 4,
+        "xml_filename": "page004_article_003.xml"
+      },
+      {
+        "title": "‘Best Barber’ winner celebrates with his most loyal customer, 83",
+        "bounding_box": {
+          "x": 222,
+          "y": 621,
+          "width": 4205,
+          "height": 3186
+        },
+        "page_number": 4,
+        "xml_filename": "page004_article_001.xml"
+      }
+    ],
+    "7": [
+      {
+        "title": "Puppy owners in East Lancs invited to take part in nationwide study",
+        "bounding_box": {
+          "x": 237,
+          "y": 3994,
+          "width": 2221,
+          "height": 1499
+        },
+        "page_number": 7,
+        "xml_filename": "page007_article_004.xml"
+      },
+      {
+        "title": "Wellbeing home for deaf",
+        "bounding_box": {
+          "x": 3738,
+          "y": 1168,
+          "width": 698,
+          "height": 1591
+        },
+        "page_number": 7,
+        "xml_filename": "page007_article_002.xml"
+      },
+      {
+        "title": "Mosque extension set for nod despite 29 objections",
+        "bounding_box": {
+          "x": 222,
+          "y": 622,
+          "width": 3754,
+          "height": 3274
+        },
+        "page_number": 7,
+        "xml_filename": "page007_article_001.xml"
+      },
+      {
+        "title": "A Quick and Affordable Move",
+        "bounding_box": {
+          "x": 2650,
+          "y": 2990,
+          "width": 1704,
+          "height": 2435
+        },
+        "page_number": 7,
+        "xml_filename": "page007_article_003.xml"
+      }
+    ],
+    "16": [
+      {
+        "title": "Woman’s appeal after ‘rise in seagull attacks’",
+        "bounding_box": {
+          "x": 230,
+          "y": 2863,
+          "width": 3369,
+          "height": 1786
+        },
+        "page_number": 16,
+        "xml_filename": "page016_article_003.xml"
+      },
+      {
+        "title": "Branding & Masthead",
+        "bounding_box": {
+          "x": 231,
+          "y": 232,
+          "width": 4182,
+          "height": 69
+        },
+        "page_number": 16,
+        "xml_filename": "page016_article_005.xml"
+      },
+      {
+        "title": "Sex offender claimed tablet belonged to his sister",
+        "bounding_box": {
+          "x": 234,
+          "y": 4720,
+          "width": 3331,
+          "height": 761
+        },
+        "page_number": 16,
+        "xml_filename": "page016_article_004.xml"
+      },
+      {
+        "title": "Advertisement or Banner",
+        "bounding_box": {
+          "x": 201,
+          "y": 2726,
+          "width": 3343,
+          "height": 139
+        },
+        "page_number": 16,
+        "xml_filename": "page016_article_006.xml"
+      },
+      {
+        "title": "PUBLIC APPEAL",
+        "bounding_box": {
+          "x": 3649,
+          "y": 634,
+          "width": 751,
+          "height": 4801
+        },
+        "page_number": 16,
+        "xml_filename": "page016_article_002.xml"
+      },
+      {
+        "title": "Scores of tickets in parking crackdown",
+        "bounding_box": {
+          "x": 234,
+          "y": 601,
+          "width": 3415,
+          "height": 2022
+        },
+        "page_number": 16,
+        "xml_filename": "page016_article_001.xml"
+      }
+    ],
+    "1": [
+      {
+        "title": "AKBAR'S KING OF CURRY NOW OPEN AT KING GEORGES HALL",
+        "bounding_box": {
+          "x": 247,
+          "y": 4700,
+          "width": 4098,
+          "height": 757
+        },
+        "page_number": 1,
+        "xml_filename": "page001_article_004.xml"
+      },
+      {
+        "title": "Lancashire Telegraph",
+        "bounding_box": {
+          "x": 244,
+          "y": 213,
+          "width": 4174,
+          "height": 2091
+        },
+        "page_number": 1,
+        "xml_filename": "page001_article_001.xml"
+      },
+      {
+        "title": "Mick’s delight at best barber crown",
+        "bounding_box": {
+          "x": 2689,
+          "y": 2404,
+          "width": 1713,
+          "height": 2119
+        },
+        "page_number": 1,
+        "xml_filename": "page001_article_003.xml"
+      },
+      {
+        "title": "Woman faces sentence over fatal stabbing",
+        "bounding_box": {
+          "x": 218,
+          "y": 2362,
+          "width": 2403,
+          "height": 2215
+        },
+        "page_number": 1,
+        "xml_filename": "page001_article_002.xml"
+      }
+    ],
+    "20": [
+      {
+        "title": "School Event Captions",
+        "bounding_box": {
+          "x": 243,
+          "y": 5343,
+          "width": 4175,
+          "height": 125
+        },
+        "page_number": 20,
+        "xml_filename": "page020_article_004.xml"
+      },
+      {
+        "title": "LOOKING BACK",
+        "bounding_box": {
+          "x": 221,
+          "y": 231,
+          "width": 4184,
+          "height": 245
+        },
+        "page_number": 20,
+        "xml_filename": "page020_article_001.xml"
+      },
+      {
+        "title": "It's back to school",
+        "bounding_box": {
+          "x": 1923,
+          "y": 3307,
+          "width": 2722,
+          "height": 2022
+        },
+        "page_number": 20,
+        "xml_filename": "page020_article_003.xml"
+      },
+      {
+        "title": "Keep Smiling Today!",
+        "bounding_box": {
+          "x": 223,
+          "y": 616,
+          "width": 4463,
+          "height": 4686
+        },
+        "page_number": 20,
+        "xml_filename": "page020_article_002.xml"
+      }
+    ]
+  },
+  "page_directories": {
+    "34": "Document-1-processed/page_034",
+    "13": "Document-1-processed/page_013",
+    "27": "Document-1-processed/page_027",
+    "35": "Document-1-processed/page_035",
+    "12": "Document-1-processed/page_012",
+    "5": "Document-1-processed/page_005",
+    "18": "Document-1-processed/page_018",
+    "32": "Document-1-processed/page_032",
+    "23": "Document-1-processed/page_023",
+    "29": "Document-1-processed/page_029",
+    "28": "Document-1-processed/page_028",
+    "3": "Document-1-processed/page_003",
+    "36": "Document-1-processed/page_036",
+    "38": "Document-1-processed/page_038",
+    "21": "Document-1-processed/page_021",
+    "2": "Document-1-processed/page_002",
+    "11": "Document-1-processed/page_011",
+    "9": "Document-1-processed/page_009",
+    "6": "Document-1-processed/page_006",
+    "33": "Document-1-processed/page_033",
+    "37": "Document-1-processed/page_037",
+    "39": "Document-1-processed/page_039",
+    "24": "Document-1-processed/page_024",
+    "25": "Document-1-processed/page_025",
+    "30": "Document-1-processed/page_030",
+    "17": "Document-1-processed/page_017",
+    "14": "Document-1-processed/page_014",
+    "19": "Document-1-processed/page_019",
+    "22": "Document-1-processed/page_022",
+    "40": "Document-1-processed/page_040",
+    "8": "Document-1-processed/page_008",
+    "31": "Document-1-processed/page_031",
+    "10": "Document-1-processed/page_010",
+    "15": "Document-1-processed/page_015",
+    "26": "Document-1-processed/page_026",
+    "4": "Document-1-processed/page_004",
+    "7": "Document-1-processed/page_007",
+    "16": "Document-1-processed/page_016",
+    "1": "Document-1-processed/page_001",
+    "20": "Document-1-processed/page_020"
+  },
+  "cropped_articles": {
+    "34": [
+      {
+        "article_index": 1,
+        "title": "FOR SALE",
+        "cropped_pdf_path": "Document-1-processed/page_034/article_001_FOR_SALE.pdf",
+        "xml_filename": "page034_article_005.xml",
+        "bounding_box": {
+          "x": 1720,
+          "y": 2175,
+          "width": 1195,
+          "height": 685
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "WALSH’S ROOFING AND PROPERTY MAINTENANCE",
+        "cropped_pdf_path": "Document-1-processed/page_034/article_002_WALSH’S_ROOFING_AND_PROPERTY_M.pdf",
+        "xml_filename": "page034_article_001.xml",
+        "bounding_box": {
+          "x": 275,
+          "y": 432,
+          "width": 1314,
+          "height": 1560
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "MOTORS Trade",
+        "cropped_pdf_path": "Document-1-processed/page_034/article_003_MOTORS_Trade.pdf",
+        "xml_filename": "page034_article_011.xml",
+        "bounding_box": {
+          "x": 1706,
+          "y": 3266,
+          "width": 1315,
+          "height": 749
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "MISCELLANEOUS Sales",
+        "cropped_pdf_path": "Document-1-processed/page_034/article_004_MISCELLANEOUS_Sales.pdf",
+        "xml_filename": "page034_article_004.xml",
+        "bounding_box": {
+          "x": 1603,
+          "y": 1003,
+          "width": 1363,
+          "height": 1028
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Are you a tradesperson looking to advertise",
+        "cropped_pdf_path": "Document-1-processed/page_034/article_005_Are_you_a_tradesperson_looking.pdf",
+        "xml_filename": "page034_article_006.xml",
+        "bounding_box": {
+          "x": 3207,
+          "y": 649,
+          "width": 1056,
+          "height": 706
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "Hire Smarter, Not Harder with jobs24",
+        "cropped_pdf_path": "Document-1-processed/page_034/article_006_Hire_Smarter,_Not_Harder_with_.pdf",
+        "xml_filename": "page034_article_008.xml",
+        "bounding_box": {
+          "x": 375,
+          "y": 4492,
+          "width": 1105,
+          "height": 877
+        }
+      },
+      {
+        "article_index": 7,
+        "title": "TRAVEL Services",
+        "cropped_pdf_path": "Document-1-processed/page_034/article_007_TRAVEL_Services.pdf",
+        "xml_filename": "page034_article_007.xml",
+        "bounding_box": {
+          "x": 250,
+          "y": 2340,
+          "width": 1270,
+          "height": 1087
+        }
+      },
+      {
+        "article_index": 8,
+        "title": "LOCALiQ Advert",
+        "cropped_pdf_path": "Document-1-processed/page_034/article_008_LOCALiQ_Advert.pdf",
+        "xml_filename": "page034_article_012.xml",
+        "bounding_box": {
+          "x": 3312,
+          "y": 3263,
+          "width": 837,
+          "height": 2026
+        }
+      },
+      {
+        "article_index": 9,
+        "title": "Public Notice Portal",
+        "cropped_pdf_path": "Document-1-processed/page_034/article_009_Public_Notice_Portal.pdf",
+        "xml_filename": "page034_article_009.xml",
+        "bounding_box": {
+          "x": 1701,
+          "y": 4082,
+          "width": 1307,
+          "height": 1380
+        }
+      },
+      {
+        "article_index": 10,
+        "title": "Other Classified",
+        "cropped_pdf_path": "Document-1-processed/page_034/article_010_Other_Classified.pdf",
+        "xml_filename": "page034_article_003.xml",
+        "bounding_box": {
+          "x": 1609,
+          "y": 325,
+          "width": 1302,
+          "height": 583
+        }
+      },
+      {
+        "article_index": 11,
+        "title": "PROBATE & Trustee",
+        "cropped_pdf_path": "Document-1-processed/page_034/article_011_PROBATE_&_Trustee.pdf",
+        "xml_filename": "page034_article_010.xml",
+        "bounding_box": {
+          "x": 1642,
+          "y": 4749,
+          "width": 480,
+          "height": 713
+        }
+      }
+    ],
+    "13": [
+      {
+        "article_index": 1,
+        "title": "Advertisements & Branding",
+        "cropped_pdf_path": "Document-1-processed/page_013/article_001_Advertisements_&_Branding.pdf",
+        "xml_filename": "page013_article_006.xml",
+        "bounding_box": {
+          "x": 227,
+          "y": 235,
+          "width": 4198,
+          "height": 384
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "VE DAY 80: POPPIES AT THE TOWER OF LONDON",
+        "cropped_pdf_path": "Document-1-processed/page_013/article_002_VE_DAY_80:_POPPIES_AT_THE_TOWE.pdf",
+        "xml_filename": "page013_article_005.xml",
+        "bounding_box": {
+          "x": 3032,
+          "y": 3841,
+          "width": 1309,
+          "height": 1486
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Football club in talks with council over land purchase",
+        "cropped_pdf_path": "Document-1-processed/page_013/article_003_Football_club_in_talks_with_co.pdf",
+        "xml_filename": "page013_article_002.xml",
+        "bounding_box": {
+          "x": 533,
+          "y": 623,
+          "width": 3953,
+          "height": 2204
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "DURHAM HOLY ISLAND & BEAMISH",
+        "cropped_pdf_path": "Document-1-processed/page_013/article_004_DURHAM_HOLY_ISLAND_&_BEAMISH.pdf",
+        "xml_filename": "page013_article_003.xml",
+        "bounding_box": {
+          "x": 283,
+          "y": 3234,
+          "width": 1344,
+          "height": 1361
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Family tickets extended",
+        "cropped_pdf_path": "Document-1-processed/page_013/article_005_Family_tickets_extended.pdf",
+        "xml_filename": "page013_article_001.xml",
+        "bounding_box": {
+          "x": 231,
+          "y": 623,
+          "width": 4255,
+          "height": 2196
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "HEART OF ENGLAND STAMFORD, STRATFORD & RUTLAND WATER CRUISE",
+        "cropped_pdf_path": "Document-1-processed/page_013/article_006_HEART_OF_ENGLAND_STAMFORD,_STR.pdf",
+        "xml_filename": "page013_article_004.xml",
+        "bounding_box": {
+          "x": 1666,
+          "y": 3794,
+          "width": 1328,
+          "height": 1113
+        }
+      }
+    ],
+    "27": [
+      {
+        "article_index": 1,
+        "title": "Hood than a horse’s rear end!",
+        "cropped_pdf_path": "Document-1-processed/page_027/article_001_Hood_than_a_horse’s_rear_end!.pdf",
+        "xml_filename": "page027_article_001.xml",
+        "bounding_box": {
+          "x": 176,
+          "y": 863,
+          "width": 4259,
+          "height": 4628
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Fondness for past coach outings",
+        "cropped_pdf_path": "Document-1-processed/page_027/article_002_Fondness_for_past_coach_outing.pdf",
+        "xml_filename": "page027_article_002.xml",
+        "bounding_box": {
+          "x": 2689,
+          "y": 3041,
+          "width": 1692,
+          "height": 2395
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Do you have a memory you’d like to share on this topic?",
+        "cropped_pdf_path": "Document-1-processed/page_027/article_003_Do_you_have_a_memory_you’d_lik.pdf",
+        "xml_filename": "page027_article_003.xml",
+        "bounding_box": {
+          "x": 2687,
+          "y": 420,
+          "width": 1734,
+          "height": 339
+        }
+      }
+    ],
+    "35": [
+      {
+        "article_index": 1,
+        "title": "3.00 thirskracecourse.net Handicap (Class 5)",
+        "cropped_pdf_path": "Document-1-processed/page_035/article_001_3.00_thirskracecourse.net_Hand.pdf",
+        "xml_filename": "page035_article_004.xml",
+        "bounding_box": {
+          "x": 3433,
+          "y": 3003,
+          "width": 1015,
+          "height": 691
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "THIRSK TODAY",
+        "cropped_pdf_path": "Document-1-processed/page_035/article_002_THIRSK_TODAY.pdf",
+        "xml_filename": "page035_article_003.xml",
+        "bounding_box": {
+          "x": 2407,
+          "y": 2293,
+          "width": 946,
+          "height": 795
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "NOTTINGHAM TODAY - Army Benevolent Fund Nursery (Class 5)",
+        "cropped_pdf_path": "Document-1-processed/page_035/article_003_NOTTINGHAM_TODAY_-_Army_Benevo.pdf",
+        "xml_filename": "page035_article_006.xml",
+        "bounding_box": {
+          "x": 2395,
+          "y": 3218,
+          "width": 987,
+          "height": 423
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Branding and Date Header",
+        "cropped_pdf_path": "Document-1-processed/page_035/article_004_Branding_and_Date_Header.pdf",
+        "xml_filename": "page035_article_005.xml",
+        "bounding_box": {
+          "x": 220,
+          "y": 230,
+          "width": 4180,
+          "height": 68
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "NOTTINGHAM TODAY - PricedUp EBF Maiden Fillies’ Stakes (4)",
+        "cropped_pdf_path": "Document-1-processed/page_035/article_005_NOTTINGHAM_TODAY_-_PricedUp_EB.pdf",
+        "xml_filename": "page035_article_008.xml",
+        "bounding_box": {
+          "x": 1313,
+          "y": 2292,
+          "width": 1153,
+          "height": 707
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "Branding: Section Labels (Green Bars)",
+        "cropped_pdf_path": "Document-1-processed/page_035/article_006_Branding:_Section_Labels_(Gree.pdf",
+        "xml_filename": "page035_article_007.xml",
+        "bounding_box": {
+          "x": 0,
+          "y": 367,
+          "width": 4659,
+          "height": 47
+        }
+      },
+      {
+        "article_index": 7,
+        "title": "NOTTINGHAM TODAY",
+        "cropped_pdf_path": "Document-1-processed/page_035/article_007_NOTTINGHAM_TODAY.pdf",
+        "xml_filename": "page035_article_002.xml",
+        "bounding_box": {
+          "x": 228,
+          "y": 2135,
+          "width": 1059,
+          "height": 1359
+        }
+      }
+    ],
+    "12": [
+      {
+        "article_index": 1,
+        "title": "Most read",
+        "cropped_pdf_path": "Document-1-processed/page_012/article_001_Most_read.pdf",
+        "xml_filename": "page012_article_002.xml",
+        "bounding_box": {
+          "x": 265,
+          "y": 2861,
+          "width": 793,
+          "height": 1275
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Picture of the day",
+        "cropped_pdf_path": "Document-1-processed/page_012/article_002_Picture_of_the_day.pdf",
+        "xml_filename": "page012_article_003.xml",
+        "bounding_box": {
+          "x": 1215,
+          "y": 1127,
+          "width": 3240,
+          "height": 1945
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "CONTACT US / COMPLAINTS: WHO TO CONTACT",
+        "cropped_pdf_path": "Document-1-processed/page_012/article_003_CONTACT_US___COMPLAINTS:_WHO_T.pdf",
+        "xml_filename": "page012_article_005.xml",
+        "bounding_box": {
+          "x": 204,
+          "y": 4226,
+          "width": 4175,
+          "height": 1024
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "OUR POLICY",
+        "cropped_pdf_path": "Document-1-processed/page_012/article_004_OUR_POLICY.pdf",
+        "xml_filename": "page012_article_006.xml",
+        "bounding_box": {
+          "x": 266,
+          "y": 5338,
+          "width": 4152,
+          "height": 144
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Why is hot weather such a problem?",
+        "cropped_pdf_path": "Document-1-processed/page_012/article_005_Why_is_hot_weather_such_a_prob.pdf",
+        "xml_filename": "page012_article_004.xml",
+        "bounding_box": {
+          "x": 1211,
+          "y": 3315,
+          "width": 3207,
+          "height": 855
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "Online views",
+        "cropped_pdf_path": "Document-1-processed/page_012/article_006_Online_views.pdf",
+        "xml_filename": "page012_article_001.xml",
+        "bounding_box": {
+          "x": 247,
+          "y": 1155,
+          "width": 878,
+          "height": 1708
+        }
+      }
+    ],
+    "5": [
+      {
+        "article_index": 1,
+        "title": "Branding/Date/Website",
+        "cropped_pdf_path": "Document-1-processed/page_005/article_001_Branding_Date_Website.pdf",
+        "xml_filename": "page005_article_005.xml",
+        "bounding_box": {
+          "x": 224,
+          "y": 235,
+          "width": 4211,
+          "height": 227
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Two held after crash man hurt",
+        "cropped_pdf_path": "Document-1-processed/page_005/article_002_Two_held_after_crash_man_hurt.pdf",
+        "xml_filename": "page005_article_002.xml",
+        "bounding_box": {
+          "x": 3724,
+          "y": 744,
+          "width": 705,
+          "height": 2012
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "New restaurant brings an Afghan taste to town",
+        "cropped_pdf_path": "Document-1-processed/page_005/article_003_New_restaurant_brings_an_Afgha.pdf",
+        "xml_filename": "page005_article_001.xml",
+        "bounding_box": {
+          "x": 218,
+          "y": 624,
+          "width": 3857,
+          "height": 3268
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "BLACKPOOL BY COACH / HALF BOARD WEEKEND BREAKS AT THE ELGIN",
+        "cropped_pdf_path": "Document-1-processed/page_005/article_004_BLACKPOOL_BY_COACH___HALF_BOAR.pdf",
+        "xml_filename": "page005_article_004.xml",
+        "bounding_box": {
+          "x": 2650,
+          "y": 2959,
+          "width": 1709,
+          "height": 2528
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Classrooms 'alight with purposeful learning' at this East Lancs school",
+        "cropped_pdf_path": "Document-1-processed/page_005/article_005_Classrooms_'alight_with_purpos.pdf",
+        "xml_filename": "page005_article_003.xml",
+        "bounding_box": {
+          "x": 222,
+          "y": 4293,
+          "width": 2235,
+          "height": 1194
+        }
+      }
+    ],
+    "18": [
+      {
+        "article_index": 1,
+        "title": "LOOKING BACK",
+        "cropped_pdf_path": "Document-1-processed/page_018/article_001_LOOKING_BACK.pdf",
+        "xml_filename": "page018_article_003.xml",
+        "bounding_box": {
+          "x": 237,
+          "y": 336,
+          "width": 1068,
+          "height": 146
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Showtime for the county",
+        "cropped_pdf_path": "Document-1-processed/page_018/article_002_Showtime_for_the_county.pdf",
+        "xml_filename": "page018_article_002.xml",
+        "bounding_box": {
+          "x": 265,
+          "y": 3803,
+          "width": 4098,
+          "height": 1619
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Lancashire Telegraph Branding & Date",
+        "cropped_pdf_path": "Document-1-processed/page_018/article_003_Lancashire_Telegraph_Branding_.pdf",
+        "xml_filename": "page018_article_004.xml",
+        "bounding_box": {
+          "x": 221,
+          "y": 238,
+          "width": 4181,
+          "height": 66
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "East Lancashire from the air",
+        "cropped_pdf_path": "Document-1-processed/page_018/article_004_East_Lancashire_from_the_air.pdf",
+        "xml_filename": "page018_article_001.xml",
+        "bounding_box": {
+          "x": 233,
+          "y": 669,
+          "width": 4185,
+          "height": 3074
+        }
+      }
+    ],
+    "32": [
+      {
+        "article_index": 1,
+        "title": "Family Announcements",
+        "cropped_pdf_path": "Document-1-processed/page_032/article_001_Family_Announcements.pdf",
+        "xml_filename": "page032_article_001.xml",
+        "bounding_box": {
+          "x": 240,
+          "y": 429,
+          "width": 2771,
+          "height": 475
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Our team are here to help and guide you and your family during this difficult time",
+        "cropped_pdf_path": "Document-1-processed/page_032/article_002_Our_team_are_here_to_help_and_.pdf",
+        "xml_filename": "page032_article_005.xml",
+        "bounding_box": {
+          "x": 293,
+          "y": 2588,
+          "width": 1283,
+          "height": 803
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "In loving memory of those who are forever in our hearts...",
+        "cropped_pdf_path": "Document-1-processed/page_032/article_003_In_loving_memory_of_those_who_.pdf",
+        "xml_filename": "page032_article_006.xml",
+        "bounding_box": {
+          "x": 1715,
+          "y": 2175,
+          "width": 1212,
+          "height": 920
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "PEMBERTON Lilian (née Orr)",
+        "cropped_pdf_path": "Document-1-processed/page_032/article_004_PEMBERTON_Lilian_(née_Orr).pdf",
+        "xml_filename": "page032_article_004.xml",
+        "bounding_box": {
+          "x": 3096,
+          "y": 485,
+          "width": 1287,
+          "height": 2137
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "To remember your loved one is to never forget them..",
+        "cropped_pdf_path": "Document-1-processed/page_032/article_005_To_remember_your_loved_one_is_.pdf",
+        "xml_filename": "page032_article_007.xml",
+        "bounding_box": {
+          "x": 3089,
+          "y": 2749,
+          "width": 1037,
+          "height": 642
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "BARON Caroline",
+        "cropped_pdf_path": "Document-1-processed/page_032/article_006_BARON_Caroline.pdf",
+        "xml_filename": "page032_article_002.xml",
+        "bounding_box": {
+          "x": 209,
+          "y": 974,
+          "width": 1774,
+          "height": 1888
+        }
+      },
+      {
+        "article_index": 7,
+        "title": "ALDEN PUB / ALDERSON & HORAN FUNERAL SERVICES",
+        "cropped_pdf_path": "Document-1-processed/page_032/article_007_ALDEN_PUB___ALDERSON_&_HORAN_F.pdf",
+        "xml_filename": "page032_article_009.xml",
+        "bounding_box": {
+          "x": 3162,
+          "y": 3687,
+          "width": 1114,
+          "height": 1683
+        }
+      },
+      {
+        "article_index": 8,
+        "title": "FUNERAL Directors",
+        "cropped_pdf_path": "Document-1-processed/page_032/article_008_FUNERAL_Directors.pdf",
+        "xml_filename": "page032_article_008.xml",
+        "bounding_box": {
+          "x": 244,
+          "y": 3477,
+          "width": 2759,
+          "height": 1929
+        }
+      },
+      {
+        "article_index": 9,
+        "title": "JENKINSON Irene (formerly Jackson)",
+        "cropped_pdf_path": "Document-1-processed/page_032/article_009_JENKINSON_Irene_(formerly_Jack.pdf",
+        "xml_filename": "page032_article_003.xml",
+        "bounding_box": {
+          "x": 1684,
+          "y": 974,
+          "width": 1305,
+          "height": 1027
+        }
+      }
+    ],
+    "23": [
+      {
+        "article_index": 1,
+        "title": "First steps to building the Tower took place",
+        "cropped_pdf_path": "Document-1-processed/page_023/article_001_First_steps_to_building_the_To.pdf",
+        "xml_filename": "page023_article_002.xml",
+        "bounding_box": {
+          "x": 225,
+          "y": 3209,
+          "width": 4207,
+          "height": 2271
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Tuesday July 15, 2025",
+        "cropped_pdf_path": "Document-1-processed/page_023/article_002_Tuesday_July_15,_2025.pdf",
+        "xml_filename": "page023_article_005.xml",
+        "bounding_box": {
+          "x": 230,
+          "y": 238,
+          "width": 518,
+          "height": 59
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "lancashiretelegraph.co.uk",
+        "cropped_pdf_path": "Document-1-processed/page_023/article_003_lancashiretelegraph.co.uk.pdf",
+        "xml_filename": "page023_article_004.xml",
+        "bounding_box": {
+          "x": 2094,
+          "y": 248,
+          "width": 543,
+          "height": 57
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Lancashire Telegraph / 23",
+        "cropped_pdf_path": "Document-1-processed/page_023/article_004_Lancashire_Telegraph___23.pdf",
+        "xml_filename": "page023_article_003.xml",
+        "bounding_box": {
+          "x": 3785,
+          "y": 236,
+          "width": 619,
+          "height": 59
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "LOOKING BACK",
+        "cropped_pdf_path": "Document-1-processed/page_023/article_005_LOOKING_BACK.pdf",
+        "xml_filename": "page023_article_001.xml",
+        "bounding_box": {
+          "x": 163,
+          "y": 329,
+          "width": 4336,
+          "height": 2807
+        }
+      }
+    ],
+    "29": [
+      {
+        "article_index": 1,
+        "title": "ITV3",
+        "cropped_pdf_path": "Document-1-processed/page_029/article_001_ITV3.pdf",
+        "xml_filename": "page029_article_007.xml",
+        "bounding_box": {
+          "x": 1096,
+          "y": 4090,
+          "width": 801,
+          "height": 396
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "RADIO",
+        "cropped_pdf_path": "Document-1-processed/page_029/article_002_RADIO.pdf",
+        "xml_filename": "page029_article_010.xml",
+        "bounding_box": {
+          "x": 240,
+          "y": 4556,
+          "width": 4156,
+          "height": 926
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "SKY SPORTS MAIN EVENT",
+        "cropped_pdf_path": "Document-1-processed/page_029/article_003_SKY_SPORTS_MAIN_EVENT.pdf",
+        "xml_filename": "page029_article_008.xml",
+        "bounding_box": {
+          "x": 2739,
+          "y": 3393,
+          "width": 1697,
+          "height": 1105
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "BBC3",
+        "cropped_pdf_path": "Document-1-processed/page_029/article_004_BBC3.pdf",
+        "xml_filename": "page029_article_003.xml",
+        "bounding_box": {
+          "x": 240,
+          "y": 2443,
+          "width": 790,
+          "height": 885
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Coronation Street / ITV3 / FILM4",
+        "cropped_pdf_path": "Document-1-processed/page_029/article_005_Coronation_Street___ITV3___FIL.pdf",
+        "xml_filename": "page029_article_005.xml",
+        "bounding_box": {
+          "x": 1922,
+          "y": 2428,
+          "width": 1555,
+          "height": 2057
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "ITV2",
+        "cropped_pdf_path": "Document-1-processed/page_029/article_006_ITV2.pdf",
+        "xml_filename": "page029_article_004.xml",
+        "bounding_box": {
+          "x": 964,
+          "y": 2443,
+          "width": 907,
+          "height": 1619
+        }
+      },
+      {
+        "article_index": 7,
+        "title": "Bake Off: The Professionals, Channel 4 8pm",
+        "cropped_pdf_path": "Document-1-processed/page_029/article_007_Bake_Off:_The_Professionals,_C.pdf",
+        "xml_filename": "page029_article_002.xml",
+        "bounding_box": {
+          "x": 2684,
+          "y": 1675,
+          "width": 1689,
+          "height": 695
+        }
+      },
+      {
+        "article_index": 8,
+        "title": "STREAMING HIGHLIGHT",
+        "cropped_pdf_path": "Document-1-processed/page_029/article_008_STREAMING_HIGHLIGHT.pdf",
+        "xml_filename": "page029_article_009.xml",
+        "bounding_box": {
+          "x": 3610,
+          "y": 2443,
+          "width": 737,
+          "height": 1188
+        }
+      },
+      {
+        "article_index": 9,
+        "title": "TODAY'S TV NEWS",
+        "cropped_pdf_path": "Document-1-processed/page_029/article_009_TODAY'S_TV_NEWS.pdf",
+        "xml_filename": "page029_article_001.xml",
+        "bounding_box": {
+          "x": 239,
+          "y": 611,
+          "width": 4204,
+          "height": 1763
+        }
+      },
+      {
+        "article_index": 10,
+        "title": "BBC4",
+        "cropped_pdf_path": "Document-1-processed/page_029/article_010_BBC4.pdf",
+        "xml_filename": "page029_article_006.xml",
+        "bounding_box": {
+          "x": 228,
+          "y": 3350,
+          "width": 812,
+          "height": 1136
+        }
+      }
+    ],
+    "28": [
+      {
+        "article_index": 1,
+        "title": "BBC ONE",
+        "cropped_pdf_path": "Document-1-processed/page_028/article_001_BBC_ONE.pdf",
+        "xml_filename": "page028_article_002.xml",
+        "bounding_box": {
+          "x": 236,
+          "y": 609,
+          "width": 871,
+          "height": 4878
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "BBC TWO",
+        "cropped_pdf_path": "Document-1-processed/page_028/article_002_BBC_TWO.pdf",
+        "xml_filename": "page028_article_003.xml",
+        "bounding_box": {
+          "x": 1073,
+          "y": 616,
+          "width": 1047,
+          "height": 4873
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "TODAY'S TELEVISION",
+        "cropped_pdf_path": "Document-1-processed/page_028/article_003_TODAY'S_TELEVISION.pdf",
+        "xml_filename": "page028_article_001.xml",
+        "bounding_box": {
+          "x": 224,
+          "y": 231,
+          "width": 4189,
+          "height": 306
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Branding and Date",
+        "cropped_pdf_path": "Document-1-processed/page_028/article_004_Branding_and_Date.pdf",
+        "xml_filename": "page028_article_007.xml",
+        "bounding_box": {
+          "x": 225,
+          "y": 231,
+          "width": 4186,
+          "height": 69
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "4",
+        "cropped_pdf_path": "Document-1-processed/page_028/article_005_4.pdf",
+        "xml_filename": "page028_article_005.xml",
+        "bounding_box": {
+          "x": 2761,
+          "y": 593,
+          "width": 837,
+          "height": 4895
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "itv1",
+        "cropped_pdf_path": "Document-1-processed/page_028/article_006_itv1.pdf",
+        "xml_filename": "page028_article_004.xml",
+        "bounding_box": {
+          "x": 1935,
+          "y": 597,
+          "width": 821,
+          "height": 4898
+        }
+      }
+    ],
+    "3": [
+      {
+        "article_index": 1,
+        "title": "Lancashire Telegraph / NEWS",
+        "cropped_pdf_path": "Document-1-processed/page_003/article_001_Lancashire_Telegraph___NEWS.pdf",
+        "xml_filename": "page003_article_002.xml",
+        "bounding_box": {
+          "x": 3804,
+          "y": 235,
+          "width": 623,
+          "height": 226
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "10% OFF YOUR FIRST PURCHASE WITH A DIY CARD Brewer's",
+        "cropped_pdf_path": "Document-1-processed/page_003/article_002_10%_OFF_YOUR_FIRST_PURCHASE_WI.pdf",
+        "xml_filename": "page003_article_006.xml",
+        "bounding_box": {
+          "x": 2679,
+          "y": 4594,
+          "width": 1670,
+          "height": 825
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Showing pride in blazing heat",
+        "cropped_pdf_path": "Document-1-processed/page_003/article_003_Showing_pride_in_blazing_heat.pdf",
+        "xml_filename": "page003_article_001.xml",
+        "bounding_box": {
+          "x": 223,
+          "y": 2862,
+          "width": 2303,
+          "height": 3625
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "paint & wallpaper",
+        "cropped_pdf_path": "Document-1-processed/page_003/article_004_paint_&_wallpaper.pdf",
+        "xml_filename": "page003_article_005.xml",
+        "bounding_box": {
+          "x": 2632,
+          "y": 2899,
+          "width": 1807,
+          "height": 1403
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Tuesday July 15, 2025",
+        "cropped_pdf_path": "Document-1-processed/page_003/article_005_Tuesday_July_15,_2025.pdf",
+        "xml_filename": "page003_article_003.xml",
+        "bounding_box": {
+          "x": 245,
+          "y": 236,
+          "width": 520,
+          "height": 63
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "PHOTO FEATURE",
+        "cropped_pdf_path": "Document-1-processed/page_003/article_006_PHOTO_FEATURE.pdf",
+        "xml_filename": "page003_article_004.xml",
+        "bounding_box": {
+          "x": 214,
+          "y": 637,
+          "width": 4209,
+          "height": 2045
+        }
+      }
+    ],
+    "36": [
+      {
+        "article_index": 1,
+        "title": "Umpires can move",
+        "cropped_pdf_path": "Document-1-processed/page_036/article_001_Umpires_can_move.pdf",
+        "xml_filename": "page036_article_001.xml",
+        "bounding_box": {
+          "x": 191,
+          "y": 290,
+          "width": 752,
+          "height": 5163
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Read in the box seat after Social Circle’s slip",
+        "cropped_pdf_path": "Document-1-processed/page_036/article_002_Read_in_the_box_seat_after_Soc.pdf",
+        "xml_filename": "page036_article_002.xml",
+        "bounding_box": {
+          "x": 968,
+          "y": 1289,
+          "width": 3440,
+          "height": 3144
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Tuesday July 15, 2025",
+        "cropped_pdf_path": "Document-1-processed/page_036/article_003_Tuesday_July_15,_2025.pdf",
+        "xml_filename": "page036_article_006.xml",
+        "bounding_box": {
+          "x": 3881,
+          "y": 234,
+          "width": 528,
+          "height": 63
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Green stars with bat and ball as Red Rose bounce back",
+        "cropped_pdf_path": "Document-1-processed/page_036/article_004_Green_stars_with_bat_and_ball_.pdf",
+        "xml_filename": "page036_article_003.xml",
+        "bounding_box": {
+          "x": 1013,
+          "y": 4294,
+          "width": 3423,
+          "height": 1180
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "lancashiretelegraph.co.uk",
+        "cropped_pdf_path": "Document-1-processed/page_036/article_005_lancashiretelegraph.co.uk.pdf",
+        "xml_filename": "page036_article_005.xml",
+        "bounding_box": {
+          "x": 2054,
+          "y": 234,
+          "width": 597,
+          "height": 64
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "CRICKET",
+        "cropped_pdf_path": "Document-1-processed/page_036/article_006_CRICKET.pdf",
+        "xml_filename": "page036_article_004.xml",
+        "bounding_box": {
+          "x": 249,
+          "y": 289,
+          "width": 633,
+          "height": 133
+        }
+      }
+    ],
+    "38": [
+      {
+        "article_index": 1,
+        "title": "Lancashire Telegraph OVED",
+        "cropped_pdf_path": "Document-1-processed/page_038/article_001_Lancashire_Telegraph_OVED.pdf",
+        "xml_filename": "page038_article_004.xml",
+        "bounding_box": {
+          "x": 252,
+          "y": 265,
+          "width": 572,
+          "height": 136
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Kristi eyeing challenge for a regular first-team spot",
+        "cropped_pdf_path": "Document-1-processed/page_038/article_002_Kristi_eyeing_challenge_for_a_.pdf",
+        "xml_filename": "page038_article_002.xml",
+        "bounding_box": {
+          "x": 975,
+          "y": 656,
+          "width": 3466,
+          "height": 3283
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "lancashiretelegraph.co.uk",
+        "cropped_pdf_path": "Document-1-processed/page_038/article_003_lancashiretelegraph.co.uk.pdf",
+        "xml_filename": "page038_article_005.xml",
+        "bounding_box": {
+          "x": 2074,
+          "y": 241,
+          "width": 575,
+          "height": 59
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Ismael is hoping key duo stay put",
+        "cropped_pdf_path": "Document-1-processed/page_038/article_004_Ismael_is_hoping_key_duo_stay_.pdf",
+        "xml_filename": "page038_article_001.xml",
+        "bounding_box": {
+          "x": 210,
+          "y": 636,
+          "width": 725,
+          "height": 4846
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Squad’s ESC slots explained and potential transfer impact",
+        "cropped_pdf_path": "Document-1-processed/page_038/article_005_Squad’s_ESC_slots_explained_an.pdf",
+        "xml_filename": "page038_article_003.xml",
+        "bounding_box": {
+          "x": 999,
+          "y": 4019,
+          "width": 3460,
+          "height": 2475
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "Tuesday July 15, 2025",
+        "cropped_pdf_path": "Document-1-processed/page_038/article_006_Tuesday_July_15,_2025.pdf",
+        "xml_filename": "page038_article_006.xml",
+        "bounding_box": {
+          "x": 3906,
+          "y": 239,
+          "width": 510,
+          "height": 59
+        }
+      }
+    ],
+    "21": [
+      {
+        "article_index": 1,
+        "title": "LOOKING BACK",
+        "cropped_pdf_path": "Document-1-processed/page_021/article_001_LOOKING_BACK.pdf",
+        "xml_filename": "page021_article_001.xml",
+        "bounding_box": {
+          "x": 0,
+          "y": 238,
+          "width": 4436,
+          "height": 5236
+        }
+      }
+    ],
+    "2": [
+      {
+        "article_index": 1,
+        "title": "Weather Watch North West",
+        "cropped_pdf_path": "Document-1-processed/page_002/article_001_Weather_Watch_North_West.pdf",
+        "xml_filename": "page002_article_004.xml",
+        "bounding_box": {
+          "x": 1145,
+          "y": 3900,
+          "width": 3305,
+          "height": 1424
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "FOR ALL THE LATEST INFORMATION ON PLANNING PROPOSALS, TRAFFIC NOTICES, GOODS VEHICLE OPERATOR LICENCES, LICENCES TO SELL ALCOHOL AND PROBATE NOTICES, YOU CAN TURN TO THE LOCAL LISTINGS AND PUBLIC NOTICES SECTION TOWARDS THE BACK OF THE NEWSPAPER, JUST BEFORE THE SPORTS PAGES",
+        "cropped_pdf_path": "Document-1-processed/page_002/article_002_FOR_ALL_THE_LATEST_INFORMATION.pdf",
+        "xml_filename": "page002_article_005.xml",
+        "bounding_box": {
+          "x": 369,
+          "y": 5220,
+          "width": 3899,
+          "height": 217
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Whinney Hill clarification",
+        "cropped_pdf_path": "Document-1-processed/page_002/article_003_Whinney_Hill_clarification.pdf",
+        "xml_filename": "page002_article_003.xml",
+        "bounding_box": {
+          "x": 229,
+          "y": 3072,
+          "width": 918,
+          "height": 2067
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Police deny officer was ‘stabbed’",
+        "cropped_pdf_path": "Document-1-processed/page_002/article_004_Police_deny_officer_was_‘stabb.pdf",
+        "xml_filename": "page002_article_001.xml",
+        "bounding_box": {
+          "x": 226,
+          "y": 609,
+          "width": 923,
+          "height": 2417
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Funeral directors to flats conversion can go ahead",
+        "cropped_pdf_path": "Document-1-processed/page_002/article_005_Funeral_directors_to_flats_con.pdf",
+        "xml_filename": "page002_article_002.xml",
+        "bounding_box": {
+          "x": 1187,
+          "y": 636,
+          "width": 3285,
+          "height": 3221
+        }
+      }
+    ],
+    "11": [
+      {
+        "article_index": 1,
+        "title": "Vintage Cash Cow buys your old items - the UK's brilliant way to make space in one go!",
+        "cropped_pdf_path": "Document-1-processed/page_011/article_001_Vintage_Cash_Cow_buys_your_old.pdf",
+        "xml_filename": "page011_article_001.xml",
+        "bounding_box": {
+          "x": 427,
+          "y": 252,
+          "width": 3836,
+          "height": 2262
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "To get free postage labels scan the QR code or call FREE 0800 246 5398",
+        "cropped_pdf_path": "Document-1-processed/page_011/article_002_To_get_free_postage_labels_sca.pdf",
+        "xml_filename": "page011_article_005.xml",
+        "bounding_box": {
+          "x": 263,
+          "y": 5255,
+          "width": 4132,
+          "height": 194
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Jewellery, Silver, Cameras, Watches, Gold - + MUCH MORE",
+        "cropped_pdf_path": "Document-1-processed/page_011/article_003_Jewellery,_Silver,_Cameras,_Wa.pdf",
+        "xml_filename": "page011_article_004.xml",
+        "bounding_box": {
+          "x": 399,
+          "y": 4624,
+          "width": 3801,
+          "height": 575
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Promotional Offers & Features",
+        "cropped_pdf_path": "Document-1-processed/page_011/article_004_Promotional_Offers_&_Features.pdf",
+        "xml_filename": "page011_article_003.xml",
+        "bounding_box": {
+          "x": 2857,
+          "y": 2865,
+          "width": 1342,
+          "height": 1676
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Vintage Cash Cow – advertorial branding & testimonials",
+        "cropped_pdf_path": "Document-1-processed/page_011/article_005_Vintage_Cash_Cow_–_advertorial.pdf",
+        "xml_filename": "page011_article_002.xml",
+        "bounding_box": {
+          "x": 232,
+          "y": 2623,
+          "width": 4177,
+          "height": 2916
+        }
+      }
+    ],
+    "9": [
+      {
+        "article_index": 1,
+        "title": "6 months free business broadband",
+        "cropped_pdf_path": "Document-1-processed/page_009/article_001_6_months_free_business_broadba.pdf",
+        "xml_filename": "page009_article_003.xml",
+        "bounding_box": {
+          "x": 213,
+          "y": 3857,
+          "width": 4214,
+          "height": 445
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Firm to support property project",
+        "cropped_pdf_path": "Document-1-processed/page_009/article_002_Firm_to_support_property_proje.pdf",
+        "xml_filename": "page009_article_002.xml",
+        "bounding_box": {
+          "x": 3717,
+          "y": 1361,
+          "width": 712,
+          "height": 2420
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "business broadband",
+        "cropped_pdf_path": "Document-1-processed/page_009/article_003_business_broadband.pdf",
+        "xml_filename": "page009_article_004.xml",
+        "bounding_box": {
+          "x": 380,
+          "y": 4663,
+          "width": 3885,
+          "height": 724
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Killer who knifed woman had severe mental illness",
+        "cropped_pdf_path": "Document-1-processed/page_009/article_004_Killer_who_knifed_woman_had_se.pdf",
+        "xml_filename": "page009_article_001.xml",
+        "bounding_box": {
+          "x": 222,
+          "y": 619,
+          "width": 4082,
+          "height": 3165
+        }
+      }
+    ],
+    "6": [
+      {
+        "article_index": 1,
+        "title": "Student rocks up to prom in £200,000 supercar",
+        "cropped_pdf_path": "Document-1-processed/page_006/article_001_Student_rocks_up_to_prom_in_£2.pdf",
+        "xml_filename": "page006_article_003.xml",
+        "bounding_box": {
+          "x": 237,
+          "y": 3714,
+          "width": 3387,
+          "height": 1869
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Condemned house now being bought by council",
+        "cropped_pdf_path": "Document-1-processed/page_006/article_002_Condemned_house_now_being_boug.pdf",
+        "xml_filename": "page006_article_001.xml",
+        "bounding_box": {
+          "x": 212,
+          "y": 720,
+          "width": 3380,
+          "height": 2879
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Bedsits plan is rejected by councillors",
+        "cropped_pdf_path": "Document-1-processed/page_006/article_003_Bedsits_plan_is_rejected_by_co.pdf",
+        "xml_filename": "page006_article_002.xml",
+        "bounding_box": {
+          "x": 3739,
+          "y": 663,
+          "width": 698,
+          "height": 4813
+        }
+      }
+    ],
+    "33": [
+      {
+        "article_index": 1,
+        "title": "LANCASHIRE BEDROOMS FITTED BEDROOMS",
+        "cropped_pdf_path": "Document-1-processed/page_033/article_001_LANCASHIRE_BEDROOMS_FITTED_BED.pdf",
+        "xml_filename": "page033_article_001.xml",
+        "bounding_box": {
+          "x": 224,
+          "y": 976,
+          "width": 613,
+          "height": 559
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "ROOF AND GUTTER REPAIRS",
+        "cropped_pdf_path": "Document-1-processed/page_033/article_002_ROOF_AND_GUTTER_REPAIRS.pdf",
+        "xml_filename": "page033_article_005.xml",
+        "bounding_box": {
+          "x": 1676,
+          "y": 3066,
+          "width": 1267,
+          "height": 1844
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "JK ROOFING",
+        "cropped_pdf_path": "Document-1-processed/page_033/article_003_JK_ROOFING.pdf",
+        "xml_filename": "page033_article_006.xml",
+        "bounding_box": {
+          "x": 1648,
+          "y": 970,
+          "width": 1458,
+          "height": 2027
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "STAY INFORMED ABOUT INFRASTRUCTURE PLANS FOR YOUR COMMUNITY.",
+        "cropped_pdf_path": "Document-1-processed/page_033/article_004_STAY_INFORMED_ABOUT_INFRASTRUC.pdf",
+        "xml_filename": "page033_article_010.xml",
+        "bounding_box": {
+          "x": 327,
+          "y": 4914,
+          "width": 1205,
+          "height": 569
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Open up to new customers....",
+        "cropped_pdf_path": "Document-1-processed/page_033/article_005_Open_up_to_new_customers.....pdf",
+        "xml_filename": "page033_article_012.xml",
+        "bounding_box": {
+          "x": 3168,
+          "y": 5031,
+          "width": 1122,
+          "height": 411
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "NICE & TIDY LANDSCAPING AND GARDEN SERVICES",
+        "cropped_pdf_path": "Document-1-processed/page_033/article_006_NICE_&_TIDY_LANDSCAPING_AND_GA.pdf",
+        "xml_filename": "page033_article_002.xml",
+        "bounding_box": {
+          "x": 246,
+          "y": 1575,
+          "width": 1371,
+          "height": 1522
+        }
+      },
+      {
+        "article_index": 7,
+        "title": "AV Roofing & PROPERTY SOLUTIONS",
+        "cropped_pdf_path": "Document-1-processed/page_033/article_007_AV_Roofing_&_PROPERTY_SOLUTION.pdf",
+        "xml_filename": "page033_article_008.xml",
+        "bounding_box": {
+          "x": 3121,
+          "y": 2560,
+          "width": 1265,
+          "height": 278
+        }
+      },
+      {
+        "article_index": 8,
+        "title": "FV ROOFING LTD",
+        "cropped_pdf_path": "Document-1-processed/page_033/article_008_FV_ROOFING_LTD.pdf",
+        "xml_filename": "page033_article_007.xml",
+        "bounding_box": {
+          "x": 3214,
+          "y": 1787,
+          "width": 1122,
+          "height": 592
+        }
+      },
+      {
+        "article_index": 9,
+        "title": "PLASTERING WORK WANTED",
+        "cropped_pdf_path": "Document-1-processed/page_033/article_009_PLASTERING_WORK_WANTED.pdf",
+        "xml_filename": "page033_article_004.xml",
+        "bounding_box": {
+          "x": 278,
+          "y": 4232,
+          "width": 1296,
+          "height": 572
+        }
+      },
+      {
+        "article_index": 10,
+        "title": "Are you the next Picasso?",
+        "cropped_pdf_path": "Document-1-processed/page_033/article_010_Are_you_the_next_Picasso?.pdf",
+        "xml_filename": "page033_article_011.xml",
+        "bounding_box": {
+          "x": 1735,
+          "y": 5023,
+          "width": 1143,
+          "height": 410
+        }
+      },
+      {
+        "article_index": 11,
+        "title": "Painter Decorator Interior Exterior, Quick Service",
+        "cropped_pdf_path": "Document-1-processed/page_033/article_011_Painter_Decorator_Interior_Ext.pdf",
+        "xml_filename": "page033_article_003.xml",
+        "bounding_box": {
+          "x": 356,
+          "y": 3304,
+          "width": 1146,
+          "height": 877
+        }
+      },
+      {
+        "article_index": 12,
+        "title": "Approved Roofing & Guttering",
+        "cropped_pdf_path": "Document-1-processed/page_033/article_012_Approved_Roofing_&_Guttering.pdf",
+        "xml_filename": "page033_article_009.xml",
+        "bounding_box": {
+          "x": 3139,
+          "y": 4031,
+          "width": 1219,
+          "height": 920
+        }
+      }
+    ],
+    "37": [
+      {
+        "article_index": 1,
+        "title": "Colne edge win as Wiggin strikes",
+        "cropped_pdf_path": "Document-1-processed/page_037/article_001_Colne_edge_win_as_Wiggin_strik.pdf",
+        "xml_filename": "page037_article_002.xml",
+        "bounding_box": {
+          "x": 1916,
+          "y": 628,
+          "width": 2511,
+          "height": 2191
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Mead's praise for Toone",
+        "cropped_pdf_path": "Document-1-processed/page_037/article_002_Mead's_praise_for_Toone.pdf",
+        "xml_filename": "page037_article_001.xml",
+        "bounding_box": {
+          "x": 233,
+          "y": 648,
+          "width": 1639,
+          "height": 2157
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "THE BRITISH & IRISH LIONS SERIES",
+        "cropped_pdf_path": "Document-1-processed/page_037/article_003_THE_BRITISH_&_IRISH_LIONS_SERI.pdf",
+        "xml_filename": "page037_article_003.xml",
+        "bounding_box": {
+          "x": 243,
+          "y": 3783,
+          "width": 4148,
+          "height": 1674
+        }
+      }
+    ],
+    "39": [
+      {
+        "article_index": 1,
+        "title": "Dolan’s camp confirm Rovers departure",
+        "cropped_pdf_path": "Document-1-processed/page_039/article_001_Dolan’s_camp_confirm_Rovers_de.pdf",
+        "xml_filename": "page039_article_001.xml",
+        "bounding_box": {
+          "x": 236,
+          "y": 626,
+          "width": 3153,
+          "height": 792
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Reshuffle sees long-serving coach Lowe exits Ewood",
+        "cropped_pdf_path": "Document-1-processed/page_039/article_002_Reshuffle_sees_long-serving_co.pdf",
+        "xml_filename": "page039_article_002.xml",
+        "bounding_box": {
+          "x": 3487,
+          "y": 640,
+          "width": 956,
+          "height": 3902
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Ismael is not taking any risks after Carter knock",
+        "cropped_pdf_path": "Document-1-processed/page_039/article_003_Ismael_is_not_taking_any_risks.pdf",
+        "xml_filename": "page039_article_003.xml",
+        "bounding_box": {
+          "x": 230,
+          "y": 1518,
+          "width": 3212,
+          "height": 3956
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "SUPERCHARGE YOUR BUSINESS",
+        "cropped_pdf_path": "Document-1-processed/page_039/article_004_SUPERCHARGE_YOUR_BUSINESS.pdf",
+        "xml_filename": "page039_article_004.xml",
+        "bounding_box": {
+          "x": 3526,
+          "y": 4662,
+          "width": 883,
+          "height": 785
+        }
+      }
+    ],
+    "24": [
+      {
+        "article_index": 1,
+        "title": "LOOKING BACK",
+        "cropped_pdf_path": "Document-1-processed/page_024/article_001_LOOKING_BACK.pdf",
+        "xml_filename": "page024_article_001.xml",
+        "bounding_box": {
+          "x": 223,
+          "y": 361,
+          "width": 4200,
+          "height": 2852
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Lancashire Telegraph Masthead & Date",
+        "cropped_pdf_path": "Document-1-processed/page_024/article_002_Lancashire_Telegraph_Masthead_.pdf",
+        "xml_filename": "page024_article_003.xml",
+        "bounding_box": {
+          "x": 216,
+          "y": 232,
+          "width": 4191,
+          "height": 65
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "RUSTON BUCYRUS",
+        "cropped_pdf_path": "Document-1-processed/page_024/article_003_RUSTON_BUCYRUS.pdf",
+        "xml_filename": "page024_article_002.xml",
+        "bounding_box": {
+          "x": 243,
+          "y": 3347,
+          "width": 4179,
+          "height": 2128
+        }
+      }
+    ],
+    "25": [
+      {
+        "article_index": 1,
+        "title": "Uber rolling out ‘senior accounts’",
+        "cropped_pdf_path": "Document-1-processed/page_025/article_001_Uber_rolling_out_‘senior_accou.pdf",
+        "xml_filename": "page025_article_006.xml",
+        "bounding_box": {
+          "x": 3772,
+          "y": 3456,
+          "width": 660,
+          "height": 2021
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Four dead after air accident at airport",
+        "cropped_pdf_path": "Document-1-processed/page_025/article_002_Four_dead_after_air_accident_a.pdf",
+        "xml_filename": "page025_article_005.xml",
+        "bounding_box": {
+          "x": 961,
+          "y": 2859,
+          "width": 2699,
+          "height": 1368
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "‘Postcode lottery’ for cancer care",
+        "cropped_pdf_path": "Document-1-processed/page_025/article_003_‘Postcode_lottery’_for_cancer_.pdf",
+        "xml_filename": "page025_article_002.xml",
+        "bounding_box": {
+          "x": 221,
+          "y": 2861,
+          "width": 680,
+          "height": 3623
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "A hosepipe ban looms for millions",
+        "cropped_pdf_path": "Document-1-processed/page_025/article_004_A_hosepipe_ban_looms_for_milli.pdf",
+        "xml_filename": "page025_article_001.xml",
+        "bounding_box": {
+          "x": 209,
+          "y": 612,
+          "width": 705,
+          "height": 2256
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "The King to host Trump for state visit",
+        "cropped_pdf_path": "Document-1-processed/page_025/article_005_The_King_to_host_Trump_for_sta.pdf",
+        "xml_filename": "page025_article_004.xml",
+        "bounding_box": {
+          "x": 3749,
+          "y": 627,
+          "width": 705,
+          "height": 2797
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "Report upholds 45 claims against Wallace",
+        "cropped_pdf_path": "Document-1-processed/page_025/article_006_Report_upholds_45_claims_again.pdf",
+        "xml_filename": "page025_article_007.xml",
+        "bounding_box": {
+          "x": 960,
+          "y": 4320,
+          "width": 2746,
+          "height": 1161
+        }
+      },
+      {
+        "article_index": 7,
+        "title": "‘Swan is not amused’ at 12th-century ritual",
+        "cropped_pdf_path": "Document-1-processed/page_025/article_007_‘Swan_is_not_amused’_at_12th-c.pdf",
+        "xml_filename": "page025_article_003.xml",
+        "bounding_box": {
+          "x": 1007,
+          "y": 631,
+          "width": 2758,
+          "height": 1648
+        }
+      }
+    ],
+    "30": [
+      {
+        "article_index": 1,
+        "title": "SUDOKU",
+        "cropped_pdf_path": "Document-1-processed/page_030/article_001_SUDOKU.pdf",
+        "xml_filename": "page030_article_004.xml",
+        "bounding_box": {
+          "x": 265,
+          "y": 2770,
+          "width": 1281,
+          "height": 2628
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "SPIRAL",
+        "cropped_pdf_path": "Document-1-processed/page_030/article_002_SPIRAL.pdf",
+        "xml_filename": "page030_article_003.xml",
+        "bounding_box": {
+          "x": 3400,
+          "y": 1890,
+          "width": 1001,
+          "height": 1350
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "WORD WHEEL",
+        "cropped_pdf_path": "Document-1-processed/page_030/article_003_WORD_WHEEL.pdf",
+        "xml_filename": "page030_article_002.xml",
+        "bounding_box": {
+          "x": 3424,
+          "y": 619,
+          "width": 955,
+          "height": 1238
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "TOTALIZE",
+        "cropped_pdf_path": "Document-1-processed/page_030/article_004_TOTALIZE.pdf",
+        "xml_filename": "page030_article_006.xml",
+        "bounding_box": {
+          "x": 1621,
+          "y": 4547,
+          "width": 1787,
+          "height": 866
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "CODEWORD",
+        "cropped_pdf_path": "Document-1-processed/page_030/article_005_CODEWORD.pdf",
+        "xml_filename": "page030_article_005.xml",
+        "bounding_box": {
+          "x": 1617,
+          "y": 2860,
+          "width": 1797,
+          "height": 1630
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "KEYWORD CLUE: CODDLE & Previous day's solutions",
+        "cropped_pdf_path": "Document-1-processed/page_030/article_006_KEYWORD_CLUE:_CODDLE_&_Previou.pdf",
+        "xml_filename": "page030_article_007.xml",
+        "bounding_box": {
+          "x": 3460,
+          "y": 3403,
+          "width": 941,
+          "height": 925
+        }
+      },
+      {
+        "article_index": 7,
+        "title": "DOUBLE CROSSWORD",
+        "cropped_pdf_path": "Document-1-processed/page_030/article_007_DOUBLE_CROSSWORD.pdf",
+        "xml_filename": "page030_article_001.xml",
+        "bounding_box": {
+          "x": 271,
+          "y": 622,
+          "width": 2962,
+          "height": 2138
+        }
+      }
+    ],
+    "17": [
+      {
+        "article_index": 1,
+        "title": "Looking Back",
+        "cropped_pdf_path": "Document-1-processed/page_017/article_001_Looking_Back.pdf",
+        "xml_filename": "page017_article_003.xml",
+        "bounding_box": {
+          "x": 250,
+          "y": 1514,
+          "width": 4145,
+          "height": 814
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "FORMER TESXTILE MILL GIVEN NEW LIFE AS MUSEUM",
+        "cropped_pdf_path": "Document-1-processed/page_017/article_002_FORMER_TESXTILE_MILL_GIVEN_NEW.pdf",
+        "xml_filename": "page017_article_002.xml",
+        "bounding_box": {
+          "x": 2357,
+          "y": 278,
+          "width": 2032,
+          "height": 1141
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Schooldays in Darwen in the 90s",
+        "cropped_pdf_path": "Document-1-processed/page_017/article_003_Schooldays_in_Darwen_in_the_90.pdf",
+        "xml_filename": "page017_article_004.xml",
+        "bounding_box": {
+          "x": 210,
+          "y": 2418,
+          "width": 4217,
+          "height": 3073
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "SPOT THE LANDMARKS IN AERIAL PHOTO OF BURNLEY",
+        "cropped_pdf_path": "Document-1-processed/page_017/article_004_SPOT_THE_LANDMARKS_IN_AERIAL_P.pdf",
+        "xml_filename": "page017_article_001.xml",
+        "bounding_box": {
+          "x": 305,
+          "y": 279,
+          "width": 1989,
+          "height": 1146
+        }
+      }
+    ],
+    "14": [
+      {
+        "article_index": 1,
+        "title": "Ex-cricketer walking 523 miles to raise money for charity",
+        "cropped_pdf_path": "Document-1-processed/page_014/article_001_Ex-cricketer_walking_523_miles.pdf",
+        "xml_filename": "page014_article_001.xml",
+        "bounding_box": {
+          "x": 222,
+          "y": 613,
+          "width": 4219,
+          "height": 2192
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "NEW & EXCLUSIVE! Pansy 'Top Wave'",
+        "cropped_pdf_path": "Document-1-processed/page_014/article_002_NEW_&_EXCLUSIVE!_Pansy_'Top_Wa.pdf",
+        "xml_filename": "page014_article_002.xml",
+        "bounding_box": {
+          "x": 293,
+          "y": 2885,
+          "width": 2899,
+          "height": 2506
+        }
+      }
+    ],
+    "19": [
+      {
+        "article_index": 1,
+        "title": "Civic hall looking good in summer sun",
+        "cropped_pdf_path": "Document-1-processed/page_019/article_001_Civic_hall_looking_good_in_sum.pdf",
+        "xml_filename": "page019_article_002.xml",
+        "bounding_box": {
+          "x": 1058,
+          "y": 3774,
+          "width": 2405,
+          "height": 1689
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "The way we were ...",
+        "cropped_pdf_path": "Document-1-processed/page_019/article_002_The_way_we_were_....pdf",
+        "xml_filename": "page019_article_001.xml",
+        "bounding_box": {
+          "x": 201,
+          "y": 656,
+          "width": 3211,
+          "height": 4745
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Birthdays",
+        "cropped_pdf_path": "Document-1-processed/page_019/article_003_Birthdays.pdf",
+        "xml_filename": "page019_article_004.xml",
+        "bounding_box": {
+          "x": 3523,
+          "y": 4501,
+          "width": 853,
+          "height": 937
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Branding & Date Bar",
+        "cropped_pdf_path": "Document-1-processed/page_019/article_004_Branding_&_Date_Bar.pdf",
+        "xml_filename": "page019_article_005.xml",
+        "bounding_box": {
+          "x": 227,
+          "y": 237,
+          "width": 4177,
+          "height": 61
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "LOOKING BACK / ON THIS DAY",
+        "cropped_pdf_path": "Document-1-processed/page_019/article_005_LOOKING_BACK___ON_THIS_DAY.pdf",
+        "xml_filename": "page019_article_003.xml",
+        "bounding_box": {
+          "x": 3380,
+          "y": 327,
+          "width": 1033,
+          "height": 4144
+        }
+      }
+    ],
+    "22": [
+      {
+        "article_index": 1,
+        "title": "Junction that looks much the same",
+        "cropped_pdf_path": "Document-1-processed/page_022/article_001_Junction_that_looks_much_the_s.pdf",
+        "xml_filename": "page022_article_002.xml",
+        "bounding_box": {
+          "x": 222,
+          "y": 3204,
+          "width": 4214,
+          "height": 2252
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Pub had been taken over by Tetley's whehn photo was taken",
+        "cropped_pdf_path": "Document-1-processed/page_022/article_002_Pub_had_been_taken_over_by_Tet.pdf",
+        "xml_filename": "page022_article_001.xml",
+        "bounding_box": {
+          "x": 180,
+          "y": 358,
+          "width": 4291,
+          "height": 2758
+        }
+      }
+    ],
+    "40": [
+      {
+        "article_index": 1,
+        "title": "lancashiretelegraph.co.uk",
+        "cropped_pdf_path": "Document-1-processed/page_040/article_001_lancashiretelegraph.co.uk.pdf",
+        "xml_filename": "page040_article_003.xml",
+        "bounding_box": {
+          "x": 244,
+          "y": 808,
+          "width": 944,
+          "height": 100
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "THE FULL RACECARDS",
+        "cropped_pdf_path": "Document-1-processed/page_040/article_002_THE_FULL_RACECARDS.pdf",
+        "xml_filename": "page040_article_007.xml",
+        "bounding_box": {
+          "x": 236,
+          "y": 4379,
+          "width": 808,
+          "height": 741
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "ROVERS WAIT ON DUO'S DECISIONS",
+        "cropped_pdf_path": "Document-1-processed/page_040/article_003_ROVERS_WAIT_ON_DUO'S_DECISIONS.pdf",
+        "xml_filename": "page040_article_005.xml",
+        "bounding_box": {
+          "x": 1081,
+          "y": 1022,
+          "width": 3346,
+          "height": 1839
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "SPORT",
+        "cropped_pdf_path": "Document-1-processed/page_040/article_004_SPORT.pdf",
+        "xml_filename": "page040_article_001.xml",
+        "bounding_box": {
+          "x": 236,
+          "y": 266,
+          "width": 1637,
+          "height": 484
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Ismael confirms club’s Travis and Tronstad offers",
+        "cropped_pdf_path": "Document-1-processed/page_040/article_005_Ismael_confirms_club’s_Travis_.pdf",
+        "xml_filename": "page040_article_006.xml",
+        "bounding_box": {
+          "x": 1160,
+          "y": 3311,
+          "width": 1411,
+          "height": 2025
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "Kristi’s aim for regular selection",
+        "cropped_pdf_path": "Document-1-processed/page_040/article_006_Kristi’s_aim_for_regular_selec.pdf",
+        "xml_filename": "page040_article_004.xml",
+        "bounding_box": {
+          "x": 252,
+          "y": 1043,
+          "width": 744,
+          "height": 2165
+        }
+      },
+      {
+        "article_index": 7,
+        "title": "The Lancashire Telegraph, established 1886, is published by Newsquest Media Group Ltd",
+        "cropped_pdf_path": "Document-1-processed/page_040/article_007_The_Lancashire_Telegraph,_esta.pdf",
+        "xml_filename": "page040_article_008.xml",
+        "bounding_box": {
+          "x": 239,
+          "y": 5173,
+          "width": 777,
+          "height": 302
+        }
+      },
+      {
+        "article_index": 8,
+        "title": "Social Circle slip lets Read extend their lead",
+        "cropped_pdf_path": "Document-1-processed/page_040/article_008_Social_Circle_slip_lets_Read_e.pdf",
+        "xml_filename": "page040_article_002.xml",
+        "bounding_box": {
+          "x": 2011,
+          "y": 283,
+          "width": 1747,
+          "height": 405
+        }
+      }
+    ],
+    "8": [
+      {
+        "article_index": 1,
+        "title": "Charity sees the 'colour' of money at run",
+        "cropped_pdf_path": "Document-1-processed/page_008/article_001_Charity_sees_the_'colour'_of_m.pdf",
+        "xml_filename": "page008_article_002.xml",
+        "bounding_box": {
+          "x": 234,
+          "y": 1974,
+          "width": 4212,
+          "height": 2193
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Lancashire Telegraph NEWS",
+        "cropped_pdf_path": "Document-1-processed/page_008/article_002_Lancashire_Telegraph_NEWS.pdf",
+        "xml_filename": "page008_article_001.xml",
+        "bounding_box": {
+          "x": 259,
+          "y": 232,
+          "width": 4150,
+          "height": 264
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Shelter Colour Run Photo Spread",
+        "cropped_pdf_path": "Document-1-processed/page_008/article_003_Shelter_Colour_Run_Photo_Sprea.pdf",
+        "xml_filename": "page008_article_003.xml",
+        "bounding_box": {
+          "x": 221,
+          "y": 648,
+          "width": 4206,
+          "height": 1289
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Shelter Colour Run Gallery",
+        "cropped_pdf_path": "Document-1-processed/page_008/article_004_Shelter_Colour_Run_Gallery.pdf",
+        "xml_filename": "page008_article_004.xml",
+        "bounding_box": {
+          "x": 227,
+          "y": 4285,
+          "width": 4183,
+          "height": 1179
+        }
+      }
+    ],
+    "31": [
+      {
+        "article_index": 1,
+        "title": "CALL TODAY FOR A FREE BROCHURE PACK INCLUDING THE HEALTHY POSTURE GUIDE",
+        "cropped_pdf_path": "Document-1-processed/page_031/article_001_CALL_TODAY_FOR_A_FREE_BROCHURE.pdf",
+        "xml_filename": "page031_article_004.xml",
+        "bounding_box": {
+          "x": 2698,
+          "y": 4882,
+          "width": 1543,
+          "height": 449
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Finance from only £25.52 per month^",
+        "cropped_pdf_path": "Document-1-processed/page_031/article_002_Finance_from_only_£25.52_per_m.pdf",
+        "xml_filename": "page031_article_003.xml",
+        "bounding_box": {
+          "x": 389,
+          "y": 4864,
+          "width": 3907,
+          "height": 540
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Discover Ultimate Comfort",
+        "cropped_pdf_path": "Document-1-processed/page_031/article_003_Discover_Ultimate_Comfort.pdf",
+        "xml_filename": "page031_article_002.xml",
+        "bounding_box": {
+          "x": 218,
+          "y": 3013,
+          "width": 4127,
+          "height": 1772
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "WANT YOUR NEWSPAPER DELIVERED?",
+        "cropped_pdf_path": "Document-1-processed/page_031/article_004_WANT_YOUR_NEWSPAPER_DELIVERED?.pdf",
+        "xml_filename": "page031_article_001.xml",
+        "bounding_box": {
+          "x": 199,
+          "y": 303,
+          "width": 4258,
+          "height": 2551
+        }
+      }
+    ],
+    "10": [
+      {
+        "article_index": 1,
+        "title": "Great feeling for Abby as she works on celebrated series",
+        "cropped_pdf_path": "Document-1-processed/page_010/article_001_Great_feeling_for_Abby_as_she_.pdf",
+        "xml_filename": "page010_article_001.xml",
+        "bounding_box": {
+          "x": 229,
+          "y": 618,
+          "width": 4198,
+          "height": 2194
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Put the sure in your travel insurance!",
+        "cropped_pdf_path": "Document-1-processed/page_010/article_002_Put_the_sure_in_your_travel_in.pdf",
+        "xml_filename": "page010_article_002.xml",
+        "bounding_box": {
+          "x": 346,
+          "y": 2989,
+          "width": 4017,
+          "height": 2478
+        }
+      }
+    ],
+    "15": [
+      {
+        "article_index": 1,
+        "title": "Want to drive more response? Let us help build your presence and increase your response.",
+        "cropped_pdf_path": "Document-1-processed/page_015/article_001_Want_to_drive_more_response?_L.pdf",
+        "xml_filename": "page015_article_004.xml",
+        "bounding_box": {
+          "x": 437,
+          "y": 4290,
+          "width": 1357,
+          "height": 259
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Remembering the victims on 30th Srebrenica anniversary",
+        "cropped_pdf_path": "Document-1-processed/page_015/article_002_Remembering_the_victims_on_30t.pdf",
+        "xml_filename": "page015_article_001.xml",
+        "bounding_box": {
+          "x": 206,
+          "y": 623,
+          "width": 4223,
+          "height": 2207
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "LOCALIQ Digital Marketing Simplified.",
+        "cropped_pdf_path": "Document-1-processed/page_015/article_003_LOCALIQ_Digital_Marketing_Simp.pdf",
+        "xml_filename": "page015_article_005.xml",
+        "bounding_box": {
+          "x": 2133,
+          "y": 4954,
+          "width": 379,
+          "height": 483
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "New issue on sale now",
+        "cropped_pdf_path": "Document-1-processed/page_015/article_004_New_issue_on_sale_now.pdf",
+        "xml_filename": "page015_article_003.xml",
+        "bounding_box": {
+          "x": 2650,
+          "y": 3052,
+          "width": 1779,
+          "height": 2372
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "Grow your business",
+        "cropped_pdf_path": "Document-1-processed/page_015/article_005_Grow_your_business.pdf",
+        "xml_filename": "page015_article_002.xml",
+        "bounding_box": {
+          "x": 177,
+          "y": 2895,
+          "width": 1907,
+          "height": 2398
+        }
+      }
+    ],
+    "26": [
+      {
+        "article_index": 1,
+        "title": "Better to be a half-mast Robin",
+        "cropped_pdf_path": "Document-1-processed/page_026/article_001_Better_to_be_a_half-mast_Robin.pdf",
+        "xml_filename": "page026_article_001.xml",
+        "bounding_box": {
+          "x": 216,
+          "y": 343,
+          "width": 4209,
+          "height": 5146
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "26    Tuesday July 15, 2025",
+        "cropped_pdf_path": "Document-1-processed/page_026/article_002_26____Tuesday_July_15,_2025.pdf",
+        "xml_filename": "page026_article_002.xml",
+        "bounding_box": {
+          "x": 239,
+          "y": 231,
+          "width": 661,
+          "height": 68
+        }
+      }
+    ],
+    "4": [
+      {
+        "article_index": 1,
+        "title": "Do you want to be a journalist?",
+        "cropped_pdf_path": "Document-1-processed/page_004/article_001_Do_you_want_to_be_a_journalist.pdf",
+        "xml_filename": "page004_article_002.xml",
+        "bounding_box": {
+          "x": 331,
+          "y": 3834,
+          "width": 1634,
+          "height": 1610
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Man who created iconic Adidas range honoured",
+        "cropped_pdf_path": "Document-1-processed/page_004/article_002_Man_who_created_iconic_Adidas_.pdf",
+        "xml_filename": "page004_article_003.xml",
+        "bounding_box": {
+          "x": 2139,
+          "y": 2944,
+          "width": 2318,
+          "height": 2544
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "‘Best Barber’ winner celebrates with his most loyal customer, 83",
+        "cropped_pdf_path": "Document-1-processed/page_004/article_003_‘Best_Barber’_winner_celebrate.pdf",
+        "xml_filename": "page004_article_001.xml",
+        "bounding_box": {
+          "x": 222,
+          "y": 621,
+          "width": 4205,
+          "height": 3186
+        }
+      }
+    ],
+    "7": [
+      {
+        "article_index": 1,
+        "title": "Puppy owners in East Lancs invited to take part in nationwide study",
+        "cropped_pdf_path": "Document-1-processed/page_007/article_001_Puppy_owners_in_East_Lancs_inv.pdf",
+        "xml_filename": "page007_article_004.xml",
+        "bounding_box": {
+          "x": 237,
+          "y": 3994,
+          "width": 2221,
+          "height": 1499
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Wellbeing home for deaf",
+        "cropped_pdf_path": "Document-1-processed/page_007/article_002_Wellbeing_home_for_deaf.pdf",
+        "xml_filename": "page007_article_002.xml",
+        "bounding_box": {
+          "x": 3738,
+          "y": 1168,
+          "width": 698,
+          "height": 1591
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Mosque extension set for nod despite 29 objections",
+        "cropped_pdf_path": "Document-1-processed/page_007/article_003_Mosque_extension_set_for_nod_d.pdf",
+        "xml_filename": "page007_article_001.xml",
+        "bounding_box": {
+          "x": 222,
+          "y": 622,
+          "width": 3754,
+          "height": 3274
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "A Quick and Affordable Move",
+        "cropped_pdf_path": "Document-1-processed/page_007/article_004_A_Quick_and_Affordable_Move.pdf",
+        "xml_filename": "page007_article_003.xml",
+        "bounding_box": {
+          "x": 2650,
+          "y": 2990,
+          "width": 1704,
+          "height": 2435
+        }
+      }
+    ],
+    "16": [
+      {
+        "article_index": 1,
+        "title": "Woman’s appeal after ‘rise in seagull attacks’",
+        "cropped_pdf_path": "Document-1-processed/page_016/article_001_Woman’s_appeal_after_‘rise_in_.pdf",
+        "xml_filename": "page016_article_003.xml",
+        "bounding_box": {
+          "x": 230,
+          "y": 2863,
+          "width": 3369,
+          "height": 1786
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Branding & Masthead",
+        "cropped_pdf_path": "Document-1-processed/page_016/article_002_Branding_&_Masthead.pdf",
+        "xml_filename": "page016_article_005.xml",
+        "bounding_box": {
+          "x": 231,
+          "y": 232,
+          "width": 4182,
+          "height": 69
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Sex offender claimed tablet belonged to his sister",
+        "cropped_pdf_path": "Document-1-processed/page_016/article_003_Sex_offender_claimed_tablet_be.pdf",
+        "xml_filename": "page016_article_004.xml",
+        "bounding_box": {
+          "x": 234,
+          "y": 4720,
+          "width": 3331,
+          "height": 761
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Advertisement or Banner",
+        "cropped_pdf_path": "Document-1-processed/page_016/article_004_Advertisement_or_Banner.pdf",
+        "xml_filename": "page016_article_006.xml",
+        "bounding_box": {
+          "x": 201,
+          "y": 2726,
+          "width": 3343,
+          "height": 139
+        }
+      },
+      {
+        "article_index": 5,
+        "title": "PUBLIC APPEAL",
+        "cropped_pdf_path": "Document-1-processed/page_016/article_005_PUBLIC_APPEAL.pdf",
+        "xml_filename": "page016_article_002.xml",
+        "bounding_box": {
+          "x": 3649,
+          "y": 634,
+          "width": 751,
+          "height": 4801
+        }
+      },
+      {
+        "article_index": 6,
+        "title": "Scores of tickets in parking crackdown",
+        "cropped_pdf_path": "Document-1-processed/page_016/article_006_Scores_of_tickets_in_parking_c.pdf",
+        "xml_filename": "page016_article_001.xml",
+        "bounding_box": {
+          "x": 234,
+          "y": 601,
+          "width": 3415,
+          "height": 2022
+        }
+      }
+    ],
+    "1": [
+      {
+        "article_index": 1,
+        "title": "AKBAR'S KING OF CURRY NOW OPEN AT KING GEORGES HALL",
+        "cropped_pdf_path": "Document-1-processed/page_001/article_001_AKBAR'S_KING_OF_CURRY_NOW_OPEN.pdf",
+        "xml_filename": "page001_article_004.xml",
+        "bounding_box": {
+          "x": 247,
+          "y": 4700,
+          "width": 4098,
+          "height": 757
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "Lancashire Telegraph",
+        "cropped_pdf_path": "Document-1-processed/page_001/article_002_Lancashire_Telegraph.pdf",
+        "xml_filename": "page001_article_001.xml",
+        "bounding_box": {
+          "x": 244,
+          "y": 213,
+          "width": 4174,
+          "height": 2091
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "Mick’s delight at best barber crown",
+        "cropped_pdf_path": "Document-1-processed/page_001/article_003_Mick’s_delight_at_best_barber_.pdf",
+        "xml_filename": "page001_article_003.xml",
+        "bounding_box": {
+          "x": 2689,
+          "y": 2404,
+          "width": 1713,
+          "height": 2119
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Woman faces sentence over fatal stabbing",
+        "cropped_pdf_path": "Document-1-processed/page_001/article_004_Woman_faces_sentence_over_fata.pdf",
+        "xml_filename": "page001_article_002.xml",
+        "bounding_box": {
+          "x": 218,
+          "y": 2362,
+          "width": 2403,
+          "height": 2215
+        }
+      }
+    ],
+    "20": [
+      {
+        "article_index": 1,
+        "title": "School Event Captions",
+        "cropped_pdf_path": "Document-1-processed/page_020/article_001_School_Event_Captions.pdf",
+        "xml_filename": "page020_article_004.xml",
+        "bounding_box": {
+          "x": 243,
+          "y": 5343,
+          "width": 4175,
+          "height": 125
+        }
+      },
+      {
+        "article_index": 2,
+        "title": "LOOKING BACK",
+        "cropped_pdf_path": "Document-1-processed/page_020/article_002_LOOKING_BACK.pdf",
+        "xml_filename": "page020_article_001.xml",
+        "bounding_box": {
+          "x": 221,
+          "y": 231,
+          "width": 4184,
+          "height": 245
+        }
+      },
+      {
+        "article_index": 3,
+        "title": "It's back to school",
+        "cropped_pdf_path": "Document-1-processed/page_020/article_003_It's_back_to_school.pdf",
+        "xml_filename": "page020_article_003.xml",
+        "bounding_box": {
+          "x": 1923,
+          "y": 3307,
+          "width": 2722,
+          "height": 2022
+        }
+      },
+      {
+        "article_index": 4,
+        "title": "Keep Smiling Today!",
+        "cropped_pdf_path": "Document-1-processed/page_020/article_004_Keep_Smiling_Today!.pdf",
+        "xml_filename": "page020_article_002.xml",
+        "bounding_box": {
+          "x": 223,
+          "y": 616,
+          "width": 4463,
+          "height": 4686
+        }
+      }
+    ]
+  },
+  "copied_xml_files": {
+    "34": [
+      "page034_article_005.xml",
+      "page034_article_001.xml",
+      "page034_article_011.xml",
+      "page034_article_004.xml",
+      "page034_article_006.xml",
+      "page034_article_008.xml",
+      "page034_article_007.xml",
+      "page034_article_012.xml",
+      "page034_article_009.xml",
+      "page034_article_003.xml",
+      "page034_article_010.xml"
+    ],
+    "13": [
+      "page013_article_006.xml",
+      "page013_article_005.xml",
+      "page013_article_002.xml",
+      "page013_article_003.xml",
+      "page013_article_001.xml",
+      "page013_article_004.xml"
+    ],
+    "27": [
+      "page027_article_001.xml",
+      "page027_article_002.xml",
+      "page027_article_003.xml"
+    ],
+    "35": [
+      "page035_article_004.xml",
+      "page035_article_003.xml",
+      "page035_article_006.xml",
+      "page035_article_005.xml",
+      "page035_article_008.xml",
+      "page035_article_007.xml",
+      "page035_article_002.xml"
+    ],
+    "12": [
+      "page012_article_002.xml",
+      "page012_article_003.xml",
+      "page012_article_005.xml",
+      "page012_article_006.xml",
+      "page012_article_004.xml",
+      "page012_article_001.xml"
+    ],
+    "5": [
+      "page005_article_005.xml",
+      "page005_article_002.xml",
+      "page005_article_001.xml",
+      "page005_article_004.xml",
+      "page005_article_003.xml"
+    ],
+    "18": [
+      "page018_article_003.xml",
+      "page018_article_002.xml",
+      "page018_article_004.xml",
+      "page018_article_001.xml"
+    ],
+    "32": [
+      "page032_article_001.xml",
+      "page032_article_005.xml",
+      "page032_article_006.xml",
+      "page032_article_004.xml",
+      "page032_article_007.xml",
+      "page032_article_002.xml",
+      "page032_article_009.xml",
+      "page032_article_008.xml",
+      "page032_article_003.xml"
+    ],
+    "23": [
+      "page023_article_002.xml",
+      "page023_article_005.xml",
+      "page023_article_004.xml",
+      "page023_article_003.xml",
+      "page023_article_001.xml"
+    ],
+    "29": [
+      "page029_article_007.xml",
+      "page029_article_010.xml",
+      "page029_article_008.xml",
+      "page029_article_003.xml",
+      "page029_article_005.xml",
+      "page029_article_004.xml",
+      "page029_article_002.xml",
+      "page029_article_009.xml",
+      "page029_article_001.xml",
+      "page029_article_006.xml"
+    ],
+    "28": [
+      "page028_article_002.xml",
+      "page028_article_003.xml",
+      "page028_article_001.xml",
+      "page028_article_007.xml",
+      "page028_article_005.xml",
+      "page028_article_004.xml"
+    ],
+    "3": [
+      "page003_article_002.xml",
+      "page003_article_006.xml",
+      "page003_article_001.xml",
+      "page003_article_005.xml",
+      "page003_article_003.xml",
+      "page003_article_004.xml"
+    ],
+    "36": [
+      "page036_article_001.xml",
+      "page036_article_002.xml",
+      "page036_article_006.xml",
+      "page036_article_003.xml",
+      "page036_article_005.xml",
+      "page036_article_004.xml"
+    ],
+    "38": [
+      "page038_article_004.xml",
+      "page038_article_002.xml",
+      "page038_article_005.xml",
+      "page038_article_001.xml",
+      "page038_article_003.xml",
+      "page038_article_006.xml"
+    ],
+    "21": [
+      "page021_article_001.xml"
+    ],
+    "2": [
+      "page002_article_004.xml",
+      "page002_article_005.xml",
+      "page002_article_003.xml",
+      "page002_article_001.xml",
+      "page002_article_002.xml"
+    ],
+    "11": [
+      "page011_article_001.xml",
+      "page011_article_005.xml",
+      "page011_article_004.xml",
+      "page011_article_003.xml",
+      "page011_article_002.xml"
+    ],
+    "9": [
+      "page009_article_003.xml",
+      "page009_article_002.xml",
+      "page009_article_004.xml",
+      "page009_article_001.xml"
+    ],
+    "6": [
+      "page006_article_003.xml",
+      "page006_article_001.xml",
+      "page006_article_002.xml"
+    ],
+    "33": [
+      "page033_article_001.xml",
+      "page033_article_005.xml",
+      "page033_article_006.xml",
+      "page033_article_010.xml",
+      "page033_article_012.xml",
+      "page033_article_002.xml",
+      "page033_article_008.xml",
+      "page033_article_007.xml",
+      "page033_article_004.xml",
+      "page033_article_011.xml",
+      "page033_article_003.xml",
+      "page033_article_009.xml"
+    ],
+    "37": [
+      "page037_article_002.xml",
+      "page037_article_001.xml",
+      "page037_article_003.xml"
+    ],
+    "39": [
+      "page039_article_001.xml",
+      "page039_article_002.xml",
+      "page039_article_003.xml",
+      "page039_article_004.xml"
+    ],
+    "24": [
+      "page024_article_001.xml",
+      "page024_article_003.xml",
+      "page024_article_002.xml"
+    ],
+    "25": [
+      "page025_article_006.xml",
+      "page025_article_005.xml",
+      "page025_article_002.xml",
+      "page025_article_001.xml",
+      "page025_article_004.xml",
+      "page025_article_007.xml",
+      "page025_article_003.xml"
+    ],
+    "30": [
+      "page030_article_004.xml",
+      "page030_article_003.xml",
+      "page030_article_002.xml",
+      "page030_article_006.xml",
+      "page030_article_005.xml",
+      "page030_article_007.xml",
+      "page030_article_001.xml"
+    ],
+    "17": [
+      "page017_article_003.xml",
+      "page017_article_002.xml",
+      "page017_article_004.xml",
+      "page017_article_001.xml"
+    ],
+    "14": [
+      "page014_article_001.xml",
+      "page014_article_002.xml"
+    ],
+    "19": [
+      "page019_article_002.xml",
+      "page019_article_001.xml",
+      "page019_article_004.xml",
+      "page019_article_005.xml",
+      "page019_article_003.xml"
+    ],
+    "22": [
+      "page022_article_002.xml",
+      "page022_article_001.xml"
+    ],
+    "40": [
+      "page040_article_003.xml",
+      "page040_article_007.xml",
+      "page040_article_005.xml",
+      "page040_article_001.xml",
+      "page040_article_006.xml",
+      "page040_article_004.xml",
+      "page040_article_008.xml",
+      "page040_article_002.xml"
+    ],
+    "8": [
+      "page008_article_002.xml",
+      "page008_article_001.xml",
+      "page008_article_003.xml",
+      "page008_article_004.xml"
+    ],
+    "31": [
+      "page031_article_004.xml",
+      "page031_article_003.xml",
+      "page031_article_002.xml",
+      "page031_article_001.xml"
+    ],
+    "10": [
+      "page010_article_001.xml",
+      "page010_article_002.xml"
+    ],
+    "15": [
+      "page015_article_004.xml",
+      "page015_article_001.xml",
+      "page015_article_005.xml",
+      "page015_article_003.xml",
+      "page015_article_002.xml"
+    ],
+    "26": [
+      "page026_article_001.xml",
+      "page026_article_002.xml"
+    ],
+    "4": [
+      "page004_article_002.xml",
+      "page004_article_003.xml",
+      "page004_article_001.xml"
+    ],
+    "7": [
+      "page007_article_004.xml",
+      "page007_article_002.xml",
+      "page007_article_001.xml",
+      "page007_article_003.xml"
+    ],
+    "16": [
+      "page016_article_003.xml",
+      "page016_article_005.xml",
+      "page016_article_004.xml",
+      "page016_article_006.xml",
+      "page016_article_002.xml",
+      "page016_article_001.xml"
+    ],
+    "1": [
+      "page001_article_004.xml",
+      "page001_article_001.xml",
+      "page001_article_003.xml",
+      "page001_article_002.xml"
+    ],
+    "20": [
+      "page020_article_004.xml",
+      "page020_article_001.xml",
+      "page020_article_003.xml",
+      "page020_article_002.xml"
+    ]
+  },
+  "processing_results": {
+    "cropping_success": true,
+    "copy_success": true,
+    "cropping_errors": [],
+    "copy_errors": []
+  },
+  "structure": {
+    "main_directory": "Document-1-processed",
+    "page_directories": [
+      "page_001",
+      "page_002",
+      "page_003",
+      "page_004",
+      "page_005",
+      "page_006",
+      "page_007",
+      "page_008",
+      "page_009",
+      "page_010",
+      "page_011",
+      "page_012",
+      "page_013",
+      "page_014",
+      "page_015",
+      "page_016",
+      "page_017",
+      "page_018",
+      "page_019",
+      "page_020",
+      "page_021",
+      "page_022",
+      "page_023",
+      "page_024",
+      "page_025",
+      "page_026",
+      "page_027",
+      "page_028",
+      "page_029",
+      "page_030",
+      "page_031",
+      "page_032",
+      "page_033",
+      "page_034",
+      "page_035",
+      "page_036",
+      "page_037",
+      "page_038",
+      "page_039",
+      "page_040"
+    ],
+    "labeled_pdf": "labeled_document.pdf",
+    "summary_report": "processing_summary.json"
+  },
+  "file_formats": {
+    "cropped_articles": "PDF",
+    "labeled_document": "PDF",
+    "xml_files": "XML"
+  }
+}

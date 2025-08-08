@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>32</pagenumber>
+    <origin_left>3096</origin_left>
+    <origin_top>485</origin_top>
+    <width>1287</width>
+    <height>2137</height>
+
+    <fulltext>
+      <section type="title" x="3439" y="1159" width="601" height="140">
+        <p>PEMBERTON Lilian (née Orr)</p>
+      </section>
+      <section type="body" x="3096" y="1326" width="1287" height="1296">
+        <p>On Tuesday 1st July 2025, unexpectedly but peacefully, in Royal Blackburn Hospital, surrounded by her loving family, Lilian, aged 90 years, of Leamington Road, Blackburn. Beloved wife of the late Robert, much loved mum of Kathy, Carole and Mark, treasured grandma of Thomas, Lauren, Natalie, Brandon, Sophie and Jake, cherished great grandma of Willow, dear mother-in-law of Paul, Andrew and Coleen, loved sister of Ronnie, Marion and Jimmy and a loving aunty. Lilian’s family would like to thank all the staff on Ward B22, Royal Blackburn Hospital, for their kindness and support. The cortege will leave from the Grimshaw Park funeral home on Friday 25th July for a 2.15 pm service and committal at Pleasington Crematorium. Family flowers only please, donations can be made to the family who will divide them between the charities close to Lilian’s heart. All enquiries to Waring McKenna Funeralcare, 45 Grimshaw Park, Blackburn, BB2 3AG. Tel. 01254 51577.</p>
+      </section>
+    </fulltext>
+
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_032_section_9_picture.png" width="692" height="657" alt="" x="3391" y="485" />
+        <bbox x_min="3391" y_min="485" x_max="4083" y_max="1142" />
+        <caption x="3391" y="1142" width="692" height="0" />
+        <media_producer />
+      </media>
+    </medias>
+
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3439" y="1159" width="601" height="140" />
+        <content_section id="2" type="body" x="3096" y="1326" width="1287" height="1296" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3391" y="485" width="692" height="657" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_032_section_9_picture.png" />
+      </media_sections>
+    </layout_structure>
+
+    <kicker />
+    <title>PEMBERTON Lilian (née Orr)</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

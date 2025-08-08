@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>35</pagenumber>
+    <origin_left>0</origin_left>
+    <origin_top>367</origin_top>
+    <width>4659</width>
+    <height>47</height>
+    <fulltext>
+      <section type="title" x="0" y="367" width="4659" height="47">
+        <p>Green Section Labels (e.g., RTV, Going: Good to firm-good in places)</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="0" y="367" width="4659" height="47" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Branding: Section Labels (Green Bars)</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

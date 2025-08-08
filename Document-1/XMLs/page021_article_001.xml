@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>21</pagenumber>
+    <origin_left>0</origin_left>
+    <origin_top>238</origin_top>
+    <width>4436</width>
+    <height>5236</height>
+    <fulltext>
+      <section type="title" x="3367" y="329" width="1051" height="140">
+        <p>LOOKING BACK</p>
+      </section>
+      <section type="body" x="2" y="2130" width="4320" height="3344">
+        <p>Nicola Faller and her sponsored skipping classmates at St Cuthbert's CE Primary School, Darwen, in 1992. The team of book reviewers at Lower Darwen County Primary School in 1994: Nicola Beneduce, Kimberley Hall, Steven Wilkinson, Francesca Turner, Hayley Dixon, Kimberley Murphy, Marc Heap, Rebecca Roach and Serena Crowther.
+
+The Clown was a special visitor at St Cuthbert’s ‘clown day’ in 1992.
+
+chool’s autumn fair.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_021_section_4_picture.png" width="4436" height="4732" alt="" x="0" y="621" />
+        <bbox x_min="0" y_min="621" x_max="4436" y_max="5353" />
+        <caption x="0" y="5353" width="4436" height="30">Nicola Faller and her sponsored skipping classmates at St Cuthbert’s CE Primary School, Darwen, in 1992. The team of book reviewers at Lower Darwen County Primary School in 1994: Nicola Beneduce, Kimberley Hall, Steven Wilkinson, Francesca Turner, Hayley Dixon, Kimberley Murphy, Marc Heap, Rebecca Roach and Serena Crowther. The Clown was a special visitor at St Cuthbert’s ‘clown day’ in 1992. School’s autumn fair.</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_021_section_5_picture.png" width="514" height="63" alt="" x="273" y="238" />
+        <bbox x_min="273" y_min="238" x_max="787" y_max="300" />
+        <caption x="273" y="300" width="514" height="30">Tuesday July 15, 2025</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_021_section_9_picture.png" width="1868" height="1915" alt="" x="0" y="3438" />
+        <bbox x_min="0" y_min="3438" x_max="1855" y_max="5353" />
+        <caption x="0" y="5353" width="1868" height="30">The Clown was a special visitor at St Cuthbert’s ‘clown day’ in 1992</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3367" y="329" width="1051" height="140" />
+        <content_section id="2" type="body" x="2" y="2130" width="4320" height="3344" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="0" y="621" width="4436" height="4732" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_021_section_4_picture.png" />
+        <media_section id="2" type="image" x="273" y="238" width="514" height="63" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_021_section_5_picture.png" />
+        <media_section id="3" type="image" x="0" y="3438" width="1868" height="1915" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_021_section_9_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>LOOKING BACK</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

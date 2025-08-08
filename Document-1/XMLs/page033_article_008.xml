@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>33</pagenumber>
+    <origin_left>3121</origin_left>
+    <origin_top>2560</origin_top>
+    <width>1265</width>
+    <height>278</height>
+    <fulltext>
+      <section type="title" x="3121" y="2560" width="1265" height="278">
+        <p>AV Roofing &amp; PROPERTY SOLUTIONS</p>
+      </section>
+      <section type="body" x="3121" y="2560" width="1265" height="278">
+        <p>Local
+AV Roofing
+&amp; PROPERTY SOLUTIONS</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_033_section_51_picture.png" width="1265" height="278" alt="" x="3121" y="2560" />
+        <bbox x_min="3121" y_min="2560" x_max="4386" y_max="2838" />
+        <caption x="3121" y="2838" width="1265" height="30">Local
+AV Roofing
+&amp; PROPERTY SOLUTIONS</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3121" y="2560" width="1265" height="278" />
+        <content_section id="2" type="body" x="3121" y="2560" width="1265" height="278" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3121" y="2560" width="1265" height="278" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_033_section_51_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>AV Roofing &amp; PROPERTY SOLUTIONS</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

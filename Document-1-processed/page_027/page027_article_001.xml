@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>27</pagenumber>
+    <origin_left>176</origin_left>
+    <origin_top>863</origin_top>
+    <width>4259</width>
+    <height>4628</height>
+    <fulltext>
+      <section type="title" x="241" y="863" width="4051" height="276">
+        <p>Hood than a horse’s rear end!</p>
+      </section>
+      <section type="body" x="238" y="4155" width="2475" height="1336">
+        <p>The local village fete also involved challenges such as tug-of-war, three-legged and running races.
+The village fete now features a classic car display.
+local people. My ever-inventive dad, who was always up for a challenge, made a very fancy rotating drum with a turning handle and a little door to house the tombola tickets so they were well 'mixed' before punters tried their luck. The fete often coincided with the village show, which enabled local people to enter everything from homemade scones, jam and home-grown veg to stitched or knitted crafts. Both of my parents entering the food challenges, often taking home first prizes. Mum was, and at 87 still is, a wonderful baker. She would enter the 'best Victoria sponge cake' or 'half-a-dozen scones' categories without fuss, unlike many of her opponents who were proud of their baking prowess. And when she won, she would accept the prize in her usual unassuming and modest manner. Dad was the same with his many vegetable-growing accolades. I was lucky to have such hard-working, creative and humble parents who taught us that kind deeds and noteworthy actions will always speak for themselves. Long before dad became involved with the village fetes in the 1970s, he was taking part or helping out at similar events in the nearby village where he was born. In 1944, when he was 10 years old, his fancy dress for the annual fete was ‘the coalman’. The picture also shows my grandma Daisy and my aunty Jean. Dad gained a love of horses from my grandad who worked as a horseman on a farm. In the late 1940s, dad managed to borrow a pony from someone in the village so he could give pony rides to children at the fete. Even then, he was thinking of bringing joy to others. What I loved most about the annual fete wasn’t the fancy dress or the competitions. It was purely the buzz of everyone in the village getting together to socialise in an entertaining way. As I attended the same fete recently, I was heartened to feel that community spirit being perpetuated by a new generation (the fete is now organised by the local playgroup). Although some of the attractions have moved on a bit, seeing happy crowds enjoying everything from classic cars to live music took me right back to the days of being Robin Hood. Do you have fond recollections of local carnivals or fetes? Do you still have an event of this kind in your area? Write to me with your childhood recollections of memorable summer events at ebrennanhere@gmail.com
+Emma Brennan is an award-winning journalist and former newspaper editor with a fondness for yesteryear.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_027_section_5_picture.png" width="3241" height="1424" alt="" x="221" y="1443" />
+        <bbox x_min="221" y_min="1443" x_max="3462" y_max="2867" />
+        <caption x="221" y="2867" width="3241" height="30">The local village fete also involved challenges such as tug-of-war, three-legged and running races.</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_027_section_11_picture.png" width="2161" height="999" alt="" x="176" y="3007" />
+        <bbox x_min="176" y_min="3007" x_max="2338" y_max="4006" />
+        <caption x="176" y="4006" width="2161" height="30" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_027_section_4_picture.png" width="973" height="608" alt="" x="3462" y="1242" />
+        <bbox x_min="3462" y_min="1242" x_max="4436" y_max="1850" />
+        <caption x="3462" y="1850" width="973" height="30">Simma’s dad dressed up as ‘the coalman’ for a village fete fancy dress competition in 1944. Pic: Daphne Gan</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_027_section_7_picture.png" width="932" height="655" alt="" x="3473" y="2086" />
+        <bbox x_min="3473" y_min="2086" x_max="4406" y_max="2741" />
+        <caption x="3473" y="2741" width="932" height="30">Emma’s dad loved horses and borrowed a pony to give rides at his village fete in the late 1940s. Pic: Emma Brennan</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="241" y="863" width="4051" height="276" />
+        <content_section id="2" type="body" x="238" y="4155" width="2475" height="1336" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="221" y="1443" width="3241" height="1424" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_027_section_5_picture.png" />
+        <media_section id="2" type="image" x="176" y="3007" width="2161" height="999" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_027_section_11_picture.png" />
+        <media_section id="3" type="image" x="3462" y="1242" width="973" height="608" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_027_section_4_picture.png" />
+        <media_section id="4" type="image" x="3473" y="2086" width="932" height="655" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_027_section_7_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Hood than a horse’s rear end!</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

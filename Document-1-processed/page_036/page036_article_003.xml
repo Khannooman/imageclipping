@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>36</pagenumber>
+    <origin_left>1013</origin_left>
+    <origin_top>4294</origin_top>
+    <width>3423</width>
+    <height>1180</height>
+    <fulltext>
+      <section type="title" x="1059" y="4294" width="3377" height="139">
+        <p>Green stars with bat and ball as Red Rose bounce back</p>
+      </section>
+      <section type="body" x="1013" y="4501" width="3423" height="973">
+        <p>CHRIS Green starred with bat and ball as Lancashire Lightning won the battle of the top two in the Vitality Blast North group on Sunday to put themselves on the verge of qualification for the quarter-finals.
+Colin Ackerman with 42 and Ollie Robinson (35) were the mainstays in Durham’s 155-7 but a vital contribution of 20 off the final two overs from Matthew Potts and Will Rhodes also gave their innings an important late boost.
+Green, who earlier had taken 3-15 for the Lightning, came in with the hosts struggling on 107-5 needing 49 runs from 37 balls on a slowish pitch. The Australian all-rounder hit 31 off 16 balls, gaining good support from Tom Hartley (seven not out) that finally turned the game in Lancashire’s favour with the Lightning finishing on 156-7, skipper Keaton Jennings making 42, to win a tense encounter with eight balls to spare.
+Lancashire lost Phil Salt for two in the first over, but Jos Buttler and Jennings combined to take 17 runs from Parkinson’s second over.
+Potts took the big wicket of Buttler for 21, in the sixth over with the hosts taking 47-2 from the powerplay.
+Sowter for consecutive sixes in the eighth over but then perished for 17 when trying to repeat the shot off Parkinson at the start of the ninth.
+Jennings and Ashton Turner steadied the innings reaching the 10-over mark on 83-3 with Turner and the pair had progressed nicely when off spinner Sowter struck twice in the space of three balls.
+Jennings was stumped by Robinson for 42, while Michael Jones fell for a second-ball duck to leave Lancashire on 107-5 needing 49 off 37 balls.
+Green hit his second and third balls for four, with 17 runs chipped off the target before Turner skied a return catch to Neesham for 27 who then had Jack Blatherwick lbw for nought two balls later with 27 required off 21 balls.
+Green pulled Potts for six, Tom Hartley drove Neesham for four and Green finished the game in style with another pulled six off Neesham.
+Lancashire enjoyed early success, taking three wickets in the first seven overs after Durham opted to bat, leaving them in early difficulties on 46-3.
+Ackermann and Robinson advanced that to 73-3 at halfway, and the pair posted their 50 partnership from 29 balls. But the visitors suffered a double setback losing both well-set batters in quick succession. Having added 68 for the fourth wicket, Robinson pulled Hartley to Blatherwick at long-on for 35, while Ackermann deflected a Wood delivery onto his stumps attempting a leg side ramp after making 42, leaving Durham 119-5 midway through the 16th over.
+Jimmy Neesham (four) and Kasey Aldridge (three) followed, before Will Rhodes (11) and Potts (17) hit 21 off the final two overs to lift Durham to a much more challenging 155-7.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1059" y="4294" width="3377" height="139" />
+        <content_section id="2" type="body" x="1013" y="4501" width="3423" height="973" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Green stars with bat and ball as Red Rose bounce back</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

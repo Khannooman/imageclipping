@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>22</pagenumber>
+    <origin_left>180</origin_left>
+    <origin_top>358</origin_top>
+    <width>4291</width>
+    <height>2758</height>
+    <fulltext>
+      <section type="header" x="234" y="358" width="1073" height="153">
+        <p>LOOKING BACK</p>
+      </section>
+      <section type="title" x="239" y="599" width="4104" height="202">
+        <p>Pub had been taken over by Tetley's whehn photo was taken</p>
+      </section>
+      <section type="body" x="239" y="3017" width="4113" height="99">
+        <p>Here’s a sign you don’t see on pubs any more advertising Brew Ten. It was a bitter produced by Bass. This photo from September 1977 shows the Golden Ball in Colne which, at the time, had just been taken over by brewers Tetley. In 2014, the pub on Burnley Road would be renamed the Spinning Mill and reopened after a £240,000 makeover</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_022_section_6_picture.png" width="4291" height="2021" alt="" x="180" y="836" />
+        <bbox x_min="180" y_min="836" x_max="4470" y_max="2858" />
+        <caption x="180" y="2858" width="4291" height="22">BREW TEN
+
+The rest of the text on the plaque and signage on the building is not fully legible in the image provided.</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_022_section_7_picture.png" width="4189" height="129" alt="" x="233" y="2863" />
+        <bbox x_min="233" y_min="2863" x_max="4422" y_max="2992" />
+        <caption x="233" y="2992" width="4189" height="22" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="header" x="234" y="358" width="1073" height="153" />
+        <content_section id="2" type="title" x="239" y="599" width="4104" height="202" />
+        <content_section id="3" type="body" x="239" y="3017" width="4113" height="99" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="180" y="836" width="4291" height="2021" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_022_section_6_picture.png" />
+        <media_section id="2" type="image" x="233" y="2863" width="4189" height="129" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_022_section_7_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Pub had been taken over by Tetley's whehn photo was taken</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

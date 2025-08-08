@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>14</pagenumber>
+    <origin_left>3685</origin_left>
+    <origin_top>5459</origin_top>
+    <width>1714</width>
+    <height>1310</height>
+    <fulltext>
+      <section type="title" x="3710" y="5459" width="1659" height="140">
+        <p>Billions for war, pennies for our elderly</p>
+      </section>
+      <section type="body" x="3694" y="5680" width="1705" height="658">
+        <p>WE ARE supposed to live in a civilised, caring society, yet our political leaders spend countless billions of pounds on weapons of war and support other states’ conflicts around the world.
+How can they even consider not keeping the elderly in their own country on the same level of rising costs as the rest of society?
+We in Britain already receive one of the lowest state pensions in relation to our level of GDP.
+PETER HENRY MORGAN
+Shrewsbury</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_014_section_71_picture.png" width="435" height="374" alt="" x="3685" y="6395" />
+        <bbox x_min="3685" y_min="6395" x_max="4121" y_max="6769" />
+        <caption x="3685" y="6770" width="435" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3710" y="5459" width="1659" height="140" />
+        <content_section id="2" type="body" x="3694" y="5680" width="1705" height="658" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3685" y="6395" width="435" height="374" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_014_section_71_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Billions for war, pennies for our elderly</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

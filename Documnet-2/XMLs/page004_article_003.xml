@@ -1,0 +1,58 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>4</pagenumber>
+    <origin_left>2829</origin_left>
+    <origin_top>5727</origin_top>
+    <width>2594</width>
+    <height>1078</height>
+    <fulltext>
+      <section type="title" x="2867" y="5727" width="2475" height="250">
+        <p>WELSH AMBULANCE SERVICE
+‘Most paramedics won’t be offered jobs’</p>
+      </section>
+      <section type="body" x="2829" y="6001" width="2581" height="804">
+        <p>PARAMEDIC recruitment in Wales was hit by the revelation yesterday that only 20 of 67 graduates will be offered jobs by the Welsh Ambulance Service this year.
+This is despite the critical state of services and response times in Wales, and the ambulance service requesting 86 paramedics to be trained and paid for through Welsh government funding. According to data released to the Welsh Liberal Democrats, out of the 67 paramedic graduates in Wales this year, only 20 will be hired. The figures were confirmed by Health Minister Jeremy Miles.
+A Welsh government spokesman said: “We are working closely with the Welsh Ambulance Service Trust to address these challenges and support graduates.”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_004_section_42_picture.png" width="2475" height="250" alt="" x="2867" y="5727"/>
+        <bbox x_min="2867" y_min="5727" x_max="5342" y_max="5977"/>
+        <caption x="2867" y="5977" width="2475" height="30">WELSH AMBULANCE SERVICE
+Most paramedics won't be offered jobs'</caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2867" y="5727" width="2475" height="250"/>
+        <content_section id="2" type="body" x="2829" y="6001" width="2581" height="804"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2867" y="5727" width="2475" height="250" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_004_section_42_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>‘Most paramedics won’t be offered jobs’</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

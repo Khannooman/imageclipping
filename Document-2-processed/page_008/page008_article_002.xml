@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>8</pagenumber>
+    <origin_left>1902</origin_left>
+    <origin_top>547</origin_top>
+    <width>3647</width>
+    <height>6122</height>
+    <fulltext>
+      <section type="title" x="1920" y="547" width="3471" height="1184">
+        <p>No more Hiroshimas - stop the nuclear war drive</p>
+      </section>
+      <section type="body" x="1902" y="1887" width="1792" height="2989">
+        <p>SOPHIE BOLT makes an urgent case for comprehensive nuclear disarmament
+
+HIS week, we mark the 80th anniversary of the US bombings of Hiroshima and Nagasaki, when two atomic bombs killed over 400,000. Today, just one of the US bombs now stationed at RAF Lakenheath could kill over 600,000 people.
+
+With a huge acceleration in nuclear expansionism and growing threats of confrontation across the world, never has it been more important to build the global movement to halt this new nuclear war drive.
+
+I want to pay tribute to the Hibakusha, the atomic bomb survivors, for their incredible dedication and commitment to the struggle for a nuclear-free world. CND was honoured to host Kyoko Gibson, a second generation Hibakusha, who, alongside His Excellency Jeremiah Nyamane Mamabolo, the South African High Commissioner, spoke at our parliamentary meeting in July.
+
+Her powerful testimony, describing the physical and emotional horror of growing up in Hiroshima just three years after the bombing, exposes the terrible human cost of nuclear war.
+
+As I write, CND vice-presidents Jeremy Corbyn and Caroline Lucas are representing us in Japan, participating in the World Conference uniting delegates from across the globe for nuclear abolition.
+
+This couldn’t be more urgent.
+
+In the last week, the war in Ukraine has catastrophically escalated once again, with Donald Trump’s public announcement that he has deployed US nuclear submarines to “appropriate regions.” This is a shockingly reckless act that increases the risk of a confrontation between the world’s largest nuclear states.
+
+The deployment increases the build-up of US nuclear weapons in the region, with the stationing of new US B61-12 bombs at Nato bases across Europe, including now – in the last two weeks – in Britain.
+
+These bombs have been designed by the US specifically to be used on the battlefield. They are described as “small” bombs, but they have a potential yield of up to 50 kilotons, more than three times the power of the bomb dropped on Hiroshima. So, just one bomb could kill over 600,000 people.
+
+The deployment of these bombs across Europe and in Britain only heightens the nuclear tensions over Ukraine.
+
+In the Middle East, nuclear-armed Israel, backed to the hilt by Trump, continues its genocide, using the obscene “Gaza Humanitarian Foundation” to starve and terrorise the Palestinian people. It is now threatening to expand its military offensive in Gaza.
+
+Both Trump and Netanyahu have plunged the region into further crisis with the illegal bombing of Iran’s nuclear facilities. Trump is threatening to bomb Iran again, which risks pushing Iran towards developing nuclear weapons.
+
+Britain’s significant nuclear expansion is also directly contributing to the global nuclear dangers. Starmer’s purchase of 12 US F35A fighter jets — designed for nuclear strikes — only intensifies these risks.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_008_section_13_picture.png" width="1749" height="1882" alt="" x="3680" y="1761" />
+        <bbox x_min="3680" y_min="1761" x_max="5429" y_max="3643" />
+        <caption x="3680" y="3643" width="1749" height="30">NO MORE HIROSHIMAS
+☮ CND</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_008_section_23_picture.png" width="1850" height="2270" alt="" x="3699" y="4399" />
+        <bbox x_min="3699" y_min="4399" x_max="5549" y_max="6669" />
+        <caption x="3699" y="6669" width="1850" height="30">There are visible insignias on the aircraft, including a white star within a white circle flanked by horizontal bars, which is a symbol commonly used by the United States Air Force. No other readable text, numbers, or labels are visible in the image.</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1920" y="547" width="3471" height="1184" />
+        <content_section id="2" type="body" x="1902" y="1887" width="1792" height="2989" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3680" y="1761" width="1749" height="1882" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_008_section_13_picture.png" />
+        <media_section id="2" type="image" x="3699" y="4399" width="1850" height="2270" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_008_section_23_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>No more Hiroshimas - stop the nuclear war drive</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

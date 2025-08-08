@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>5</pagenumber>
+    <origin_left>173</origin_left>
+    <origin_top>5713</origin_top>
+    <width>4309</width>
+    <height>1084</height>
+    <fulltext>
+      <section type="title" x="180" y="5818" width="2496" height="166">
+        <p>TV host in court after rape charges emerge</p>
+      </section>
+      <section type="body" x="173" y="6008" width="2603" height="789">
+        <p>TV PRESENTER Jay Blades appeared in court on a controlling or coercive behaviour charge yesterday after it emerged he has been separately accused of two counts of rape. West Mercia Police said the 55-year-old is due to appear at Telford Magistrates’ Court on August 13 on the rape charges. Today, Mr Blades, who fronted the primetime BBC show The Repair Shop, appeared at Worcester Crown Court via video link for a preliminary hearing concerning the charge of controlling or coercive behaviour. He previously denied engaging in controlling or coercive behaviour towards his estranged wife Lisa-Marie Zbozen between January 1 2023, and September 12 last year. The furniture restorer faces trial at a later date. In a statement today, police also confirmed separate charges of rape. The force said: “Jason Blades, 55, of Claverley in Shropshire, has been charged with two counts of rape.”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_005_section_64_picture.png" width="1632" height="943" alt="" x="2850" y="5713" />
+        <bbox x_min="2850" y_min="5713" x_max="4482" y_max="6656" />
+        <caption x="2850" y="6656" width="1632" height="30">CHARGED: TV presenter Jay Blades in October last year Pic: Jacob King/PA</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="180" y="5818" width="2496" height="166" />
+        <content_section id="2" type="body" x="173" y="6008" width="2603" height="789" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2850" y="5713" width="1632" height="943" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_005_section_64_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>TV host in court after rape charges emerge</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

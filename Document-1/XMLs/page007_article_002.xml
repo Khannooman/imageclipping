@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>7</pagenumber>
+    <origin_left>3738</origin_left>
+    <origin_top>1168</origin_top>
+    <width>698</width>
+    <height>1591</height>
+    <fulltext>
+      <section type="title" x="3738" y="1168" width="698" height="32">
+        <p>Wellbeing home for deaf</p>
+      </section>
+      <section type="body" x="3738" y="1168" width="698" height="1591">
+        <p>A new residential home designed specifically for deaf men with mental health needs has opened in Blackburn.
+Cygnet Health Care developed Vincent Court, a new five-bed community residential service providing a crucial step-down pathway for individuals transitioning from inpatient settings.
+This included referrals from its own specialist deaf mental health service, Bridge Hampton, based at Cygnet Bury Dunes.
+The new service offers a safe, comfortable environment that supports ongoing recovery and promotes independence.
+Dr Tony Romero, Cygnet’s chief executive, said: “Deaf individuals with mental health needs often face significant barriers in accessing appropriate services.
+“Vincent Court offers a pioneering, inclusive model that bridges this gap.”</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3738" y="1168" width="698" height="32" />
+        <content_section id="2" type="body" x="3738" y="1168" width="698" height="1591" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Wellbeing home for deaf</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

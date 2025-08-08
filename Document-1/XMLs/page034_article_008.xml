@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>34</pagenumber>
+    <origin_left>375</origin_left>
+    <origin_top>4492</origin_top>
+    <width>1105</width>
+    <height>877</height>
+    <fulltext>
+      <section type="title" x="375" y="4492" width="1036" height="228">
+        <p>Hire Smarter, Not Harder with jobs24</p>
+      </section>
+      <section type="body" x="382" y="4733" width="1098" height="636">
+        <p>Reach 14.2 million of Local Candidates Using Our Newsquest Networks!
+Whether you’re seeking seasoned professionals, reliable temporary workers, or promising entry-level talent, we’ll go the extra mile to help you find the right fit.
+Unlock top talent now
+job24
+Scan to find out more</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="375" y="4492" width="1036" height="228" />
+        <content_section id="2" type="body" x="382" y="4733" width="1098" height="636" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Hire Smarter, Not Harder with jobs24</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

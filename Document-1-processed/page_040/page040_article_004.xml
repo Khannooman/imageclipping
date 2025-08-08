@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>40</pagenumber>
+    <origin_left>252</origin_left>
+    <origin_top>1043</origin_top>
+    <width>744</width>
+    <height>2165</height>
+    <fulltext>
+      <section type="title" x="252" y="1043" width="650" height="361">
+        <p>Kristi’s aim for regular selection</p>
+      </section>
+      <section type="body" x="262" y="1446" width="733" height="334">
+        <p>regular
+selection</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_040_section_6_picture.png" width="649" height="360" alt="" x="252" y="1043" />
+        <bbox x_min="252" y_min="1043" x_max="901" y_max="1403" />
+        <caption x="252" y="1403" width="649" height="30">Kristi’s aim for regular selection</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_040_section_9_picture.png" width="742" height="1379" alt="" x="254" y="1829" />
+        <bbox x_min="254" y_min="1829" x_max="996" y_max="3207" />
+        <caption x="254" y="3207" width="742" height="30">WR
+51</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="252" y="1043" width="650" height="361" />
+        <content_section id="2" type="body" x="262" y="1446" width="733" height="334" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="252" y="1043" width="649" height="360" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_040_section_6_picture.png" />
+        <media_section id="2" type="image" x="254" y="1829" width="742" height="1379" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_040_section_9_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Kristi’s aim for regular selection</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

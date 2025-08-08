@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>29</pagenumber>
+    <origin_left>239</origin_left>
+    <origin_top>611</origin_top>
+    <width>4204</width>
+    <height>1763</height>
+    <fulltext>
+      <section type="title" x="1844" y="611" width="982" height="126">
+        <p>TODAY'S TV NEWS</p>
+      </section>
+      <section type="body" x="239" y="767" width="1318" height="1607">
+        <p>Mix Tape, BBC Two, 9pm
+Actors trying to be rock stars. It’s old hat, right? A bit of a cliche, you might say.
+Even Jim Sturgess, who released his debut album, Common Sense for the Animal, under the name King Curious last year, finds it odd.
+Now he’s about to fuse his two loves in Mix Tape, a new four-part drama that begins in Sheffield in 1989.
+The plot focuses on Alison and Daniel who meet as teenagers, but their once blossoming romance doesn’t last long. The pair go their separate ways, with one of them even settling on the opposite side of the world. However, they eventually reconnect over a song from their past, their memories and what might have happened had they never split up.
+Teresa Palmer and Sturgess play the older Alison and Daniel, with Bridgerton’s Florence Hunt and newcomer Rory Walton-Smith as younger versions of the characters.
+‘Accompanied by an absolutely crackin 1980s soundtrack, Mix Tape is an enjoyable blend of nostalgia, romance and heartbreak – it really is the perfect summer treat!’ claims Sue Deeks, Head of BBC Programme Acquisition.</p>
+      </section>
+      <section type="body" x="1987" y="772" width="731" height="637">
+        <p>Patrick Roberts, Senior Vice President, Global Sales, at production company Boat Rocker Studios adds: “We’re delighted by the strong response to Mix Tape we’ve received from the BBC and our other partners around the world and can’t wait for audiences to discover this unique take on a modern love story.”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_029_section_13_picture.png" width="1715" height="895" alt="" x="2728" y="754" />
+        <bbox x_min="2728" y_min="754" x_max="4443" y_max="1649" />
+        <caption x="2728" y="1649" width="1715" height="30" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_029_section_17_picture.png" width="1105" height="925" alt="" x="1457" y="1449" />
+        <bbox x_min="1457" y_min="1449" x_max="2562" y_max="2374" />
+        <caption x="1457" y="2374" width="1105" height="30">king track, nd for audien to disc this un take mo love sto me</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1844" y="611" width="982" height="126" />
+        <content_section id="2" type="body" x="239" y="767" width="1318" height="1607" />
+        <content_section id="3" type="body" x="1987" y="772" width="731" height="637" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2728" y="754" width="1715" height="895" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_029_section_13_picture.png" />
+        <media_section id="2" type="image" x="1457" y="1449" width="1105" height="925" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_029_section_17_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>TODAY'S TV NEWS</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

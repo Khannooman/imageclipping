@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>10</pagenumber>
+    <origin_left>212</origin_left>
+    <origin_top>548</origin_top>
+    <width>1553</width>
+    <height>910</height>
+    <fulltext>
+      <section type="title" x="213" y="548" width="933" height="115">
+        <p>WEATHER OUTLOOK</p>
+      </section>
+      <section type="subtitle" x="226" y="784" width="272" height="98">
+        <p>TODAY</p>
+      </section>
+      <section type="body" x="212" y="930" width="747" height="473">
+        <p>Dry with variable cloud but rain continuing in the north. Winds light to moderate with temperatures around average but feeling warm where winds are light</p>
+      </section>
+      <section type="body" x="1030" y="941" width="735" height="517">
+        <p>Generally cloudier again on Thursday with outbreaks of rain for some. Showers continuing in the north on Friday and Saturday and turning more blustery once again</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="" width="1552" height="910" alt="" x="212" y="548" />
+        <bbox x_min="212" y_min="548" x_max="1764" y_max="1458" />
+        <caption x="212" y="1458" width="1552" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="213" y="548" width="933" height="115" />
+        <content_section id="2" type="subtitle" x="226" y="784" width="272" height="98" />
+        <content_section id="3" type="body" x="212" y="930" width="747" height="473" />
+        <content_section id="4" type="body" x="1030" y="941" width="735" height="517" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="212" y="548" width="1552" height="910" path="" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>WEATHER OUTLOOK</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>39</pagenumber>
+    <origin_left>236</origin_left>
+    <origin_top>626</origin_top>
+    <width>3153</width>
+    <height>792</height>
+    <fulltext>
+      <section type="title" x="249" y="626" width="3109" height="194">
+        <p>Dolan’s camp confirm Rovers departure</p>
+      </section>
+      <section type="body" x="236" y="890" width="3153" height="528">
+        <p>TYRHYS Dolan will not be returning to Blackburn Rovers, with his future lying away from Ewood Park. Dolan has been officially a free agent for two weeks but has not signed elsewhere. That gave Rovers fans a flicker of hope the 23-year-old might return. Blackburn wanted to keep him but could not offer a deal that would entice the forward to commit his future. Rovers have received clear communication now from Dolan’s representatives he will be moving on. “No, he’s made it clear,” Valerien Ismael told the Lancashire Telegraph when asked if Dolan could return to the club. “At least his agent, made it clear that he’s going somewhere else. But at the moment, I don’t think that he’s going anywhere (doesn’t have a club yet).” The Lancashire Telegraph understands Dolan has offers from overseas as well as strong interest from other Championship clubs. Rovers would be due a fraction of the compensation they would receive if Dolan moved abroad. Any club in England that signed him would have to agree a settlement fee with the club or it would be settled by a tribunal.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="249" y="626" width="3109" height="194" />
+        <content_section id="2" type="body" x="236" y="890" width="3153" height="528" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Dolan’s camp confirm Rovers departure</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

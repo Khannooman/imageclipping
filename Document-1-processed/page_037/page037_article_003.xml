@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>37</pagenumber>
+    <origin_left>243</origin_left>
+    <origin_top>3783</origin_top>
+    <width>4148</width>
+    <height>1674</height>
+
+    <fulltext>
+      <section type="title" x="1474" y="3783" width="1658" height="365">
+        <p>THE BRITISH &amp; IRISH LIONS SERIES</p>
+      </section>
+      <section type="body" x="1499" y="4195" width="1595" height="87">
+        <p>WATCH EVERY MATCH LIVE ON sky sports
+AVAILABLE TO STREAM WITH NOW</p>
+      </section>
+      <section type="body" x="1951" y="5424" width="750" height="33">
+        <p>18+ UK only, broadband 2.5Mbps per second required.</p>
+      </section>
+    </fulltext>
+
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_037_section_30_picture.png" width="4148" height="1097" alt="" x="243" y="4301" />
+        <bbox x_min="243" y_min="4301" x_max="4391" y_max="5398" />
+        <caption x="243" y="5398" width="4148" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1474" y="3783" width="1658" height="365" />
+        <content_section id="2" type="body" x="1499" y="4195" width="1595" height="87" />
+        <content_section id="3" type="body" x="1951" y="5424" width="750" height="33" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="243" y="4301" width="4148" height="1097" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_037_section_30_picture.png" />
+      </media_sections>
+    </layout_structure>
+
+    <kicker />
+    <title>THE BRITISH &amp; IRISH LIONS SERIES</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

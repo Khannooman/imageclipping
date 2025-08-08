@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>3</pagenumber>
+    <origin_left>214</origin_left>
+    <origin_top>637</origin_top>
+    <width>4209</width>
+    <height>2045</height>
+    <fulltext>
+      <section type="body" x="214" y="637" width="4209" height="2045">
+        <p>There was plenty of food on offer at the event
+Many people entered into the spirit of the occasion
+Youngsters enjoy the occasion</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_003_section_4_picture.png" width="4209" height="2045" alt="" x="214" y="637" />
+        <bbox x_min="214" y_min="637" x_max="4422" y_max="2682" />
+        <caption x="214" y="2682" width="4209" height="30">There was plenty of food on offer at the event</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="body" x="214" y="637" width="4209" height="2045" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="214" y="637" width="4209" height="2045" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_003_section_4_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>PHOTO FEATURE</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

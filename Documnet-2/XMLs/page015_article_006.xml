@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>15</pagenumber>
+    <origin_left>4608</origin_left>
+    <origin_top>5263</origin_top>
+    <width>792</width>
+    <height>1469</height>
+    <fulltext>
+      <section type="title" x="4608" y="5263" width="702" height="249">
+        <p>Jadeja tops batting averages for India</p>
+      </section>
+      <section type="body" x="4616" y="5562" width="784" height="1170">
+        <p>MEN’S CRICKET: Ravindra Jadeja topped the batting averages on 86 in the recent England v. India test series. Joe Root, who had one less innings, notched up England’s best at 67.13. Indian captain Shubman Gill scored 754 runs, over 200 more than Root, during the five matches to bag the top scorer award and Mohammed Siraj continued India’s dominance as the highest wicket taker, with 23. He also bowled the most overs.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="4608" y="5263" width="702" height="249" />
+        <content_section id="2" type="body" x="4616" y="5562" width="784" height="1170" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Jadeja tops batting averages for India</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

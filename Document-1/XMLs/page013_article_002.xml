@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>13</pagenumber>
+    <origin_left>533</origin_left>
+    <origin_top>623</origin_top>
+    <width>3953</width>
+    <height>2204</height>
+    <fulltext>
+      <section type="title" x="533" y="623" width="3953" height="567">
+        <p>Football club in talks with council over land purchase</p>
+      </section>
+      <section type="body" x="969" y="1306" width="3467" height="1521">
+        <p>By Bill Jacobs
+bill.jacobs@hqhw.co.uk
+HYNDBURN Council has opened talks with Accrington Stanley Football Club over its possible purchase of the neighbouring Livingstone Road former playing field.
+The authority’s Conservative group leader asked its deputy leader Melissa Fisher: “Is the cabinet willing to open formal conversations with Accrington Stanley FC, in order to find a suitable arrangement for the additional land on Livingstone Road owned by Hyndburn Borough Council and adjacent to the WHAM Stadium, thereafter, allowing them to expand their operations and invest in their existing site?
+“Alternative arrangements are already in place for existing occupants, which will allow all organisations to flourish.”
+Cllr Fisher said: “I can indeed confirm that the council have opened formal discussions with Accrington Stanley FC about their interest in the site at Livingston Road.
+“We recognise the opportunity subject to the football cub’s interest and legal terms.
+“Further updates will be given in time, but at this moment this is commercially confidential information which I am sure, as a councillor, you will understand that we cannot discuss in a public meeting.
+“I have no update on timescales right now.”
+Cllr Khan said after the meeting: “I was relieved that the portfolio hold agreed to our request, after my question to the leader about whether they would consider offering the opportunity for Accrington Stanley to take over their neighbouring Livingstone Road site, so they could expand, invest in their existing site and put an end to this on-going feud with our club.
+“I am certain that ASFC will invest in their existing site, including Coley’s Bar, if they are able to see a fast and strong commitment following my question. Another solution put forward by our group.
+“We don’t need more meetings with no action. We need tangible solutions.
+“If they don’t know how to negotiate and are unable to cast aside their anti-business ways, then they should take me up on my offer, swallow their pride and I will do it instead.“</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_013_section_8_picture.png" width="1852" height="936" alt="" x="1811" y="1321" />
+        <bbox x_min="1811" y_min="1321" x_max="3663" y_max="2257" />
+        <caption x="1811" y="2258" width="1852" height="36" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_013_section_7_picture.png" width="409" height="118" alt="" x="959" y="1306" />
+        <bbox x_min="959" y_min="1306" x_max="1368" y_max="1424" />
+        <caption x="959" y="1425" width="409" height="30">By Bill Jacobs</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_013_section_20_picture.png" width="853" height="54" alt="" x="1859" y="2308" />
+        <bbox x_min="1859" y_min="2308" x_max="2712" y_max="2362" />
+        <caption x="1859" y="2363" width="853" height="30">Cllr Zak Khan. Image: Hyndburn Council</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="533" y="623" width="3953" height="567" />
+        <content_section id="2" type="body" x="969" y="1306" width="3467" height="1521" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1811" y="1321" width="1852" height="936" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_013_section_8_picture.png" />
+        <media_section id="2" type="image" x="959" y="1306" width="409" height="118" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_013_section_7_picture.png" />
+        <media_section id="3" type="image" x="1859" y="2308" width="853" height="54" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_013_section_20_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Football club in talks with council over land purchase</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

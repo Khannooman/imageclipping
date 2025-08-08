@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>3</pagenumber>
+    <origin_left>1003</origin_left>
+    <origin_top>676</origin_top>
+    <width>4412</width>
+    <height>4285</height>
+    <fulltext>
+      <section type="title" x="1035" y="676" width="4204" height="801">
+        <p>JEWS RALLY AT DOWNING ST AND SAY: END GENOCIDE COMPLICITY</p>
+      </section>
+      <section type="body" x="1003" y="1473" width="4412" height="3488">
+        <p>NOT IN OUR NAME: Activists rebuke PM for solidarity protest crackdown
+by Ceren Sagir in central London
+BRITAIN is “not just complicit, but an active participant” in Israel’s genocide in Gaza, activists said yesterday during a rally by British Jews against the crackdown on Palestine solidarity protests. Dozens of activists, Holocaust descendants and campaigners gathered outside Downing Street to condemn the government’s proscription of Palestine Action as a terrorist organisation and the restrictions on protests imposed under the guise of protecting the rights of Jewish people. Speeches were delivered, songs sung and poems read out – including some written by Palestinian children. A letter addressed to Prime Minister Sir Keir Starmer and Home Secretary Yvette Cooper was handed in, signed by 300 leading Jewish figures. Speaking at the rally, former South African MP and anti-arms campaigner Andrew Feinstein called his constituent MP, the Prime Minister’s actions “shameful.” Mr Feinstein drew parallels to the South African apartheid struggle, adding: “While Margaret Thatcher despicably described my former boss, Nelson Mandela, as a terrorist, no organisation struggling against the apartheid system was ever prescribed [or] legally identified as a terrorist organisation. But Keir Starmer has done that. “Those of us who’ve lived under him as our MP for over 10 years know that he is instinctively undemocratic and authoritarian. “He is now limiting our rights across Britain to freedom of action, freedom of political thought, freedom of speech.” Direct action is “an absolutely crucial peaceful, non-violent tool” in struggles throughout history, he added, saying: “It is despicable that this form of protest has effectively been banned in this country.
+“And it is for this reason that we as Jews — Holocaust survivors among us, [and] many of us, descendants of Holocaust survivors – are standing opposite Keir Starmer’s office today and saying: ‘This is unacceptable, not in our name’.” He highlighted growing support for Palestine in Britain and mounting opposition to Israel’s actions and said that last week’s judicial review decision allowing Palestine Action to challenge its proscription was “a big blow” to Ms Cooper and the government. “Their purpose in proscribing Palestine Action was to intimidate all protest and to delegitimise any direct action or protest against the military supply chain,” he told the rally. “I don’t believe we should let the police and politicians attempt to suppress the right to protest unchallenged.” He called on the public to join the 30th national demonstration for Palestine in London on Saturday August 9.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_003_section_20_picture.png" width="2748" height="1249" alt="" x="2153" y="1839" />
+        <bbox x_min="2153" y_min="1839" x_max="4901" y_max="3088" />
+        <caption x="2153" y="3089" width="2748" height="31">Jewish Bloc for Palestine. The Holocaust survivors says: Stop the genocide in Gaza! (Other visible but partially readable texts on placards and banners include: Israel Apartheid, Jewish Voice, The Holocaust never again, STOP, END.)</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_003_section_19_picture.png" width="1670" height="1535" alt="" x="3737" y="3158" />
+        <bbox x_min="3737" y_min="3158" x_max="5407" y_max="4694" />
+        <caption x="3737" y="4695" width="1670" height="31">Openly Jewish Against Visible Genocide. Proscribe Genocide Not Protest.</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1035" y="676" width="4204" height="801" />
+        <content_section id="2" type="body" x="1003" y="1473" width="4412" height="3488" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2153" y="1839" width="2748" height="1249" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_003_section_20_picture.png" />
+        <media_section id="2" type="image" x="3737" y="3158" width="1670" height="1535" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_003_section_19_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>JEWS RALLY AT DOWNING ST AND SAY: END GENOCIDE COMPLICITY</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

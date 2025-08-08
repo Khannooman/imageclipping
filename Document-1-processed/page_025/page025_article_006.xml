@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>25</pagenumber>
+    <origin_left>3772</origin_left>
+    <origin_top>3456</origin_top>
+    <width>660</width>
+    <height>2021</height>
+
+    <fulltext>
+      <section type="title" x="3795" y="3456" width="614" height="421">
+        <p>Uber rolling out ‘senior accounts’</p>
+      </section>
+      <section type="body" x="3772" y="3902" width="660" height="1575">
+        <p>UBER is launching a feature for relatives to remotely book and track trips for their elderly parents or grandparents in the UK.
+New 'senior accounts' are designed to make it easier for older people to use the ride-hailing app to get around.
+    It gives people access to a streamlined version of the app featuring larger text, buttons that are easier to tap, simplified screens and fewer steps to make a booking.
+    Through Uber's existing 'family profiles' feature, trusted family members or caregivers can invite an older adult to set up an account. They can then remotely book or manage rides for the older user.
+    It means they can offer support from afar including live tracking their trip.</p>
+      </section>
+    </fulltext>
+
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3795" y="3456" width="614" height="421" />
+        <content_section id="2" type="body" x="3772" y="3902" width="660" height="1575" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+
+    <kicker />
+    <title>Uber rolling out ‘senior accounts’</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

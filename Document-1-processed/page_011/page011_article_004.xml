@@ -1,0 +1,59 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>11</pagenumber>
+    <origin_left>399</origin_left>
+    <origin_top>4624</origin_top>
+    <width>3801</width>
+    <height>575</height>
+
+    <fulltext>
+      <section type="body" x="399" y="4624" width="3800" height="575">
+        <p>JEWELLERY
+SILVER
+CAMERAS
+WATCHES
+GOLD
++ MUCH MORE</p>
+      </section>
+    </fulltext>
+
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_011_section_29_picture.png" width="3800" height="575" alt="" x="399" y="4624"/>
+        <bbox x_min="399" y_min="4624" x_max="4199" y_max="5199"/>
+        <caption x="399" y="5199" width="3800" height="0"></caption>
+        <media_producer/>
+      </media>
+    </medias>
+
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="body" x="399" y="4624" width="3800" height="575"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="399" y="4624" width="3800" height="575" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_011_section_29_picture.png"/>
+      </media_sections>
+    </layout_structure>
+
+    <kicker/>
+    <title>Jewellery, Silver, Cameras, Watches, Gold - + MUCH MORE</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

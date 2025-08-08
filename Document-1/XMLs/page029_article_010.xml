@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>29</pagenumber>
+    <origin_left>240</origin_left>
+    <origin_top>4556</origin_top>
+    <width>4156</width>
+    <height>926</height>
+    <fulltext>
+      <section type="title" x="551" y="4556" width="201" height="57">
+        <p>RADIO</p>
+      </section>
+      <section type="body" x="240" y="4633" width="1632" height="849">
+        <p>BBC Radio 1 97.6-99.8 FM
+6.58am Newsbeat. 7.00 Radio 1 Breakfast With Greg James. 10.30 Newsbeat. 10.33 Rickie, Melvin And Charlie. 12.00pm Radio 1’s Live Lounge. 12.45 Newsbeat. 1.00 Matt And Mollie. 3.30 Newsbeat. 3.33 Going Home On Radio 1. 5.45 Newsbeat. 6.00 Radio 1’s New Music Show With Jack Saunders. 8.00 Radio 1’s Future Artists With Sian Eleri. 10.00 Radio 1’s Power Down Playlist With Sian Eleri. 11.00
+11.00am Radio 1’s Drum &amp; Bass Mix. 1.30 Radio 1’s Drum &amp; Bass Mix. 2.00 Radio 1 Anthems. 4.00 Radio 1 Pop Anthems. 5.00 Radio 1 Early Breakfast.
+BBC Radio 2 88-90.2 FM
+6.30am The Scott Mills Breakfast Show. 9.30 Gary Davies. 12.00pm Jeremy Vine. 2.00 Trevor Nelson. 4.00 OJ Borg. 6.30 OJ Borg’s Half Wower. 7.00 Jo Whiley’s Shiny Happy Playlist. 7.30 Jo Whiley. 9.00 The Jazz Show With Jamie Cullum. 10.00 The Good Groove With DJ Spoony. 12.00am Phil Williams.</p>
+      </section>
+      <section type="body" x="1951" y="4582" width="730" height="764">
+        <p>Wyn Evans.
+BBC Radio 3 90.2-92.4 FM
+6.30am Breakfast. 9.30 Essential Classics. 1.00pm Classical Live. 4.00 Composer Of The Week: Barbara Strozzi. 5.00 In Tune. 7.00 Classical Mixtape. 7.30 Radio 3 In Concert. 9.45 The Essay: Uchronias. 10.00 Night Tracks. 11.30 'Round Midnight. 12.30am Through The Night.
+BBC Radio 4 92.4-94.6 FM</p>
+      </section>
+      <section type="body" x="1908" y="5338" width="2488" height="139">
+        <p>6.00am Today. 9.00 Three Transformations Of Virginia Wool
+9.30 Inside Health. 10.00 Woman’s Hour. 11.00 Screenshot. 11.45 Beautiful Strangeness. 12.00pm News. 12.04 Call You And Yours. 12.57 Weather. 1.00 The World At One. 1.45 Derailed: The Story Of HS2. 2.00 The Archers. 2.15 Drama: Bad Ark. 3.00 Lady Swindlers With Lucy Worsley. 3.30 Thinking Allowed. 4.00 Rocking The Recorder. 4.30 What’s Up Docs? 5.00 PM. 5.57 Weather. 6.00 Six O’Clock News. 6.30 Room 101 With Paul Merton. 7.00 The Archers. 7.15 Front Row. 8.00 File
+On 4 Investigates. 8.40 In Touch. 9.00 Word Of God. 9.30 The Bottom Line. 9.59 Weather. 10.00 The World Tonight. 10.45 Book at Bedtime: Private Angelo. 11.00 Havana Helmet Club. 11.30 Today In Parliament. 12.00am News And Weather. 12.30 Beautiful Strangeness. 12.48 Shipping Forecast. 1.00 As BBC World Service. 5.00 News Summary. 5.04 Yesterday In Parliament. 5.32 Weather. 5.34 Shipping Forecast. 5.43 Prayer For The Day. 5.45 Farming Today.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="551" y="4556" width="201" height="57" />
+        <content_section id="2" type="body" x="240" y="4633" width="1632" height="849" />
+        <content_section id="3" type="body" x="1951" y="4582" width="730" height="764" />
+        <content_section id="4" type="body" x="1908" y="5338" width="2488" height="139" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>RADIO</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

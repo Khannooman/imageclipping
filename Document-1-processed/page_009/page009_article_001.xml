@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>9</pagenumber>
+    <origin_left>222</origin_left>
+    <origin_top>619</origin_top>
+    <width>4082</width>
+    <height>3165</height>
+    <fulltext>
+      <section type="title" x="245" y="619" width="4059" height="772">
+        <p>Killer who knifed woman had severe mental illness</p>
+      </section>
+      <section type="body" x="222" y="2186" width="3375" height="1598">
+        <p>Preston Crown Court.
+By Nat Goodlad
+nat.goodlad@newsquest.co.uk
+A woman is to be sentenced for the unlawful killing of another woman at a property in Church.
+Janet Connor, 52, pleaded guilty to the manslaughter of Zoe Crowther last month but continued to deny murder.
+The prosecution in the case originally sought to try Connor, of Walmsley Close, Church, over murder and she appeared at Preston Crown Court for the first day of her trial on Monday.
+There, Francis FitzGibbon, prosecuting, said the Crown had now accepted Connor’s guilty plea to manslaughter and the case could move to sentence.
+Mr FitzGibbon said the plea was accepted as both parties agreed Connor had suffered from a “severe mental illness” which was “operative at the time of the killing.”
+Judge Graham Knowles said:
+“Her symptoms at the time prevented her ability to exercise self-control.
+“That does not mean it’s the only explanation, and it certainly doesn’t mean she doesn’t bear the responsibility.”
+Judge Knowles remanded Connor back into custody to be sentenced on September 12.
+Ms Crowther’s body was found at a flat in Walmsley Close on January 14 after police were called to a concern for welfare.
+A previous hearing at Blackburn Magistrates’ court heard she died as a result of multiple stab wounds and that she also suffered defence wounds.
+Her family said in a tribute:
+“Mum was a kind-hearted, loving and selfless woman.
+“She was a loved mum, grandma, sister and auntie. She will forever be missed.”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_009_section_14_picture.png" width="2522" height="1417" alt="" x="1036" y="1428" />
+        <bbox x_min="1036" y_min="1428" x_max="3558" y_max="2845" />
+        <caption x="1036" y="2845" width="2522" height="30">Zoe Crowther. Image: Police</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_009_section_16_picture.png" width="2440" height="278" alt="" x="1104" y="2861" />
+        <bbox x_min="1104" y_min="2861" x_max="3544" y_max="3139" />
+        <caption x="1104" y="3139" width="2440" height="30">CONSTRUCTION COST, THOUSANDS</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="245" y="619" width="4059" height="772" />
+        <content_section id="2" type="body" x="222" y="2186" width="3375" height="1598" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1036" y="1428" width="2522" height="1417" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_009_section_14_picture.png" />
+        <media_section id="2" type="image" x="1104" y="2861" width="2440" height="278" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_009_section_16_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Killer who knifed woman had severe mental illness</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

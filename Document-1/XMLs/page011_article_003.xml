@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>11</pagenumber>
+    <origin_left>2857</origin_left>
+    <origin_top>2865</origin_top>
+    <width>1342</width>
+    <height>1676</height>
+    <fulltext>
+      <section type="body" x="2857" y="2865" width="596" height="323">
+        <p>WIN A SHARE OF £10k* IN CASH</p>
+      </section>
+      <section type="body" x="3021" y="3204" width="273" height="99">
+        <p>USE CODE: CASHNQ</p>
+      </section>
+      <section type="body" x="3613" y="2881" width="586" height="278">
+        <p>Excellent</p>
+      </section>
+      <section type="body" x="3624" y="3344" width="455" height="133">
+        <p>FREE POSTAGE &amp; RETURNS</p>
+      </section>
+      <section type="body" x="3597" y="3550" width="532" height="131">
+        <p>NO OBLIGATION &amp; HASSLE-FREE</p>
+      </section>
+      <section type="body" x="3574" y="3748" width="582" height="147">
+        <p>EASY, SAFE &amp; FULLY INSURED</p>
+      </section>
+      <section type="body" x="3560" y="3974" width="392" height="48">
+        <p>SCAN FOR A FREE</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_011_section_26_picture.png" width="459" height="212" alt="" x="3497" y="4066" />
+        <bbox x_min="3497" y_min="4066" x_max="3956" y_max="4278" />
+        <caption x="3497" y="4278" width="459" height="30">QR code for free postage pack</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_011_section_27_picture.png" width="514" height="176" alt="" x="3472" y="4300" />
+        <bbox x_min="3472" y_min="4300" x_max="3986" y_max="4476" />
+        <caption x="3472" y="4476" width="514" height="30" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_011_section_28_picture.png" width="314" height="48" alt="" x="3606" y="4493" />
+        <bbox x_min="3606" y_min="4493" x_max="3920" y_max="4541" />
+        <caption x="3606" y="4541" width="314" height="30">POSTAGE PACK</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="body" x="2857" y="2865" width="596" height="323" />
+        <content_section id="2" type="body" x="3021" y="3204" width="273" height="99" />
+        <content_section id="3" type="body" x="3613" y="2881" width="586" height="278" />
+        <content_section id="4" type="body" x="3624" y="3344" width="455" height="133" />
+        <content_section id="5" type="body" x="3597" y="3550" width="532" height="131" />
+        <content_section id="6" type="body" x="3574" y="3748" width="582" height="147" />
+        <content_section id="7" type="body" x="3560" y="3974" width="392" height="48" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3497" y="4066" width="459" height="212" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_011_section_26_picture.png" />
+        <media_section id="2" type="image" x="3472" y="4300" width="514" height="176" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_011_section_27_picture.png" />
+        <media_section id="3" type="image" x="3606" y="4493" width="314" height="48" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_011_section_28_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Promotional Offers &amp; Features</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,71 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>12</pagenumber>
+    <origin_left>156</origin_left>
+    <origin_top>165</origin_top>
+    <width>5277</width>
+    <height>3470</height>
+    <fulltext>
+      <section type="title" x="183" y="840" width="2529" height="346">
+        <p>MIKE COWLEY relishes an exhibition that reminds us, in the teeth of establishment pushback, that lasting change always begins in workplaces, communities and the street</p>
+      </section>
+      <section type="body" x="162" y="1254" width="5271" height="2381">
+        <p>THE Frankfurt School’s Theodor Adorno wasn’t the most optimistic of Marxists. But his gloomy insights into a “culture industry” increasingly adept at inoculating capital against mass working-class rebellion were prescient.
+    For Adorno, capitalism sells us the things we do not need by sugaring the hard sell with subtle references to the things we as human beings yearn for – community, connectivity and freedom.
+    We are all, according to Yanis Varoufakis, “cloud serfs” to the new techno-feudalists, providing free content (unpaid labour) to the new masters of the online universe.
+    The tyranny of algorithms offer the illusion of agency and convenience while trapping us in ideologically freighted feedback loops and echo chambers. If Marx could see just how sophisticated the fetishising of commodities has become, he might reluctantly acknowledge capitalism’s endless capacity to safeguard itself from scrutiny.
+    With Reform preparing its latest electoral advances at next tion, Adorno’s claim that there are “proto fascists (authoritarian personalities ripe for moulding in the image of far-right demagogues) everywhere” feels worryingly apposite.
+Against this landscape, Steve McQueen’s Resistance exhibi tion at Edinburgh’s National Galleries is a welcome attempt to reclaim British history as shaped by street protest and dissent. While our more courageous politicians have sometimes legislated for social progress in the teeth of Establishment pushback, McQueen’s a photographic history reminds us that lasting change always begins in workplaces, commu ers. There is a joy in crossing a psychological Rubicon. A spirit of elated defiance illuminates every photo: Sylvia Pankhurst recovering from a hunger strike in 1913. Annie Kenney, an Oldham cotton factory worker, smiling widely into the camera as she is detained by police.
+The kinetic energy of people seeking to forge new realities from grassroots struggle is vividly brought to life. In each period and no matter the odds, the creativity and determination of uprisings against exploitative employers, hostile governments and the fascist far-right prevail.
+It would be a disservice to describe these photographs as “stills.” They encase an irrepressible humanity that ani- Mass protests at the racist attack at New Cross, a solidarity rally with the Soweto Uprising in Notting Hill and the Free Pollok eco-camp attest to a bloody-minded insistence on public dignity, rights and space. Running parallel to this history of rebellion, the agents of the state – the military and the police – are a ubiquitous presence.
+    Yvette Cooper’s clampdown on the right to protest places her firmly on the wrong side of the stories told here. In contrast, Keir Hardie saw parliament as a means to an end. Its corridors threatened to imprison the most dedicated reformer. Hardie understood that elected socialists must keep parliament’s ossified rituals at arm’s length. The suspension of Brian Leishman MP for for speaking out in support of the Grangemouth and Alloa communities he represents, exposes a Labour leadership aggrieved at those who speak with conviction and purpose. But Brian would be the first to point out that though effec- amplify their demands, in the absence of mass movements, even the best MPs can be left vulnerable to attack. “Instinctively,” Hardie said, “we are all communists at heart.” Resistance captures the eternal truth of his observation.
+With Reform preparing its latest electoral advances at next year&apos;s English local elections and the Scottish general elec- "stills." They encase an irrepressible humanity that animates the faces of marchers, pickets, speakers and organis- at arm&apos;s length. The suspension of Brian Leishman MP for opposing the government&apos;s attacks on the disabled, and But Brian would be the first to point out that though effective campaigns entail eloquent and charismatic champions to ance captures the eternal truth of his observation. Exploitation, class hierarchies and the suffering of the many at the hands of a few have always been countered by a vision of a different and better world. A long procession of iron heels have weighed on the necks of the poor. But with equal and sometimes greater force, campaigns uniting diverse communities in common cause have just as predictably combined to rise up and throw off their chains.
+In an unwitting echo of Adorno’s suspicions, the “grown-ups” in charge of Labour see conservatism everywhere. Their politics are shaped by a dreary defeatism, leading them to dismiss progressive mobilisations as indulgent denials of the natural order of things, the “politics of protest”. But as Resistance shows, a stubborn resolve runs through the British psyche like Blackpool through a stick of rock. This wonderful, restorative exhibition provides vital witness to those efforts. It is an invitation to add our own chapters to those struggles.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_012_section_3_picture.png" width="450" height="341" alt="" x="162" y="585"/>
+        <bbox x_min="162" y_min="585" x_max="612" y_max="925"/>
+        <caption x="162" y="926" width="450" height="30"></caption>
+        <media_producer/>
+      </media>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_012_section_9_picture.png" width="1714" height="1978" alt="" x="2791" y="879"/>
+        <bbox x_min="2791" y_min="879" x_max="4505" y_max="2857"/>
+        <caption x="2791" y="2858" width="1714" height="30">EVIDENT JOY: Annie Kenney (an Oldham cotton mill worker) arrested in London, April 1913, photographer unknown</caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="183" y="840" width="2529" height="346"/>
+        <content_section id="2" type="body" x="162" y="1254" width="5271" height="2381"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="162" y="585" width="450" height="341" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_012_section_3_picture.png"/>
+        <media_section id="2" type="image" x="2791" y="879" width="1714" height="1978" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_012_section_9_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>MIKE COWLEY relishes an exhibition that reminds us, in the teeth of establishment pushback, that lasting change always begins in workplaces, communities and the street</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>4</pagenumber>
+    <origin_left>141</origin_left>
+    <origin_top>572</origin_top>
+    <width>2629</width>
+    <height>4485</height>
+    <fulltext>
+      <section type="title" x="155" y="572" width="2562" height="610">
+        <p>VILLAGE HOTELS
+Hospitality workers take a stand at historic hotel strike</p>
+      </section>
+      <section type="header" x="166" y="1256" width="464" height="132">
+        <p>by Matt Kerr
+Scotland report</p>
+      </section>
+      <section type="body" x="168" y="1518" width="2602" height="1126">
+        <p>UNITE workers at the Village Hotel in Govan held their third day of strike action today, as their fight for improved conditions and equal pay goes on.
+Storm-force winds did little to dampen the spirits of the ground-breaking trade unionists who are undertaking the first strike at a major hotel chain in Britain since the action at the Grosvenor in London some 46 years ago.
+Unite Hospitality branch convener at the hotel Daniel Friel told the Star: “The public support has been genuinely overwhelming.
+There’s been a clear consensus that these discriminatory pay differentials, which not only affect people across different sites, but are based on age, is entirely wrong.
+“Equal pay for equal work is a human right, it's a fundamental principle and an inalienable right under international law.”
+Mr Friel said it is “remarkable that a company the size of Village Hotels, owned by the largest asset managing company on the planet, is seriously putting to our members that they cannot afford to pay us equally or the real living wage.”
+He said the union’s members are not “buying into it at all,” adding: “Irrespective of the weather, our members will be out here to picket and make sure Village Hotels do the right thing.
+“Here at the Village Hotel in Glasgow, taking the first strike action at a major hotel since 1979 really ought to send a message to other workers in a similar position.
+“It’s taken us a year to get to this point, but if you stick it out and organise your workplace, you can force your employer to do the right thing. What we are hoping to show here is that collective action is not only possible in this precarious sector, but it works.”
+mattkerr@peoples-press.com</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_004_section_15_picture.png" width="2598" height="2389" alt="" x="141" y="2668" />
+        <bbox x_min="141" y_min="2668" x_max="2739" y_max="5057" />
+        <caption x="141" y="5057" width="2598" height="30">GROUND-BREAKING: The strike is the first at a major hotel chain since 1979
+VILLAGE
+Unite
+UNION
+www.unitetheunion.org</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="155" y="572" width="2562" height="610" />
+        <content_section id="2" type="header" x="166" y="1256" width="464" height="132" />
+        <content_section id="3" type="body" x="168" y="1518" width="2602" height="1126" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="141" y="2668" width="2598" height="2389" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_004_section_15_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Hospitality workers take a stand at historic hotel strike</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

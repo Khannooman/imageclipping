@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>10</pagenumber>
+    <origin_left>171</origin_left>
+    <origin_top>1925</origin_top>
+    <width>1689</width>
+    <height>787</height>
+    <fulltext>
+      <section type="title" x="171" y="1935" width="675" height="502">
+        <p>CONTACT US</p>
+      </section>
+      <section type="body" x="171" y="1935" width="675" height="502">
+        <p>GENERAL ENQUIRIES
+The Morning Star,
+Ruskin House,
+23 Coombe Road,
+London CR0 1BD
+enquiries@peoples-press.com
+(020) 8510-0815
+(Mon-Fri 10am-5pm)</p>
+      </section>
+      <section type="body" x="184" y="2510" width="446" height="170">
+        <p>ADVERTISING
+Moshfiqur Noor
+ads@peoples_pres</p>
+      </section>
+      <section type="body" x="1026" y="1925" width="834" height="265">
+        <p>CIRCULATION
+Bernadette Keaveney
+circulation@peoples-pro
+rculation@peoples-press.com
+020) 4541-5320</p>
+      </section>
+      <section type="body" x="1052" y="2252" width="775" height="197">
+        <p>CAMPAIGNS
+Calvin Tucker
+campaigns@peoples-press.com</p>
+      </section>
+      <section type="body" x="1020" y="2506" width="756" height="206">
+        <p>Tell us what you’d like to see more of in your paper! Email editorial@peoples-press.com</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="171" y="1935" width="675" height="502" />
+        <content_section id="2" type="body" x="171" y="1935" width="675" height="502" />
+        <content_section id="3" type="body" x="184" y="2510" width="446" height="170" />
+        <content_section id="4" type="body" x="1026" y="1925" width="834" height="265" />
+        <content_section id="5" type="body" x="1052" y="2252" width="775" height="197" />
+        <content_section id="6" type="body" x="1020" y="2506" width="756" height="206" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>CONTACT US</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

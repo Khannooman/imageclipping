@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>30</pagenumber>
+    <origin_left>3424</origin_left>
+    <origin_top>619</origin_top>
+    <width>955</width>
+    <height>1238</height>
+    <fulltext>
+      <section type="title" x="3467" y="619" width="751" height="117">
+        <p>WORD WHEEL</p>
+      </section>
+      <section type="body" x="3424" y="769" width="955" height="292">
+        <p>You have 10 minutes to find as many words as possible using the letters in the wheel. Each must use the hub letter and at least 3 others. Letters may be used only once. You cannot use plurals, foreign words or proper nouns. There is at least one 9-letter word to be found.</p>
+      </section>
+      <section type="body" x="3565" y="1093" width="701" height="652">
+        <p>H W T B E I E C D</p>
+      </section>
+      <section type="caption" x="3424" y="1756" width="705" height="101">
+        <p>How you rate: 21, average; 29, good; 35, excellent</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3467" y="619" width="751" height="117" />
+        <content_section id="2" type="body" x="3424" y="769" width="955" height="292" />
+        <content_section id="3" type="body" x="3565" y="1093" width="701" height="652" />
+        <content_section id="4" type="caption" x="3424" y="1756" width="705" height="101" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>WORD WHEEL</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

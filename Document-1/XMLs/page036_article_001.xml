@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>36</pagenumber>
+    <origin_left>191</origin_left>
+    <origin_top>290</origin_top>
+    <width>752</width>
+    <height>5163</height>
+    <fulltext>
+      <section type="title" x="192" y="625" width="727" height="363">
+        <p>Umpires can move</p>
+      </section>
+      <section type="body" x="217" y="1345" width="719" height="4107">
+        <p>A FEW weeks back I mentioned the role of the umpire at square leg and the decisions he has to make.
+    Sometimes he will find he has to move to point to be in a better position to make the correct decision. For example, the sun could be in his eyes so he cannot see the popping crease clearly, a close fielder could be blocking his view or there are fielders on the boundary that could move so that there are three behind square - in which case he is to call ‘no ball’. Then there is the case of a batter having a runner, which is another reason for moving to point.
+    It seems a few players are not aware that this is necessary to give a correct decision. They seem to think all correct decisions have to be made only when stood at square leg as the comments have been ‘how can you see if a batter is out, you are in the wrong position?’. During the latest Test match there were instances where fielders left the field of play, a few of them bowlers. They cannot come on and bowl straight away upon returning. They have to wait until they have been on the field of play the length of time they were off. There used to be a 15-minute allowance, but that is no longer the case. The fielder has to ask permission of the umpire to come back on - if not and he returns and fields the ball, five penalty runs are awarded to the batting side.
+What about a batter? If the player is off the field at the end of the innings he cannot open the batting. He has to wait until his penalty time is over and then can bat at the fall of a wicket. This rule was brought in to stop fielders having some down time before opening the batting. What about if he has not been on the field at all during the game because he has arrived late? I once saw a player held up in traffic only arrive in time to see his team-mates leaving the field for the tea interval. In those days he could open the batting but not now. He has to wait 90 minutes or until five wickets are down - whichever is the sooner - before he can bat.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_036_section_5_picture.png" width="692" height="250" alt="" x="212" y="1031" />
+        <bbox x_min="212" y_min="1031" x_max="904" y_max="1281" />
+        <caption x="212" y="1281" width="692" height="30">Local umpiring
+Karen Knott</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="192" y="625" width="727" height="363" />
+        <content_section id="2" type="body" x="217" y="1345" width="719" height="4107" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="212" y="1031" width="692" height="250" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_036_section_5_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Umpires can move</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

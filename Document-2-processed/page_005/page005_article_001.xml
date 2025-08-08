@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>5</pagenumber>
+    <origin_left>1061</origin_left>
+    <origin_top>1787</origin_top>
+    <width>1706</width>
+    <height>3593</height>
+    <fulltext>
+      <section type="title" x="1086" y="1787" width="497" height="127">
+        <p>Culture cuts are leaving museums ‘very vulnerable’</p>
+      </section>
+      <section type="body" x="1061" y="2056" width="1706" height="1690">
+        <p>by David Nicholson
+in Wrexham
+PCS members in the museums of Wales held a public meeting at the Eisteddfod yesterday in Wrexham to continue its campaign against culture cuts in Wales. National Library of Wales co-secretary Jeff Smith said: “We have lost 150 jobs in the National Library and are now down to just 200 people. “Staff are doing their best, but with such job losses, we cannot deliver the service we need to and which impacts everything we do” National Museum of Wales branch organiser Alun Jones said culture workers in Wales had demonstrated outside the Senedd and took their protest against the cuts to last year's Eisteddfod, where they had demonstrated outside the Welsh government stand. “The work is still there to be done, and schools continue to organise museum trips, but we cannot open all the buildings. “We have lost all the staff in the mineralogy department at the museum and people who bequeath their collections are now refusing to do so,” Mr Jones said. At the National Library of Wales, IT staff have been cut, and Mr Smith said the union was worried the library would not be in a position to stop a cyber attack. “In the light of the cyber attack on the British Museum, we are very vulnerable,” Mr Smith said. The PCS is demanding fair funding for the museum service in Wales and an above-inflation pay rise for staff. “Manifestos are being put together for next year’s Senedd election and our campaign is more important than ever as we try to influence the parties,” Mr Smith said.
+davidnicholson@peoples-press.com</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_005_section_49_picture.png" width="1572" height="124" alt="" x="1140" y="5256" />
+        <bbox x_min="1140" y_min="5256" x_max="2712" y_max="5380" />
+        <caption x="1140" y="5380" width="1572" height="30">STRUGGLING: Museums in Wales demand fair funding and ab inflation pay rises for staff      Pic: Andrew M</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1086" y="1787" width="497" height="127" />
+        <content_section id="2" type="body" x="1061" y="2056" width="1706" height="1690" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1140" y="5256" width="1572" height="124" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_005_section_49_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Culture cuts are leaving museums ‘very vulnerable’</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

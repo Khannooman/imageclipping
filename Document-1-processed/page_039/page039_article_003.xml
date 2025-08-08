@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>39</pagenumber>
+    <origin_left>230</origin_left>
+    <origin_top>1518</origin_top>
+    <width>3212</width>
+    <height>3956</height>
+    <fulltext>
+      <section type="title" x="239" y="1518" width="3135" height="577">
+        <p>Ismael is not taking any risks after Carter knock</p>
+      </section>
+      <section type="body" x="230" y="2202" width="3146" height="3272">
+        <p>By Elliott Jackson
+elliott.jackson@nqnw.co.uk
+..........................................................
+HAYDEN Carter was taken off as a ‘precaution’ during Blackburn Rovers’ pre-season outing against Accrington Stanley on Saturday.
+The Rovers defender was withdrawn after 40 minutes after picking up a muscle injury. The injury appeared to be with Carter’s calf, an issue which ruled him out for six weeks at the end of last season.
+The 25-year-old has struggled with various problems over the last two years and so ensuring he stays fit throughout pre-season is a priority - especially with Dom Hyam and Scott Wharton being Valerien Ismael’s only senior centre-backs at present.
+Ismael is hopeful Carter’s withdrawal was just a precaution. He went for a scan on Sunday and the head coach was hopeful he would be okay.
+“It seems that it was just a precaution,” Ismael said.
+“He felt a cramp in the area where he had been injured before. He didn’t know how to assess the situation and we told him immediately to come out.
+“We don’t take any risks. We don’t take any risks. We’ll assess him with a risk to make sure there’s nothing wrong. At the moment, I am carefully optimistic with him. Hopefully, the scan shows that there is nothing serious.”
+Rovers left out a number of first-team players due to small knocks and soreness. Ismael made it perfectly clear he will not be taking any risks with players’ fitness throughout the warm-up games.
+Balazs Toth, Aynsley Pears, Adam Forshaw, Todd Cantwell and Harry Leonard were among those absent. Jake Batty and Jake Garrett were both in action with the Under-21s, who beat Celtic B 3-1.
+“Yes they are missing because we have the pre-season, it’s three weeks after (we came back),” Ismael explained.
+Some players have had some soreness. So it’s clear that I’m not taking any risk. It’s important to bring every player through the pre-season. What we can control we try to control.
+“I say okay, then let’s see the kids. It’s their chance. That’s why we have just let them come in to train individually or to have some recovery time.
+“Then to make sure that they can be back next week for the training session. So it’s more just to make sure that everyone stays connected to the pre-season, not to take any risk at that time.
+“Now it’s very important to keep that momentum and the rhythm in the pre-season.”
+Rovers fans will have to wait to get a first sight of Sidnei Tavares, who was ruled out for a month after rolling his ankle. The Portuguese midfielder is on track to return to training when the team travels to Spain next week.
+It’s unlikely he will feature in any of the pre-season games until after those fixtures in Alicante. Ismael expects him to be fit for the season opener against West Brom but reiterated his recovery will not be rushed.
+“Sidnei is making progress. If everything goes right, he will be back in Spain,” the head coach said.
+“After he needs another build-up. It looks like he might be ready for the start of the season. “If not, maybe one week later. We don’t want to rush it, the Championship is a long, long race. “If he’s ready for the first game, we will be happy. If not, one week later and we’ll be happy. At least we have him in the group.”
+“It’s very frustrating for him, especially when you see how it happened. It was stupid, he just twisted his ankle in his first training session. We were all very disappointed.
+“It is what it is, we take the situation and he’s back making progress now. We will have to be careful with him and, hopefully, he’ll get some good sessions at the end of pre-season.”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_039_section_22_picture.png" width="2402" height="1972" alt="" x="1040" y="2212" />
+        <bbox x_min="1040" y_min="2212" x_max="3442" y_max="4184" />
+        <caption x="1040" y="4184" width="2402" height="30">Hayden Carter was taken off with a slight knock at Accrington. Picture by LRileyStudio</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="239" y="1518" width="3135" height="577" />
+        <content_section id="2" type="body" x="230" y="2202" width="3146" height="3272" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1040" y="2212" width="2402" height="1972" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_039_section_22_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Ismael is not taking any risks after Carter knock</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

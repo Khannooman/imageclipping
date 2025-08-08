@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>25</pagenumber>
+    <origin_left>3749</origin_left>
+    <origin_top>627</origin_top>
+    <width>705</width>
+    <height>2797</height>
+    <fulltext>
+      <section type="title" x="3749" y="627" width="637" height="389">
+        <p>The King to host Trump for state visit</p>
+      </section>
+      <section type="body" x="3765" y="1806" width="669" height="1618">
+        <p>DONALD Trump will be hosted by the King and Queen at Windsor Castle during his unprecedented second state visit to the UK in September.
+The US president will be accompanied by his wife, First Lady Melania Trump, on his state visit to the UK from September 17 to 19, Buckingham Palace said.
+This will be Mr Trump’s second state visit to the UK – an unprecedented gesture towards an American leader, having previously been feted by a state visit in 2019.
+The House of Commons will not be sitting at the time of Mr Trump’s visit as it will be in recess for party conference season, meaning the president will not be able to address Parliament as French President Emmanuel Macron did during his state visit this week.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_025_section_10_picture.png" width="646" height="695" alt="" x="3808" y="1070" />
+        <bbox x_min="3808" y_min="1070" x_max="4454" y_max="1765" />
+        <caption x="3808" y="1765" width="646" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3749" y="627" width="637" height="389" />
+        <content_section id="2" type="body" x="3765" y="1806" width="669" height="1618" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3808" y="1070" width="646" height="695" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_025_section_10_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>The King to host Trump for state visit</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>32</pagenumber>
+    <origin_left>3089</origin_left>
+    <origin_top>2749</origin_top>
+    <width>1037</width>
+    <height>642</height>
+    <fulltext>
+      <section type="title" x="3102" y="2749" width="788" height="267">
+        <p>To remember your loved one is to never forget them..</p>
+      </section>
+      <section type="body" x="3089" y="3071" width="1037" height="320">
+        <p>Call our friendly and helpful Family Announcements team on 01925 596444 or email them on classifiednwne@localiq.co.uk</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3102" y="2749" width="788" height="267" />
+        <content_section id="2" type="body" x="3089" y="3071" width="1037" height="320" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>To remember your loved one is to never forget them..</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

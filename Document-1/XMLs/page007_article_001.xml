@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>7</pagenumber>
+    <origin_left>222</origin_left>
+    <origin_top>622</origin_top>
+    <width>3754</width>
+    <height>3274</height>
+    <fulltext>
+      <section type="title" x="235" y="622" width="3741" height="621">
+        <p>Mosque extension set for nod despite 29 objections</p>
+      </section>
+      <section type="body" x="222" y="1288" width="2250" height="2608">
+        <p>By Bill Jacobs
+bill.jacobs@nqnw.co.uk
+PLANS to extend a Blackburn mosque and madrassah into the neighbouring vacant shop have been recommended for approval by councillors, despite 29 objections from nearby residents.
+The proposal would see the Masjid Quwatul Islam and Madrassa Talimul Islam, in Stansfeld Street on the outskirts of the town centre, take over the premises of the neighbouring premises once used by The Old Curiosity Shop, a second-hand furniture store.
+The application will be debated by Blackburn with Darwen Council’s planning committee on Thursday, which has been recommended to approve it with eight conditions, including a ban on amplified call to prayer broadcasts.
+An officer’s report says proposals to give the terraced properties in Stansfeld Street large Islamic-style windows had also been dropped after council experts said they would be “in stark contrast to the traditional detailing within the street scene, thus appearing as incongruous”.
+The report also reveals there had been 29 individual letters objecting to the plans, on grounds including:
+There is already a significant number of mosques located within the borough; Noise disturbance fears and ‘unsociable’ operating hours; Inadequate parking and traffic issue concerns; Loss of light and overshadowing worries; and Alleged devaluation of nearby properties.
+As part of the plan, a double-storey rear extension would be added to the properties to enable the addition of a dedicated female prayer space, ablution facilities, textbook storage and office space.
+The planning officer’s report says the building in Stansfeld street was granted planning approval in 1983 for religious education and as a meeting place for Muslims once a week.
+Later, the existing madrassa element was expanded following the conversion of the adjoining residential property, with planning permission.
+The report says: “It should be noted that a place of worship at these properties was never formally authorised. Notwithstanding this, the mosque operations at the site have been ongoing for several decades.”
+It adds: “The proposals represent a sustainable form of development that will deliver a number of social benefits.
+"The proposed operating hours would match those of the host place of worship (5am to 11pm, Monday to Sunday), and there are no changes proposed to the number of staff members employed. The applicant’s supporting statement sets out that the existing mosque and madrassa use is a highly-regarded community worship space that has long been in situ."</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_007_section_12_picture.png" width="2601" height="1253" alt="" x="1014" y="1427" />
+        <bbox x_min="1014" y_min="1427" x_max="3615" y_max="2680" />
+        <caption x="1014" y="2681" width="2601" height="30">The Masjid Quwatul Islam in Stansfeld Street, Blackburn. Image: BWDC</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="235" y="622" width="3741" height="621" />
+        <content_section id="2" type="body" x="222" y="1288" width="2250" height="2608" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1014" y="1427" width="2601" height="1253" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_007_section_12_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Mosque extension set for nod despite 29 objections</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

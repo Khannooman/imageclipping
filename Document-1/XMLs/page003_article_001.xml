@@ -1,0 +1,71 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>3</pagenumber>
+    <origin_left>223</origin_left>
+    <origin_top>2862</origin_top>
+    <width>2303</width>
+    <height>3625</height>
+    <fulltext>
+      <section type="title" x="235" y="2862" width="2220" height="555">
+        <p>Showing pride in blazing heat</p>
+      </section>
+      <section type="byline" x="223" y="3475" width="443" height="145">
+        <p>By Shuiab Khan
+skhan@nqnw.co.uk</p>
+      </section>
+      <section type="body" x="232" y="3698" width="2293" height="1789">
+        <p>BRIGHT sunshine and smiles greeted visitors to this year’s Darwen Pride event. It might not be the biggest pride celebration of the year, but organisers were keen to put on a Darwen welcome with a host of stalls and entertainment on offer throughout the boiling-hot day.
+Festivities began at midday and crowds slowly built up through the afternoon with musical acts wowing families from across the borough.
+Drag queen Patty Dale was hosting the event once again, and acts included Vintage Fusion, The Martinis and Bosom Buddies, who made it to the semi-final of Britain’s Got Talent in 2013. The Shad Beehive Majorettes opened the event.
+Geoff Wilkinson from the Community CVS said: “Last year we got a bit more funding and this year we have had to be a bit more self-sufficient. “We managed to plan in advance a lot more and we learnt from last year.
+“Because of the success of last year, a lot more people have come on board this year.”
+The first Pride event was held last July was organised by Ann Walsh and DJ Skippy on Market Square in the town square.
+Tina said: “This year we added a few more stalls and we’d like to thank all the volunteers for their support. “Volunteers are the lifeblood of many events and especially of Darwen Pride.”
+Geoff added: “Volunteers from all ages come out and that unity to help. I am hopeful events like this can showcase the diversity of the area and the town.”
+A wide variety of food stalls were on offer, including Finch Bakery.
+Lancashire Fire and Rescue Service team had their own special ‘Pride Helmuts’ for people to try on whilst Blackburn Rovers had a spinning wheel offering prizes.
+Neil Shorrock from the Royal British Legion Blackburn branch was raising funds for the Poppy Appeal.
+He said: “The Royal British Legion is fully inclusive and diverse – we welcome everyone.
+“It was great talking to people from across the borough.”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_003_section_15_picture.png" width="1460" height="812" alt="" x="1066" y="3476"/>
+        <bbox x_min="1066" y_min="3476" x_max="2525" y_max="4288"/>
+        <caption x="1066" y="4288" width="1460" height="30">PROUD MUM OF A TRANS SON</caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="235" y="2862" width="2220" height="555"/>
+        <content_section id="2" type="byline" x="223" y="3475" width="443" height="145"/>
+        <content_section id="3" type="body" x="232" y="3698" width="2293" height="1789"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1066" y="3476" width="1460" height="812" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_003_section_15_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>Showing pride in blazing heat</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

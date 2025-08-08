@@ -1,0 +1,54 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>1</pagenumber>
+    <origin_left>2689</origin_left>
+    <origin_top>2404</origin_top>
+    <width>1713</width>
+    <height>2119</height>
+    <fulltext>
+      <section type="title" x="2689" y="2404" width="1713" height="196">
+        <p>Mick’s delight at best barber crown</p>
+      </section>
+      <section type="body" x="2689" y="2601" width="1713" height="1922">
+        <p>Telegraph BEST BARBER SHOP 2023 WINNER Mick’s Barbers, Blackburn</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_001_section_3_picture.png" width="1713" height="2119" alt="" x="2689" y="2404"/>
+        <bbox x_min="2689" y_min="2404" x_max="4402" y_max="4523"/>
+        <caption x="2689" y="4523" width="1713" height="30">Mick’s delight at best barber crown</caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2689" y="2404" width="1713" height="196"/>
+        <content_section id="2" type="body" x="2689" y="2601" width="1713" height="1922"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2689" y="2404" width="1713" height="2119" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_001_section_3_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>Mick’s delight at best barber crown</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

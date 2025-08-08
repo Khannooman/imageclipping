@@ -1,0 +1,50 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>9</pagenumber>
+    <origin_left>3395</origin_left>
+    <origin_top>171</origin_top>
+    <width>718</width>
+    <height>205</height>
+    <fulltext>
+      <section type="title" x="3395" y="171" width="718" height="205">
+        <p>features</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_009_section_2_picture.png" width="718" height="205" alt="" x="3395" y="171"/>
+        <bbox x_min="3395" y_min="171" x_max="4113" y_max="375"/>
+        <caption x="3395" y="376" width="718" height="30"></caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3395" y="171" width="718" height="205"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3395" y="171" width="718" height="205" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_009_section_2_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>features</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

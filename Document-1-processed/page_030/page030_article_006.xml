@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>30</pagenumber>
+    <origin_left>1621</origin_left>
+    <origin_top>4547</origin_top>
+    <width>1787</width>
+    <height>866</height>
+    <fulltext>
+      <section type="title" x="1661" y="4547" width="441" height="106">
+        <p>TOTALIZE</p>
+      </section>
+      <section type="body" x="1642" y="4694" width="1497" height="108">
+        <p>Follow the instructions from left to right, starting with the number given to each an answer at the end.</p>
+      </section>
+      <section type="body" x="1621" y="4810" width="1787" height="603">
+        <p>EASY 43 - 35 × 11 + 167 ÷ 3 - 39 Half of it + 82 ÷ 5 + 69 ANSWER ANSWER
+
+MEDIUM 100 ÷ 5 + 156 3/4 of it - 46 Half of it - 37 × 12 - 68 × 10 ANSWER ANSWER
+
+HARDER 811 + 2691 ÷ 17 - 88 50% of it + 4798 Third of it + 4060 5/9 of it - 2079 ANSWER ANSWER</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1661" y="4547" width="441" height="106" />
+        <content_section id="2" type="body" x="1642" y="4694" width="1497" height="108" />
+        <content_section id="3" type="body" x="1621" y="4810" width="1787" height="603" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>TOTALIZE</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

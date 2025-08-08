@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>7</pagenumber>
+    <origin_left>1009</origin_left>
+    <origin_top>2026</origin_top>
+    <width>3561</width>
+    <height>4776</height>
+    <fulltext>
+      <section type="title" x="1009" y="4329" width="3550" height="863">
+        <p>PALESTINE
+NETANYAHU LOOKS SET TO ESCALATE GAZA BUTCHERY</p>
+      </section>
+      <section type="body" x="1035" y="5551" width="3513" height="1251">
+        <p>HELL-BENT ON WAR: But Israeli PM faces opposition from head of military and former spy chiefs
+by Our Foreign Desk
+ISRAELI Prime Minister Benjamin Netanyahu has hinted at wider military action in devastated Gaza, despite former Israeli army and intelligence chiefs having called for an end to the destruction, according to reports published yesterday.
+Mr Netanyahu announced on Monday that he would convene his security cabinet to direct the military on the war’s next stage, hinting that even more extreme action was possible.
+He said that his objectives include defeating Hamas, winning the release of all 50 remaining hostages and ensuring that the Palestinian militant group never threatens Israel again.
+Yesterday, Israeli media reported disagreements between Mr Netanyahu and army chief Lieutenant General Eyal Zamir on how to proceed. The reports, citing anonymous officials in Mr Netanyahu’s office, said the prime minister was pushing the army, which controls about three-quarters of Gaza, to conquer the entire territory — a step that could endanger hostages, deepen the humanitarian crisis and further isolate Israel internationally.
+Various reports have said Lt-Gen Zamir opposes this step and could step down or be pushed out if it is approved.
+Israeli officials have not responded to media reports on this subject.
+Meanwhile, former members of Israel’s spy agencies posted a video on social media on Sunday, saying that far-right members of the government were holding Israel “hostage” by prolonging the conflict.
+Mr Netanyahu’s objectives in Gaza are “a fantasy,” former Shin Bet head Yoram Cohen said in the video.
+“If anyone imagines that we can reach every terrorist and every pit and every weapon, and in parallel bring our hostages home – I think it is impossible,” he said.
+In Gaza, health officials said Israeli troops had opened fire yesterday morning on Palestinians seeking aid in central and southern Gaza, killing at least 28 people.
+The dead included 19 in southern Gaza, 12 of whom were seeking aid near the Morag corridor and in the Teina area, 1.8 miles from the Israeli-backed Gaza Humanitarian Foundation (GHF) hub east of Khan Younis, according to Nasser Hospital and the territory’s Health Ministry.
+Elsewhere in central Gaza, al-Awda hospital said it had received the bodies of six Palestinians who were killed when Israeli troops targeted crowds near another GHF aid distribution site.</p>
+      </section>
+      <section type="caption" x="1043" y="4153" width="3527" height="75">
+        <p>CRUEL BLOW: Palestinians gathering around the body of a woman who was hit by a lorry while trying to reach an aid convoy near Rafah yesterday</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_007_section_21_picture.png" width="3497" height="2106" alt="" x="1068" y="2026" />
+        <bbox x_min="1068" y_min="2026" x_max="4565" y_max="4131" />
+        <caption x="1068" y="4132" width="3497" height="30">CRUEL BLOW: Palestinians gathering around the body of a woman who was hit by a lorry while trying to reach an aid convoy near Rafah yesterday</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1009" y="4329" width="3550" height="863" />
+        <content_section id="2" type="body" x="1035" y="5551" width="3513" height="1251" />
+        <content_section id="3" type="caption" x="1043" y="4153" width="3527" height="75" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1068" y="2026" width="3497" height="2106" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_007_section_21_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>NETANYAHU LOOKS SET TO ESCALATE GAZA BUTCHERY</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

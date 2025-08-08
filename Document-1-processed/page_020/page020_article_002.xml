@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>20</pagenumber>
+    <origin_left>223</origin_left>
+    <origin_top>616</origin_top>
+    <width>4463</width>
+    <height>4686</height>
+    <fulltext>
+      <section type="title" x="223" y="616" width="4463" height="2656">
+        <p>Keep Smiling Today!</p>
+      </section>
+      <section type="caption" x="232" y="2885" width="1613" height="112">
+        <p>Pole cats were a special attraction at St James Primary School, Darwen, in 1992</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_020_section_6_picture.png" width="4463" height="2656" alt="" x="223" y="616" />
+        <bbox x_min="223" y_min="616" x_max="4686" y_max="3272" />
+        <caption x="223" y="3273" width="4463" height="30">Pole cats were a special attraction at St James Primary School, Darwen, in 1992</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_020_section_8_picture.png" width="1630" height="2270" alt="" x="232" y="3032" />
+        <bbox x_min="232" y_min="3032" x_max="1862" y_max="5302" />
+        <caption x="232" y="5303" width="1630" height="30">Image of children at St James Primary School, Darwen, 1992</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="223" y="616" width="4463" height="2656" />
+        <content_section id="2" type="caption" x="232" y="2885" width="1613" height="112" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="223" y="616" width="4463" height="2656" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_020_section_6_picture.png" />
+        <media_section id="2" type="image" x="232" y="3032" width="1630" height="2270" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_020_section_8_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Keep Smiling Today!</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

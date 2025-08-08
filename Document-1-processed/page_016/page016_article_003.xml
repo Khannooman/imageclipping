@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>16</pagenumber>
+    <origin_left>230</origin_left>
+    <origin_top>2863</origin_top>
+    <width>3369</width>
+    <height>1786</height>
+    <fulltext>
+      <section type="title" x="230" y="2863" width="3317" height="470">
+        <p>Woman’s appeal after ‘rise in seagull attacks’</p>
+      </section>
+      <section type="body" x="236" y="3384" width="3363" height="1265">
+        <p>By Liam Milton
+liam.milton@newsquest.
+A woman from an East Lancashire wildlife rescue centre says there has been an increase in people harming seagulls.
+Mel Greenhalgh founded Brambles Wildlife Centre in Ribchester, which cares for animals up to the size of swans.
+She says there has been an increase in seagulls arriving at the centre with injuries that look to be associated with blunt force trauma, with one witness report suggesting a seagull had been kicked by a human.
+It is illegal to deliberately kill or harm seagulls under the Wildlife and Countryside Act 1981, including destroying nests and or taking their eggs.
+Mel said: “We’ve had two incidents in a week of what looks to be seagulls that have been attacked. We think these kinds of crimes are sadly on the rise.
+What the police do remains to be seen. We’re hopeful they might take some action; these are defenceless animals, and totally unnecessary harm has come to those animals. It’s their world as well.” One young gull, who was named Soldier, arrived at the home after being attacked by somebody in Blackpool.
+Soldier was given subcutaneous fluids to help his organs fight and counteract dehydration, and was in clinical shock, Mel says. Unfortunately on Sunday, Brambles announced that Soldier had died.
+“When he came in, it was clear he had a severe head injury from the amount of swelling and bleeding to his skull,” Mel explained.
+“The swelling was so bad he could barely open his eyes, and despite our best efforts, he sadly deteriorated and passed away.”
+Mel added: “As an example, a gull will usually be injured in their wings, chest or elsewhere if hit by a car. “These injuries were consistent with blunt force trauma. There were no other injuries to his body.”
+Lancashire Police have been contacted about the alleged seagull attack.
+Brambles is only one of three rescue centres in Lancashire actively helping baby gulls, Mel said, meaning often gulls are driven from around the county to the site in Ribchester.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_016_section_22_picture.png" width="800" height="767" alt="" x="1079" y="3414" />
+        <bbox x_min="1079" y_min="3414" x_max="1879" y_max="4181" />
+        <caption x="1079" y="4181" width="800" height="30">Mel Greenhalgh.</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="230" y="2863" width="3317" height="470" />
+        <content_section id="2" type="body" x="236" y="3384" width="3363" height="1265" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1079" y="3414" width="800" height="767" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_016_section_22_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Woman’s appeal after ‘rise in seagull attacks’</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>7</pagenumber>
+    <origin_left>175</origin_left>
+    <origin_top>3866</origin_top>
+    <width>789</width>
+    <height>1417</height>
+    <fulltext>
+      <section type="title" x="204" y="3866" width="752" height="255">
+        <p>Rwanda joins US deportation plans</p>
+      </section>
+      <section type="body" x="175" y="4162" width="789" height="1120">
+        <p>UNITED STATES: Rwanda became the third African nation yesterday to agree to accept deportees under US administration plans to deport migrants to countries they have no ties with.
+Rwandan government spokeswoman Yolande Makolo said that her country would accept up to 250 people, with “the ability to approve each individual proposed for resettlement.”
+The US exiled 13 men to South Sudan and Eswatini last month.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="204" y="3866" width="752" height="255" />
+        <content_section id="2" type="body" x="175" y="4162" width="789" height="1120" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Rwanda joins US deportation plans</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

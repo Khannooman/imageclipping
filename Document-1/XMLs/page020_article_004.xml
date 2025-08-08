@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>20</pagenumber>
+    <origin_left>243</origin_left>
+    <origin_top>5343</origin_top>
+    <width>4175</width>
+    <height>125</height>
+    <fulltext>
+      <section type="caption" x="243" y="5343" width="1610" height="112">
+        <p>Sam Garner and Sarah Lloyd have a go on the lucky dip at the Holy Trinity Junior School Christmas Fair in 1991</p>
+      </section>
+      <section type="caption" x="2738" y="5358" width="1678" height="108">
+        <p>Heidi Blackburn and Jamie Holden help set up an exhibition of classwork at Holy Trinity CE School, Darwen, in 1991</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="caption" x="243" y="5343" width="1610" height="112" />
+        <content_section id="2" type="caption" x="2738" y="5358" width="1678" height="108" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>School Event Captions</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

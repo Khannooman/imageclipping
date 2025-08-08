@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>14</pagenumber>
+    <origin_left>155</origin_left>
+    <origin_top>584</origin_top>
+    <width>3534</width>
+    <height>2714</height>
+    <fulltext>
+      <section type="title" x="155" y="584" width="3444" height="721">
+        <p>GAZA
+Palestine exists — with or without PM’s ‘recognition’</p>
+      </section>
+      <section type="body" x="162" y="1394" width="3527" height="1904">
+        <p>KEIR Starmer’s declaration that the UK will recognise a Palestinian state this September, unless Israel stops starving Gaza, has been denounced by zionists.
+Israel’s Prime Minister Ben-jamin Netanyahu — a man with an ICC arrest warrant on his head for using “starvation as a method of warfare” — denounced Starmer for “rewarding Hama’s monstrous terrorism.”
+The US State Department’s spokesman Tammy Bruce also denounced Starmer for “rewarding” Hamas.
+Both speak as if Israel wasn’t founded on terrorism.
+The zionist terror group the Irgun carried out over 60 bombings and armed operations in Palestine between 1931 and 1948.
+On July 22 1946 they bombed the King David Hotel in Jerusalem killing 91 people. The bombing was carried out under the leadership of Mena-chem Begin — a future Prime Minister of Israel.
+It’s estimated that the Stern Gang, the Special Night Squads and the Palmach – all detach- ments of zionist paramilitary organisation, the Haganah — carried out at least 15 bombings and numerous assassinations of British and Arab targets between 1945 and 1948.
+The Irgun and Haganah were key players in the terror operations which created Israel in 1948, an endeavour which killed 13,000 Palestinians and ethnically cleansed 750,000 Palestinians from their land.
+In a seminal act of terror, the Irgun liquidated the Palestinian village of Deir Yasin in April 1948.
+After the creation of Israel, the Irgun and Haganah became part of the Israeli Defence Force, currently carrying out genocide in Gaza.
+Despite this bloody record and the current suffering of the people of Gaza, Palestine still exists and exists independently of any “recognition” by Starmer and the hypocrites of the West. And soon, Palestine will be free – from the river to the sea.
+SASHA SIMIC</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_014_section_5_picture.png" width="1459" height="1174" alt="" x="1210" y="1387" />
+        <bbox x_min="1210" y_min="1387" x_max="2669" y_max="2561" />
+        <caption x="1210" y="2561" width="1459" height="30">STATEMENT: The Prime Minister announcing plans to recognise Palestine as a state come September        _Pic: Toby Melville/PA_</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="155" y="584" width="3444" height="721" />
+        <content_section id="2" type="body" x="162" y="1394" width="3527" height="1904" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1210" y="1387" width="1459" height="1174" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_014_section_5_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Palestine exists — with or without PM’s ‘recognition’</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

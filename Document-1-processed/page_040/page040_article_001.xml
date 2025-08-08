@@ -1,0 +1,50 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>40</pagenumber>
+    <origin_left>236</origin_left>
+    <origin_top>266</origin_top>
+    <width>1637</width>
+    <height>484</height>
+    <fulltext>
+      <section type="title" x="236" y="266" width="1636" height="483">
+        <p>SPORT</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_040_section_1_picture.png" width="1636" height="483" alt="" x="236" y="266"/>
+        <bbox x_min="236" y_min="266" x_max="1872" y_max="749"/>
+        <caption x="236" y="749" width="1636" height="30"></caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="236" y="266" width="1636" height="483"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="236" y="266" width="1636" height="483" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_040_section_1_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>SPORT</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

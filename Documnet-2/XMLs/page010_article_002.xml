@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>10</pagenumber>
+    <origin_left>1920</origin_left>
+    <origin_top>594</origin_top>
+    <width>3498</width>
+    <height>2121</height>
+    <fulltext>
+      <section type="title" x="1920" y="594" width="3471" height="772">
+        <p>Fighting Fund with Keith Stoddart</p>
+      </section>
+      <section type="body" x="1923" y="1456" width="3495" height="792">
+        <p>YOU’VE RAISED: £3,227
+WE NEED: £14,773
+25 days left
+WE HAD a more leisurely end to last month’s Fund, something that hasn’t happened for a long time; it was good for our morale, and my heart and my blood pressure. August has started well, and our progress continues thanks to 24 contributions totalling £392.50, enough to take our running total to £3,227 – 18 per cent of our overall target.
+Welsh supporters’ social event of the year is happening this Saturday, but their efforts are already bearing fruit. A reader in Hengoed sent £30, noting “I am unable to make the BBQ on August 9 but look forward to future events” — thanks for supporting the Fund, despite missing the actual gathering.
+Of two £1s, one was from Sussex; a Londoner is the only contributor I can identify of the eight who sent £5s; supporters in Derbyshire, Manchester and London all sent £10s; of two £15s, one was from Southampton; a South Yorkshire reader was one of two who sent £25s; and of two £50s, one came from London.
+Thanks also go to those who sent £3.50, £7 and £100 from unknown location; the final word goes to the Salisbury reader who sent £25 to ensure, like everyone else today, that we “keep up the good work!”
+Eighty years ago today, with the first use of nuclear weapons to bomb Hiroshima, the landscape of war changed. Our opposition has been consistent, as we want none at Lakenheath and Faslane today.</p>
+      </section>
+      <section type="subsection" x="1928" y="2388" width="984" height="316">
+        <p>Give by BACS.
+Sort code 08-90-33, account 50505115
+name PPPS LTD – FIGHTING FUND</p>
+      </section>
+      <section type="subsection" x="3196" y="2401" width="647" height="314">
+        <p>online...
+morningstaronline.co.uk/
+page/support-us</p>
+      </section>
+      <section type="subsection" x="4148" y="2394" width="549" height="127">
+        <p>phone...
+(020) 8510-0815 (Mon–Fri 9am–4pm)</p>
+      </section>
+      <section type="subsection" x="4722" y="2404" width="669" height="303">
+        <p>...or by post
+Cheques to PPFF, 23 Coombe Road, London CR0 1BD</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_010_section_8_picture.png" width="3471" height="772" alt="" x="1920" y="594" />
+        <bbox x_min="1920" y_min="594" x_max="5391" y_max="1366" />
+        <caption x="1920" y="1366" width="3471" height="30">Fighting Fund with Keith Stoddart
+YOU’VE RAISED: £3,227
+WE NEED: £14,773
+25 days left</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1920" y="594" width="3471" height="772" />
+        <content_section id="2" type="body" x="1923" y="1456" width="3495" height="792" />
+        <content_section id="3" type="subsection" x="1928" y="2388" width="984" height="316" />
+        <content_section id="4" type="subsection" x="3196" y="2401" width="647" height="314" />
+        <content_section id="5" type="subsection" x="4148" y="2394" width="549" height="127" />
+        <content_section id="6" type="subsection" x="4722" y="2404" width="669" height="303" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1920" y="594" width="3471" height="772" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_010_section_8_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Fighting Fund with Keith Stoddart</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

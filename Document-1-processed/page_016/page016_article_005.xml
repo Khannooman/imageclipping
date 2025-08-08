@@ -1,0 +1,48 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>16</pagenumber>
+    <origin_left>231</origin_left>
+    <origin_top>232</origin_top>
+    <width>4182</width>
+    <height>69</height>
+    <fulltext>
+      <section type="title" x="231" y="232" width="641" height="67">
+        <p>Lancashire Telegraph</p>
+      </section>
+      <section type="body" x="2093" y="237" width="560" height="64">
+        <p>lancashiretelegraph.co.uk</p>
+      </section>
+      <section type="body" x="3917" y="235" width="496" height="58">
+        <p>Tuesday July 15, 2025</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="231" y="232" width="641" height="67"/>
+        <content_section id="2" type="body" x="2093" y="237" width="560" height="64"/>
+        <content_section id="3" type="body" x="3917" y="235" width="496" height="58"/>
+      </content_sections>
+      <media_sections/>
+    </layout_structure>
+    <kicker/>
+    <title>Branding &amp; Masthead</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>7</pagenumber>
+    <origin_left>1039</origin_left>
+    <origin_top>649</origin_top>
+    <width>4376</width>
+    <height>1200</height>
+    <fulltext>
+      <section type="title" x="1039" y="649" width="4374" height="280">
+        <p>Russia ends medium-range missile moratorium</p>
+      </section>
+      <section type="body" x="1045" y="1176" width="4370" height="673">
+        <p>by Our Foreign Desk
+RUSSIA no longer considers itself bound by a self-imposed moratorium on the deployment of nuclear-capable intermediate range missiles, according to the country’s Foreign Ministry.
+In a statement published on Monday night, the ministry linked the decision to efforts by the United States and its allies to develop intermediate range weapons and preparations for their deployment in Europe and other parts of the world.
+It specifically cited US plans to deploy Typhoon and Dark Eagle missiles in Germany from next year.
+The ministry said that such actions by the US and its allies create “destabilising missile potentials” near Russia, posing a “direct threat to the security of our country” and that they carry “significant harmful consequences for regional and global stability, including a dangerous escalation of tensions between nuclear powers.”
+It didn’t specify what measures the Kremlin might take, but President Vladimir Putin has previously announced plans to deploy Russia’s new Oreshnik missiles in Belarus later this year.
+Meanwhile, Nato countries have begun co-ordinating regular deliveries of large weapons packages to Ukraine after the Netherlands said it would provide air defence equipment, ammunition and other military equipment worth €500 million (£434m).
+European allies and Canada are buying most of the equipment and plan to send it from the United States, which is not providing any weapons to Ukraine.
+The Kiel Institute, which tracks support for Ukraine, estimates that as of June, European countries had provided Kiev with military equipment worth €72 billion (£62.5bn) since the start of Russia’s full-scale invasion in February 2022, compared to $65bn (£48.9bn) from the US.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1039" y="649" width="4374" height="280" />
+        <content_section id="2" type="body" x="1045" y="1176" width="4370" height="673" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Russia ends medium-range missile moratorium</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

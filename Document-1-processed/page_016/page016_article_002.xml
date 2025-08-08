@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>16</pagenumber>
+    <origin_left>3649</origin_left>
+    <origin_top>634</origin_top>
+    <width>751</width>
+    <height>4801</height>
+    <fulltext>
+      <section type="title" x="3685" y="634" width="701" height="114">
+        <p>PUBLIC APPEAL</p>
+      </section>
+      <section type="body" x="3674" y="766" width="712" height="4669">
+        <p>Can you help the police find the force’s most wanted? Call 101
+THERE are two new faces on the list of East Lancashire’s most wanted men this week.
+New on the list for this week is Hamzah Khan, who is wanted for harassment. Khan is 20 years old, 5ft 7in, and of a medium build. He has links to Hyndburn.
+Next is Mark Tomlinson, who is wanted for multiple thefts. Tomlinson is 40, 5ft 9in, and of a medium build. He has links to Burnley and Pendle. Next is James McInerney, who is wanted for assault. McInerney is 5ft 6in, has a stocky build, and has tattoos on his neck and arms. He has links to Blackburn and Darwen.
+Last is Tajoun Baptiste, who is wanted for robbery. Baptiste, 30, is 5ft 9in and of a medium build. He has links to Burnley, Pendle, and Nelson. Call police on 101.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_016_section_6_picture.png" width="735" height="746" alt="" x="3656" y="981" />
+        <bbox x_min="3656" y_min="981" x_max="4391" y_max="1727" />
+        <caption x="3656" y="1727" width="735" height="30" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_016_section_16_picture.png" width="715" height="770" alt="" x="3676" y="2095" />
+        <bbox x_min="3676" y_min="2095" x_max="4391" y_max="2865" />
+        <caption x="3676" y="2865" width="715" height="30" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_016_section_33_picture.png" width="696" height="729" alt="" x="3701" y="3231" />
+        <bbox x_min="3701" y_min="3231" x_max="4397" y_max="3960" />
+        <caption x="3701" y="3960" width="696" height="30" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_016_section_38_picture.png" width="751" height="761" alt="" x="3649" y="4336" />
+        <bbox x_min="3649" y_min="4336" x_max="4400" y_max="5097" />
+        <caption x="3649" y="5097" width="751" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3685" y="634" width="701" height="114" />
+        <content_section id="2" type="body" x="3674" y="766" width="712" height="4669" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3656" y="981" width="735" height="746" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_016_section_6_picture.png" />
+        <media_section id="2" type="image" x="3676" y="2095" width="715" height="770" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_016_section_16_picture.png" />
+        <media_section id="3" type="image" x="3701" y="3231" width="696" height="729" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_016_section_33_picture.png" />
+        <media_section id="4" type="image" x="3649" y="4336" width="751" height="761" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_016_section_38_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>PUBLIC APPEAL</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

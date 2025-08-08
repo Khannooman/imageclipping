@@ -1,0 +1,43 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>5</pagenumber>
+    <origin_left>163</origin_left>
+    <origin_top>178</origin_top>
+    <width>624</width>
+    <height>191</height>
+    <fulltext>
+      <section type="body" x="163" y="178" width="624" height="191">
+        <p>morningstaronline.co.uk
+morningstaronline
+@m_star_online</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="body" x="163" y="178" width="624" height="191"/>
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>Branding &amp; Info Bar</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

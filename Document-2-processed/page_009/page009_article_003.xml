@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>9</pagenumber>
+    <origin_left>1096</origin_left>
+    <origin_top>5868</origin_top>
+    <width>678</width>
+    <height>886</height>
+    <fulltext>
+      <section type="title" x="1096" y="5868" width="678" height="886">
+        <p>There is strong support for an open, public debate on the alternative to this deadly war drive</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1096" y="5868" width="678" height="886" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>There is strong support for an open, public debate on the alternative to this deadly war drive</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>5</pagenumber>
+    <origin_left>3724</origin_left>
+    <origin_top>744</origin_top>
+    <width>705</width>
+    <height>2012</height>
+    <fulltext>
+      <section type="title" x="3756" y="744" width="660" height="524">
+        <p>Two held after crash man hurt</p>
+      </section>
+      <section type="body" x="3724" y="1184" width="705" height="1572">
+        <p>TWO men have been arrested on suspicion of causing serious injury by dangerous driving following a major crash in Nelson.
+The men, aged 21 and 23, were also arrested on suspicion of aggravated unauthorised taking of a motor vehicle.
+The pair are both in hospital, with the 21-year-old man having suffered serious injuries.
+Police said the 23-year-old suffered minor injuries.
+They added that shortly before 5pm on Sunday a blue Audi S3 saloon failed to stop for police on Regent Street and a short pursuit ensued.
+The Audi was located by police shortly after having crashed with a Nissan Qashqai and a parked car in Hallam Road, close to the junction with Hazelwood Road.
+The driver of the Nissan suffered minor injuries.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3756" y="744" width="660" height="524" />
+        <content_section id="2" type="body" x="3724" y="1184" width="705" height="1572" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Two held after crash man hurt</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>7</pagenumber>
+    <origin_left>2650</origin_left>
+    <origin_top>2990</origin_top>
+    <width>1704</width>
+    <height>2435</height>
+    <fulltext>
+      <section type="title" x="2662" y="3086" width="537" height="138">
+        <p>A Quick and Affordable Move</p>
+      </section>
+      <section type="body" x="2650" y="2990" width="1688" height="2435">
+        <p>Due to the current costs of living, more house hunters are seeking better deals on properties that can help them save both money and time.
+We are encouraging prospective home buyers to make the most of the diverse range of offers and moving schemes we have available across our developments in Lancashire.
+We want to draw attention to our most popular schemes to help home buyers, as we aim to provide additional support – whether it’s about facilitating cost savings or ensuring a seamless transition.
+1 - Quick Move with Part Exchange:
+Sell your current home fast with our Part Exchange scheme. We buy your home with no property chain or agent fees, and you can also stay in your current home until your new one is ready.
+What’s more, we are also offering 105% Part Exchange, which provides an additional 5% to give you 105% of the valuations. For example, if your home is valued at £200,000, you will receive the full figure, plus an additional £10,000 to put towards your moving costs.
+2 - Hassle-Free Moving with Movemaker: As part of this scheme, we handle your sale and pay the estate agent fees, supporting you through the moving process for a comfortable experience.
+3 - Deposit Boost: With home buyers who place a 10% deposit, we can add up to 5%, making it 15%. This means you can borrow less and get a better mortgage rate.
+4 - Key Worker Deposit Contribution:
+Key workers buying with us can receive £1,000 for every £20,000 of property price paid, up to the value of £15,000. The scheme covers the NHS, education, police service, fire service, Ministry of Defence, environmental service, probation service, prison service, local authorities, foster carers, Royal National Lifeboat Institution (RNLI), National Highways, Transport Scotland and Transport for Wales.
+5 - Parent Power: If your parents (or a close family member or friend) are giving financial support towards your move, we could match it. On the date of legal completion, we’ll pay you up to £15,000 of your property’s purchase price.
+David Wilson Homes has a range of developments in Lancashire at Calder Rise in Cottam, Centurion Village in Leyland and Inglewhite Meadow in Longridge.
+For more information on the homes available, call the sales team on 033 3355 8480 or visit www.dwh.co.uk.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_007_section_28_picture.png" width="860" height="620" alt="" x="3494" y="3060" />
+        <bbox x_min="3494" y_min="3060" x_max="4354" y_max="3680" />
+        <caption x="3494" y="3681" width="860" height="30">Gavin Powell, Sales Director at David Wilson Homes North West</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_007_section_30_picture.png" width="806" height="173" alt="" x="3539" y="3803" />
+        <bbox x_min="3539" y_min="3803" x_max="4345" y_max="3976" />
+        <caption x="3539" y="3977" width="806" height="30">DAVID WILSON HOMES WHERE QUALITY LIVES</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2662" y="3086" width="537" height="138" />
+        <content_section id="2" type="body" x="2650" y="2990" width="1688" height="2435" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3494" y="3060" width="860" height="620" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_007_section_28_picture.png" />
+        <media_section id="2" type="image" x="3539" y="3803" width="806" height="173" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_007_section_30_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>A Quick and Affordable Move</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

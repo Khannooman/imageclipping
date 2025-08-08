@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>2</pagenumber>
+    <origin_left>1187</origin_left>
+    <origin_top>636</origin_top>
+    <width>3285</width>
+    <height>3221</height>
+    <fulltext>
+      <section type="title" x="1253" y="636" width="3176" height="614">
+        <p>Funeral directors to flats conversion can go ahead</p>
+      </section>
+      <section type="body" x="1187" y="1270" width="3242" height="2587">
+        <p>By Bill Jacobs
+bill.jacobs@nqnw.co.uk
+A vacant Blackburn town centre funeral directors can now become flats.
+Accrington-based Paul Jackson has been given approval with three conditions to convert the premises in Darwen Street into 14 one-bedroom apartments.
+The building used to be Scales Funeral Directors until September 2021 and has previously been the subject of applications for nine flats and to become an eight-bed House in Multiple Occupation.
+The decision comes despite two letters of objection on grounds including that noise impacts from new use and related construction works will adversely affect the adjoining hearing services business, and the locality not being suitable for residential use, as it’s a commercial area.
+A Blackburn with Darwen Council planning officer’s report recommending the granting of prior approval for the conversion says: “The site is located within Blackburn town centre.
+The proposal relates to existing building located at the corner of Darwen Street and Canterbury Street.
+The host building is currently vacant, though it has a long-standing use as a funeral undertakers.
+The Darwen street façade has render to the ground floor with painted brickwork to the upper floors.
+The Canterbury Street façade is constructed with coursed stonework, with timber garage door openings.
+The yard area to the rear of the building has been over-roofed and used as garage space.
+An extant planning approval provides for the addition of an infill three-storey extension to the rear of the building, addition of new window openings to the west-facing gable and partial removal of the existing over-roofing of the rear yard area.
+All the proposed flats are identified as serving one person and are consistent with core requirements.
+The submission demonstrates that the proposed flats are served by a shared staircase connecting the ground floor with the upper floor.
+If implemented, these changes will require the principal access to the building being from the rear.
+The proposal is considered to have minimal impact on transport and highways network.
+The application is supplemented by a ‘Noise Impact Assessment Report’ which concludes that the glazing specification set out would be adequate to mitigate harm to amenity.
+The proposed floor plans clearly demonstrate that each habitable room in each residential unit is well served by windows that in turn provide more than an adequate amount of natural light.
+There is no reason to believe the proposal will adversely impact upon the function of the existing business uses.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_002_section_19_picture.png" width="2337" height="1423" alt="" x="2135" y="1430" />
+        <bbox x_min="2135" y_min="1430" x_max="4472" y_max="2853" />
+        <caption x="2135" y="2853" width="2337" height="30">The Darwen Street, Blackburn, funeral directors</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1253" y="636" width="3176" height="614" />
+        <content_section id="2" type="body" x="1187" y="1270" width="3242" height="2587" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2135" y="1430" width="2337" height="1423" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_002_section_19_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Funeral directors to flats conversion can go ahead</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

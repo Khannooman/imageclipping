@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>29</pagenumber>
+    <origin_left>2739</origin_left>
+    <origin_top>3393</origin_top>
+    <width>1697</width>
+    <height>1105</height>
+    <fulltext>
+      <section type="title" x="2866" y="3393" width="632" height="58">
+        <p>SKY SPORTS MAIN EVENT</p>
+      </section>
+      <section type="body" x="2775" y="3476" width="810" height="805">
+        <p>6.00am Sky Sports News 7.00 Good Morning Sports Fans 9.00 The Open Live. Coverage from the practice range at Royal Portrush ahead of the Major. 12.00pm Lunchtime Live 2.00 Sports Desk 2.30 Live Women's Vitality T20 Blast. Durham v Surrey. 5.45 Sports Centre 6.30 Live Vitality T20 Blast Cricket. Durham v Leicestershire Foxes. 9.45 Sky Sports News. Round-up of the sports news. 10.00 Sky Sports News at Ten 10.30 Back Pages Tonight 11.00 Sky Sports News</p>
+      </section>
+      <section type="body" x="2739" y="4296" width="737" height="187">
+        <p>Sky Sports News at Ten 10.3
+Back Pages Tonight 11.00 Sky
+Sports News</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_029_section_37_picture.png" width="844" height="839" alt="" x="3592" y="3659" />
+        <bbox x_min="3592" y_min="3659" x_max="4436" y_max="4497" />
+        <caption x="3592" y="4497" width="844" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2866" y="3393" width="632" height="58" />
+        <content_section id="2" type="body" x="2775" y="3476" width="810" height="805" />
+        <content_section id="3" type="body" x="2739" y="4296" width="737" height="187" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3592" y="3659" width="844" height="839" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_029_section_37_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>SKY SPORTS MAIN EVENT</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

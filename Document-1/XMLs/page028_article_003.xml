@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>28</pagenumber>
+    <origin_left>1073</origin_left>
+    <origin_top>616</origin_top>
+    <width>1047</width>
+    <height>4873</height>
+    <fulltext>
+      <section type="title" x="1317" y="616" width="357" height="208">
+        <p>BBC TWO</p>
+      </section>
+      <section type="body" x="1073" y="846" width="805" height="4642">
+        <p>6.30am Bargain Hunt (S) (R) 7.15 Garden Rescue (S) (R) 8.00 Sign Zone: Springwatch (S) (R) 9.00 BBC News (S) 12.15pm Politics Live The latest stories from Westminster and beyond. (S) 1.00 Impossible Quiz, hosted by Rick Edwards. (S) (R) 1.45 The Edge (S) (R) 2.30 Unbeatable (S) (R) 3.15 Italy’s Invisible Cities Alexander Armstrong and Dr Michael Scott explore Florence. (S) (R) 4.15 The Life Of Mammals Animals that eat insects. (S) (R) 5.15 Flog It! (S) (R) 6.00 Richard Osman’s House Of Games (S) (R) 6.30 Robson Green’s Weekend Escapes (S) (R) 7.00 The Hairy Bikers Go West The Hairy Bikers visit the Isle of Bute, taking a trip down memory lane, while also discovering how locals are embracing change and keeping important traditions alive. (S) (R) 8.00 Earth’s Great Rivers II Cameras focus on the Yukon. Home to bears, moose and huge salmon, the riches of North America’s frozen river have sustained people for centuries. (S) (R) 9.00 Mix Tape New series. In 1989, two teenagers form a bond over their shared love of music. Years later, one of them reaches out, hoping to rekindle their spark. Drama, starring Teresa Palmer. (S) 10.00 QI Joe Lycett, Zoe Lyons and Liza Tarbuck join Alan Davies and Sandi Toksvig for an edition of the quiz on the theme of reflections. (S) (R) 10.30 Newsnight (S); Weather (S) 11.00 FILM: Manhunter (1986) An FBI agent comes out of retirement to assist in the hunt for a serial killer. Thriller, starring William Petersen, Brian Cox and Dennis Farina. (S) ★★★★ 12.55am Sign Zone: Great British Railway Journeys Michael Portillo explores Cumbria and Dumfriesshire. (S) (R) 1.25 Sign Zone: The Crime I Can’t Forget (S) (R) 2.25 Sign Zone: Policing Paradise (S) (R) 2.55 This Is BBC Two (S)</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1317" y="616" width="357" height="208" />
+        <content_section id="2" type="body" x="1073" y="846" width="805" height="4642" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>BBC TWO</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

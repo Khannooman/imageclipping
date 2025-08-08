@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>13</pagenumber>
+    <origin_left>283</origin_left>
+    <origin_top>3234</origin_top>
+    <width>1344</width>
+    <height>1361</height>
+    <fulltext>
+      <section type="title" x="283" y="3840" width="1130" height="139">
+        <p>DURHAM HOLY ISLAND &amp; BEAMISH
+Departing Fri 3 Oct ‘25</p>
+      </section>
+      <section type="body" x="296" y="3991" width="1301" height="604">
+        <p>A historic city, an open-air museum and a mysterious island crouching across a causeway that’s regularly cut off from the rest of the world during high tide...this short break offers a delightful few days to discover what makes Northumberland truly special!
+SO MUCH INCLUDED...
+✔ Return coach travel from Blackburn
+✔ 2 nights at the Britannia Hotel, Newcastle Airport (JG2 rating) with dinner &amp; breakfast
+✔ Excursions to the Holy Island of Lindisfarne &amp; Bamburgh
+✔ En-route visits to Durham &amp; Beamish Living Museum</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_013_section_27_picture.png" width="1333" height="580" alt="" x="294" y="3234" />
+        <bbox x_min="294" y_min="3234" x_max="1627" y_max="3814" />
+        <caption x="294" y="3814" width="1333" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="283" y="3840" width="1130" height="139" />
+        <content_section id="2" type="body" x="296" y="3991" width="1301" height="604" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="294" y="3234" width="1333" height="580" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_013_section_27_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>DURHAM HOLY ISLAND &amp; BEAMISH</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

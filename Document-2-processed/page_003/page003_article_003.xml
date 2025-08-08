@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>3</pagenumber>
+    <origin_left>156</origin_left>
+    <origin_top>5135</origin_top>
+    <width>1681</width>
+    <height>1668</height>
+    <fulltext>
+      <section type="title" x="156" y="5255" width="1681" height="257">
+        <p>Robinson held at airport on serious assault charge</p>
+      </section>
+      <section type="body" x="165" y="5549" width="1516" height="1254">
+        <p>FAR-RIGHT agitator Stephen Yaxley-Lennon, alias Tommy Robinson, was released on police bail yesterday after being arrested on suspicion of a serious assault at London’s St Pancras railway station. The 42-year-old was detained on suspicion of grievous bodily harm at Luton airport on Monday evening after arriving in Britain on a flight from Faro in Portugal. The victim was taken to hospital with what police described as serious injuries, and was discharged last Wednesday. He had been wanted for questioning over the incident on July 28 after leaving the country to Tenerife in the early hours of the following day, the British Transport Police said. Footage has been shared on social media appearing to show Mr Yaxley-Lennon pacing around the London station with another person lying still on the floor nearby. The force said that he had been released on police bail until September 2 as inquires into the incident continue.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_003_section_38_picture.png" width="454" height="84" alt="" x="181" y="5135" />
+        <bbox x_min="181" y_min="5135" x_max="636" y_max="5219" />
+        <caption x="181" y="5219" width="454" height="30">FAR RIGHT</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="156" y="5255" width="1681" height="257" />
+        <content_section id="2" type="body" x="165" y="5549" width="1516" height="1254" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="181" y="5135" width="454" height="84" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_003_section_38_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Robinson held at airport on serious assault charge</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

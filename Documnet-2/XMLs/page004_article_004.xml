@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>4</pagenumber>
+    <origin_left>229</origin_left>
+    <origin_top>5282</origin_top>
+    <width>2404</width>
+    <height>1495</height>
+    <fulltext>
+      <section type="title" x="229" y="5296" width="1056" height="256">
+        <p>work/ class/ unions/ SERIES DEALS:</p>
+      </section>
+      <section type="body" x="229" y="5544" width="614" height="1233">
+        <p>Any 1 book for £17.50
+Any 2 books for £31.50 (10% off)
+Any 3 books for £44.50 (15% off)
+All 4 books for £56 (20% off) +p&amp;p
+Recollections of the Miners' Strike
+Hilary Cave
+Reminiscences of a Worker Correspondent
+Roy Jones
+The Communist Party and Empire
+Andrew Murray
+Class Against Class
+Mike Squires</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_004_section_35_picture.png" width="506" height="366" alt="" x="1991" y="5282" />
+        <bbox x_min="1991" y_min="5282" x_max="2497" y_max="5648" />
+        <caption x="1991" y="5648" width="506" height="30">Manifesto</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_004_section_37_picture.png" width="1504" height="825" alt="" x="1129" y="5887" />
+        <bbox x_min="1129" y_min="5887" x_max="2633" y_max="6712" />
+        <caption x="1129" y="6712" width="1504" height="30">Alan Sennett Class matters Class. Bob Stinson Movements of resistance. Alan Sennett The Communist Party and Empire. Mary Davis Repression of the Women's Movement. OUT NOW NEW TITLES.</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="229" y="5296" width="1056" height="256" />
+        <content_section id="2" type="body" x="229" y="5544" width="614" height="1233" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1991" y="5282" width="506" height="366" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_004_section_35_picture.png" />
+        <media_section id="2" type="image" x="1129" y="5887" width="1504" height="825" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_004_section_37_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>SERIES DEALS: work/ class/ unions/</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

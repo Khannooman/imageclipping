@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>29</pagenumber>
+    <origin_left>228</origin_left>
+    <origin_top>3350</origin_top>
+    <width>812</width>
+    <height>1136</height>
+    <fulltext>
+      <section type="title" x="570" y="3350" width="136" height="60">
+        <p>BBC4</p>
+      </section>
+      <section type="body" x="228" y="3429" width="812" height="1057">
+        <p>7.00pm A Summer Journey with Angela Rippon 7.30 Canal Boat Diaries 8.00 The Good Life 8.30 Yes Minister 9.00 The First Georgians: The German Kings Who Made Britain. How George II had to adapt to a change in society. 10.00 The Death of Yugoslavia 12.30am A Summer Journey with Angela Rippon 1.00 Canal Boat Diaries 1.30 Mario Vargas Llosa: The Story of the Novelist Who Would Be President – Omnibus 2.30-3.30 The First Georgians: The German Kings Who Made Britain</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="570" y="3350" width="136" height="60" />
+        <content_section id="2" type="body" x="228" y="3429" width="812" height="1057" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>BBC4</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

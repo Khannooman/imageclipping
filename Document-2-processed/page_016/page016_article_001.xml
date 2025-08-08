@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>16</pagenumber>
+    <origin_left>80</origin_left>
+    <origin_top>182</origin_top>
+    <width>5262</width>
+    <height>4380</height>
+    <fulltext>
+      <section type="title" x="175" y="1751" width="4329" height="111">
+        <p>BELL EYES BIG STAGE AT HOME WORLD CUP</p>
+      </section>
+      <section type="subtitle" x="175" y="1751" width="4329" height="111">
+        <p>Fast bowler says tournament is huge chance to grow women’s game</p>
+      </section>
+      <section type="byline" x="188" y="1913" width="521" height="69">
+        <p>by Our Sports Desk</p>
+      </section>
+      <section type="body" x="172" y="2115" width="4354" height="2447">
+        <p>ENGLAND bowler Lauren Bell (pictured, centre) believes this summer’s series against India has served as great preparation for the upcoming 50-over World Cup.
+Under new head coach Charlotte Edwards, England completed a clean sweep against the West Indies before falling to defeat against India.
+England were beaten 3-2 in the T20 series and 2-1 in the ODIs, but with the World Cup fast approaching, Bell insisted there is plenty to learn from this summer.
+She told the PA news agency:
+"We've obviously had two fairly different series this summer. We had the West Indies that everyone performed really well and India challenged us a little bit more.
+"It's exciting seeing that we're going to come up against some of the best teams and I think situations like the India series we just had is great preparation really. You learn so much more when you play against top teams.
+"It's really exciting where we're at as a team, where we're going and obviously we're working super hard. We've got a few things that everyone, I guess, is going to work on moving forwards to that World Cup.
+"It’s an exciting time to be part of this team."
+This year’s World Cup takes place in India and Sri Lanka and England open their campaign on October 3 with a clash against South Africa in Bengaluru.
+The tournament is England’s first under head coach Edwards, who has just completed her first summer in charge and Bell has enjoyed working alongside a familiar face.
+"It's been great, I've worked with Lot for a number of years because she was down at Hampshire and the Southern Brave," Bell added.
+"She's been great, she's got this ethos of winning and performance-based selection, which obviously takes a bit of getting used to with a new coach and the way she goes about things.
+"She's obviously got a vast amount of experience and a really successful start to her coaching.
+"It's been great, the way she manages everyone and speaks to us is really exciting. It's really cool to be a part of what she's hopefully pushing this team to do and to succeed."
+England face a busy 12 month period with the 50-over World Cup and home games over the summer before the T20 World Cup starts next.
+Next year’s tournament follows the 2022 European Championship and the upcoming Women’s Rugby World Cup as another major women’s sporting event being held on British soil.
+Looking ahead to the T20 World Cup, Bell said: “Super excited, I think any player wants to play at a home World Cup. I think it’s so cool with family and friends around and hopefully [can] put women’s cricket on a platform at home.
+"It’s so important bringing it to the home venues and getting them hopefully sold out and people being able to see the sport.
+"The more we can get it accessible to people to watch, the more they’ll be like ‘this is pretty cool, I want to get involved’ and start playing. It’s such a massive opportunity for cricket in England.”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_016_section_1_picture.png" width="5262" height="1523" alt="" x="80" y="182" />
+        <bbox x_min="80" y_min="182" x_max="5342" y_max="1705" />
+        <caption x="80" y="1705" width="5262" height="30">ENGLAND bowler Lauren Bell (pictured, centre) believes this summer’s series against India has served as great preparation for the upcoming 50-over World Cup. (Image: Women's Cricket, England squad in red jerseys, Bell in centre celebrating with teammates.)</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_016_section_9_picture.png" width="2663" height="1907" alt="" x="984" y="1911" />
+        <bbox x_min="984" y_min="1911" x_max="3647" y_max="3818" />
+        <caption x="984" y="3818" width="2663" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="175" y="1751" width="4329" height="111" />
+        <content_section id="2" type="subtitle" x="175" y="1751" width="4329" height="111" />
+        <content_section id="3" type="byline" x="188" y="1913" width="521" height="69" />
+        <content_section id="4" type="body" x="172" y="2115" width="4354" height="2447" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="80" y="182" width="5262" height="1523" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_016_section_1_picture.png" />
+        <media_section id="2" type="image" x="984" y="1911" width="2663" height="1907" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_016_section_9_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>BELL EYES BIG STAGE AT HOME WORLD CUP</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

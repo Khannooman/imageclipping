@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>33</pagenumber>
+    <origin_left>224</origin_left>
+    <origin_top>976</origin_top>
+    <width>613</width>
+    <height>559</height>
+    <fulltext>
+      <section type="title" x="243" y="976" width="594" height="62">
+        <p>LANCASHIRE BEDROOMS
+FITTED BEDROOMS</p>
+      </section>
+      <section type="body" x="224" y="1082" width="612" height="453">
+        <p>• Fitter/Joiner will supply and install at lowest possible price.
+eg. floor to ceiling 10ft run from £899*
+FREEPHONE
+0800 7310267 (T)
+*Not applicable to photo shown</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_033_section_9_picture.png" width="549" height="104" alt="" x="265" y="1430" />
+        <bbox x_min="265" y_min="1430" x_max="813" y_max="1535" />
+        <caption x="265" y="1535" width="549" height="30">0800 7310267 (T)
+* Not applicable to photo shown</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="243" y="976" width="594" height="62" />
+        <content_section id="2" type="body" x="224" y="1082" width="612" height="453" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="265" y="1430" width="549" height="104" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_033_section_9_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>LANCASHIRE BEDROOMS FITTED BEDROOMS</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

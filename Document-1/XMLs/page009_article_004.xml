@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>9</pagenumber>
+    <origin_left>380</origin_left>
+    <origin_top>4663</origin_top>
+    <width>3885</width>
+    <height>724</height>
+    <fulltext>
+      <section type="title" x="709" y="4786" width="870" height="319">
+        <p>business broadband</p>
+      </section>
+      <section type="body" x="380" y="5261" width="2837" height="126">
+        <p>© British Telecommunications plc 2025. We’re registered in England at 1 Braham Street, London E1 8EE (company number 1800000). First 6 months free on all business broadband 24-month minimum term contract. No activation or P&amp;P applies. Offer ends 23:59 on 03/08/2025. Offer available to new customers only and is subject to location, availability, and credit check. Terms apply, see www.bt.com/terms and Section 59, Part 4, Sub-Part 1 of the BT Price List www.bt.com/pricing.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_009_section_30_picture.png" width="360" height="304" alt="" x="3894" y="4663" />
+        <bbox x_min="3894" y_min="4663" x_max="4254" y_max="4967" />
+        <caption x="3894" y="4967" width="360" height="0" />
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_009_section_32_picture.png" width="500" height="115" alt="" x="3765" y="5268" />
+        <bbox x_min="3765" y_min="5268" x_max="4265" y_max="5383" />
+        <caption x="3765" y="5383" width="500" height="0">BT + EE BETTER FOR BUSINESS</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="709" y="4786" width="870" height="319" />
+        <content_section id="2" type="body" x="380" y="5261" width="2837" height="126" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3894" y="4663" width="360" height="304" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_009_section_30_picture.png" />
+        <media_section id="2" type="image" x="3765" y="5268" width="500" height="115" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_009_section_32_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>business broadband</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

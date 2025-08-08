@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>34</pagenumber>
+    <origin_left>1720</origin_left>
+    <origin_top>2175</origin_top>
+    <width>1195</width>
+    <height>685</height>
+    <fulltext>
+      <section type="title" x="2057" y="2175" width="572" height="112">
+        <p>FOR SALE</p>
+      </section>
+      <section type="body" x="1720" y="2424" width="1195" height="436">
+        <p>Small collection of outdoor Bonsai Trees; Oak, Hawthorne, Maple, Ginkgo Biloba and more. Very reasonable prices, genuine reason for sale.
+Tel. 07490 437 805</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2057" y="2175" width="572" height="112" />
+        <content_section id="2" type="body" x="1720" y="2424" width="1195" height="436" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>FOR SALE</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

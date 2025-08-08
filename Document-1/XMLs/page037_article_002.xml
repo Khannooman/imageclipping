@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>37</pagenumber>
+    <origin_left>1916</origin_left>
+    <origin_top>628</origin_top>
+    <width>2511</width>
+    <height>2191</height>
+    <fulltext>
+      <section type="title" x="1958" y="628" width="2447" height="604">
+        <p>Colne edge win as Wiggin strikes</p>
+      </section>
+      <section type="body" x="1916" y="1297" width="2511" height="1522">
+        <p>By Dave Priestley
+sport@nqnw.co.uk
+
+COLNE won their third friendly on a hot Saturday against West Lancashire League side Langho by a single goal in an entertaining game.
+Langho made a good start and forced a series of corners in a bright opening spell when Colne keeper Harry Turner made a good save from a goalbound shot and Sam Holt denied Joel Phelps with a good tackle after an enterprising run into the Colne area.
+But the Reds soon settled into the game and after 14 minutes came close to opening the scoring when Bobby Carter forced his way between two defenders in the visitors’ area and his angled shot came back off the far post with the keeper beaten.
+Colne continued to create chances with Miles Storey providing crosses into the Langho area and on the half-hour a half-clearance fell to Jack Holt 25 yards out and his high lob over the stranded keeper came back off the bar.
+As play switched to the other end, Phelps cut inside after a good left wing run and his shot was parried by Turner as it remained goalless at the break.
+As the second half began, Colne pushed forward and created a series of good chances with Carter again testing the keeper and Storey’s searching crosses looking for team-mates in front of goal. Mo Butt’s through ball released Jordyn Fitton for a 20-yard shot that flew inches past the post after 65 minutes.
+And three minutes later, Alberto Canache’s cross from the bye-line found Alex-Ray Harvey, whose powerful shot brought a great save from keeper Jacob Russell to turn the ball over.
+But Langho were dangerous on the break and Harry Bedford opened up the Colne defence with a good run in to the area before Shak Ali made a great block to divert his goalbound shot for a corner.
+But after 75 minutes, it was a corner at the other end that led to Colne taking the lead as Fitton’s high cross was headed goalward by Holt and brought a great save by the keeper before Barney Wiggin fired home the loose ball to put the Reds in front.
+Some end-to-end play in the closing stages brought half-chances for both sides, but Colne ran out well-deserved winners on the balance of play.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_037_section_11_picture.png" width="840" height="752" alt="" x="2761" y="1305" />
+        <bbox x_min="2761" y_min="1305" x_max="3601" y_max="2057" />
+        <caption x="2761" y="2057" width="840" height="30">Bobby Carter goes through on goal</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1958" y="628" width="2447" height="604" />
+        <content_section id="2" type="body" x="1916" y="1297" width="2511" height="1522" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2761" y="1305" width="840" height="752" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_037_section_11_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Colne edge win as Wiggin strikes</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

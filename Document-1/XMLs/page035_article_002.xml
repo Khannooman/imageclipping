@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>35</pagenumber>
+    <origin_left>228</origin_left>
+    <origin_top>2135</origin_top>
+    <width>1059</width>
+    <height>1359</height>
+    <fulltext>
+      <section type="title" x="268" y="2135" width="940" height="144">
+        <p>NOTTINGHAM TODAY</p>
+      </section>
+      <section type="body" x="271" y="2290" width="989" height="338">
+        <p>TOP WEIGHT        ROY WEBSTER
+Sassy Glory   2.10   Inspiring Speeches
+Abate (nap)  2.40   Abate
+Eclipser     3.10   Eclipser
+Silver Splash 3.40  Secret Sonata
+Four Adaay   4.10   King Of The Jungle
+Surprised    4.42   Invisible
+Read All About It 5.13 Fulford Cross</p>
+      </section>
+      <section type="body" x="253" y="2660" width="1017" height="95">
+        <p>2.10 Apprentice Classified Stakes (Class 6)
+1m 2f  3yo plus £3,140</p>
+      </section>
+      <section type="body" x="237" y="2755" width="983" height="107">
+        <p>1    (4) 54737 Bandello 10 (P,T) J Candlish 4-9-9.....................
+        Warren Fentiman(3)
+2    (1) 53454 Cryptos Dream 18 (P;CD) A Carroll 6-9-9 ............</p>
+      </section>
+      <section type="body" x="228" y="2865" width="1059" height="355">
+        <p>3    (2) -5455 Inspiring Speeches 21 Sara Ender 4-9-9 ....................Tom Kiely-Marshall(3)
+4    (3) 65-74 Maruna 27 M Murphy 5-9-9 ........Alfie Redman(7)
+5   (11) 99726 Mond 18 (H) C Wallis 7-9-9 .......... Alec Voikhansky
+6   (10) 65355 Mr Trick 27 (P;BF,D) I Williams 7-9-9............................R Kavanagh(3)
+7    (9) 00676 Recobella 12 P Kirby 4-9-9 .... Mr Mason Paetel(5)
+8    (5) -4983 Sassy Glory 17 (P) M Walford 4-9-9.....J Nicholls(5)
+9    (8) 76244 The Pug 10 (D) A Wintle 5-9-9 .....Taryn Langley(5)</p>
+      </section>
+      <section type="body" x="246" y="3234" width="1005" height="165">
+        <p>10   (7)  -8677  Jester Queen 33 D J Jeffreys 3-8-13....... C Howarth
+11   (6)  7-635  U S Grant 63 (P) K Ryan 3-8-13 ........ O McSweeney
+BETTING:  11-4 Cryptos Dream, 9-2 The Pug, 13-2 Inspiring Speeches, 15-2 Mr Trick, 8 Recobella, 10 Mond, Bandello, 12 U S Grant, 14 Others.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_035_section_57_picture.png" width="176" height="80" alt="" x="228" y="3414" />
+        <bbox x_min="228" y_min="3414" x_max="403" y_max="3494" />
+        <caption x="228" y="3494" width="176" height="30">2.40</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="268" y="2135" width="940" height="144" />
+        <content_section id="2" type="body" x="271" y="2290" width="989" height="338" />
+        <content_section id="3" type="body" x="253" y="2660" width="1017" height="95" />
+        <content_section id="4" type="body" x="237" y="2755" width="983" height="107" />
+        <content_section id="5" type="body" x="228" y="2865" width="1059" height="355" />
+        <content_section id="6" type="body" x="246" y="3234" width="1005" height="165" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="228" y="3414" width="176" height="80" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_035_section_57_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>NOTTINGHAM TODAY</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>33</pagenumber>
+    <origin_left>3139</origin_left>
+    <origin_top>4031</origin_top>
+    <width>1219</width>
+    <height>920</height>
+    <fulltext>
+      <section type="title" x="3148" y="4031" width="1133" height="259">
+        <p>Approved Roofing &amp; Guttering</p>
+      </section>
+      <section type="body" x="3139" y="4336" width="1219" height="559">
+        <p>0% FINANCE AVAILABLE
+• Local roofing &amp; guttering contractors
+• Slates-Tiles-Lead-Gutters-Upvc
+• Free estimates • O.A.P. discounts
+• C.O.R.C, F.S.B Members • Established 35 Years
+www.approvedroofing.co.uk
+Tel: 01254-416023
+New Roof Specialists</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_033_section_79_picture.png" width="1133" height="259" alt="" x="3148" y="4031" />
+        <bbox x_min="3148" y_min="4031" x_max="4281" y_max="4290" />
+        <caption x="3148" y="4290" width="1133" height="30">FREE
+Approved Roofing &amp; Guttering</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3148" y="4031" width="1133" height="259" />
+        <content_section id="2" type="body" x="3139" y="4336" width="1219" height="559" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3148" y="4031" width="1133" height="259" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_033_section_79_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Approved Roofing &amp; Guttering</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

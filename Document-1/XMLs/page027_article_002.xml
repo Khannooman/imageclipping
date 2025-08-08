@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>27</pagenumber>
+    <origin_left>2689</origin_left>
+    <origin_top>3041</origin_top>
+    <width>1692</width>
+    <height>2395</height>
+    <fulltext>
+      <section type="title" x="2810" y="3041" width="1519" height="123">
+        <p>Fondness for past coach outings</p>
+      </section>
+      <section type="body" x="2689" y="4127" width="1674" height="1309">
+        <p>READERS have been sending in their recollections of memorable coach trips, including Barry Eastman who provided the picture of a bus outing to Eastbourne in 1953 with his mother Phyllis and father Harold. The column brought back childhood and teenage memories for Ann Lake, who remembers Sunday school and chapel choir trips to the seaside which were ‘enjoyable even in the rain’. Ann said: “I remember returning from one trip to the Lakes when we stopped in Kirkby Stephen, to find two other coaches from other chapels from our area and we all stood and sang All in the April Evening. I always remember that trip when I hear the song. On most of the trips we had crisps which were made by our local fish shop and small bottles of Wood and Watson’s pop.” Charles Turner took his love of bus trips a step further and became a coach driver. He recalled: “It was always satisfying taking people on holiday, especially the kids who had never seen the sea before.” In the late 80s, Charles drove further afield to European destinations. He added: “At the time you could get a cheap seven-day holiday to Spain by coach, but what people did not realise is that it took two days to get there and two days return, so you only had three days in Spain!”</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_027_section_20_picture.png" width="1574" height="726" alt="" x="2807" y="3195" />
+        <bbox x_min="2807" y_min="3195" x_max="4381" y_max="3921" />
+        <caption x="2807" y="3921" width="1574" height="26">Reader, Barry Eastman, on a bus outing to Eastbourne in 1953 with his mother Phyllis and father Harold. Pic: Barry Eastman</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2810" y="3041" width="1519" height="123" />
+        <content_section id="2" type="body" x="2689" y="4127" width="1674" height="1309" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2807" y="3195" width="1574" height="726" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_027_section_20_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Fondness for past coach outings</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

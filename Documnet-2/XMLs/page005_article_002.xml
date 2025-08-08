@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>5</pagenumber>
+    <origin_left>2832</origin_left>
+    <origin_top>1758</origin_top>
+    <width>1711</width>
+    <height>3764</height>
+    <fulltext>
+      <section type="title" x="2889" y="1758" width="1578" height="68">
+        <p>Mass job cuts on the horizon despite major fuel discovery</p>
+      </section>
+      <section type="body" x="2832" y="2712" width="1711" height="2810">
+        <p>by Berny Torre
+Oil giant BP sparked fury today as it announced thousands more job cuts after revealing extra profits and another heavy fossil fuel discovery worth £450 billion quarter profits. The fossil fuel giant revealed an extra 1,500 roles axed and 1,200 contractor roles are being axed across its global workforce by the end of the year. It signalled possible further cuts as it ramps up cost savings, adding that it now expects 6,200 jobs — about 15 per cent of its office-based workforce — to go. This is higher than the 4,700 cuts announced at the start of the year, with a focus on AI to drive cost efficiencies. It came as it announced it had beaten its second quarterly profit expectations by £450 million and a day after announcing a major fossil fuel discovery off the coast of Brazil. BP did not give a country breakdown of the extra job cuts this year, but said they will be across its British and overseas sites. The firm employed about 14,000 workers in Britain at the start of 2025. End Fuel Poverty Coalition co-ordinator Simon Francis said: “As BP announces yet more profits, it’s clear that oil and gas giants are continuing to prioritise shareholder returns over public responsibility. “At the same time, BP is rowing back on its already limited renewable energy commitments, an extraordinary act of short-termism in the face of mounting climate and energy crises. “North Sea gas reserves are running dry, with UK production set to fall short of national heating needs by 2027. “Yet instead of planning for the inevitable decline of fossil fuels, companies like BP are doubling down on a model that’s failing both households and the planet. “A just transition to clean, homegrown energy would cut bills, secure long-term jobs, and end our exposure to volatile global gas markets.” Scottish Green co-leader Patrick Harvie added: “It is the sign of a broken system when some of the world’s biggest corporations are making such obscene profits while our world is burning. “We badly need an end to new oil and gas exploration and a windfall tax worthy of the name so that we can raise vital funds for public investment in the green jobs that are critical for our economy and our future.”
+herrytorre@peoples-press.com</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2889" y="1758" width="1578" height="68" />
+        <content_section id="2" type="body" x="2832" y="2712" width="1711" height="2810" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Mass job cuts on the horizon despite major fuel discovery</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

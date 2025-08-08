@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>7</pagenumber>
+    <origin_left>185</origin_left>
+    <origin_top>5393</origin_top>
+    <width>753</width>
+    <height>1345</height>
+    <fulltext>
+      <section type="title" x="191" y="5393" width="746" height="244">
+        <p>Yunis sets general election for February</p>
+      </section>
+      <section type="body" x="208" y="5679" width="729" height="1058">
+        <p>BANGLADESH: Interim leader Muhammad Yunus said yesterday that the next parliamentary election would be held in February.
+The Nobel Peace Prize laureate made the announcement on TV as Bangladesh marked the first anniversary of the overthrow of prime minister Sheikh Hasina, who fled the country amid a mass uprising, ending her 15-year rule.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="191" y="5393" width="746" height="244" />
+        <content_section id="2" type="body" x="208" y="5679" width="729" height="1058" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Yunis sets general election for February</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

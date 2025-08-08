@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>4</pagenumber>
+    <origin_left>2767</origin_left>
+    <origin_top>599</origin_top>
+    <width>2842</width>
+    <height>4956</height>
+    <fulltext>
+      <section type="title" x="2867" y="599" width="2530" height="3556">
+        <p>EISTEDDFOD 2025 — WREXHAM
+SIARTER TWF
+CHARTER LAUNCHED TO BOOST WELSH LANGUAGE AT WORK</p>
+      </section>
+      <section type="header" x="2767" y="4331" width="611" height="163">
+        <p>by David Nicholson
+in Wrexham</p>
+      </section>
+      <section type="body" x="2823" y="4613" width="2584" height="942">
+        <p>TRADE unions launched the Siarter Twf – meaning growth charter – at the National Eisteddfod in Wrexham today to improve the use of Welsh in the workplace.
+The charter will create inclusive bilingual workplaces and support the use of the Welsh language at work, TUC Cymru said.
+General secretary Shavanah Taj said: “Everyone should have the opportunity to use, learn, and develop their Welsh language skills at work.
+“We want to see an increase in inclusive bilingual workplaces where workers can use and develop their Welsh language skills at work.
+The trade union body said workplaces goes hand in hand with achieving growth in the use of Cymraeg – Welsh – at work and linguistic justice for workers in Wales.
+‘Trade unions have a critical role in safeguarding and promoting workers’ Welsh language rights and ensuring that workplaces are safe and free from prejudice and judgement,” Ms Taj said.
+Deputy Welsh Language Commissioner Osian Llywelyn welcomed the launch of the Twf Charter.
+“The use of the Welsh language in the workplace is one of our strategic priorities, and it is more...</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_004_section_13_picture.png" width="2797" height="2038" alt="" x="2812" y="847" />
+        <bbox x_min="2812" y_min="847" x_max="5609" y_max="2885" />
+        <caption x="2812" y="2885" width="2797" height="38">EISTEDDF</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2867" y="599" width="2530" height="3556" />
+        <content_section id="2" type="header" x="2767" y="4331" width="611" height="163" />
+        <content_section id="3" type="body" x="2823" y="4613" width="2584" height="942" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2812" y="847" width="2797" height="2038" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_004_section_13_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>CHARTER LAUNCHED TO BOOST WELSH LANGUAGE AT WORK</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

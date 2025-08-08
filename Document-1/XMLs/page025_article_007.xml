@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>25</pagenumber>
+    <origin_left>960</origin_left>
+    <origin_top>4320</origin_top>
+    <width>2746</width>
+    <height>1161</height>
+    <fulltext>
+      <section type="title" x="1012" y="4320" width="2694" height="186">
+        <p>Report upholds 45 claims against Wallace</p>
+      </section>
+      <section type="body" x="960" y="4566" width="2072" height="908">
+        <p>A TOTAL of 45 out of the 83 allegations made against former MasterChef presenter Gregg Wallace during his time on the show were substantiated, including one allegation of “unwelcome physical contact”, a report has said.
+In November 2024 the show’s production company, Banijay UK, announced that Wallace would step away from his role on MasterChef while historical allegations of misconduct were investigated.
+The report, led by law firm Lewis Silkin, found that the “majority of the allegations against Mr Wallace (94%) related to behaviour which is said to have occurred between 2005 and 2018”, with only one allegation substantiated after 2018.
+It also concluded that the “majority of the substantiated allegations against Mr Wallace related to inappropriate sexual language and humour”, adding that “a smaller number of allegations of other inappropriate language and being in a state of undress were also substantiated”, with one incident of unwelcome physical contact” also substantiated.
+The report noted that during the course of the investigation, which was over a seven-month period, Wallace was diagnosed with autism spectrum disorder, and said that the findings should be viewed in the context of his neurodiversity.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="" width="369" height="55" alt="" x="3012" y="5426" />
+        <bbox x_min="3012" y_min="5426" x_max="3381" y_max="5481" />
+        <caption x="3012" y="5481" width="369" height="55">Gregg Wallace</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1012" y="4320" width="2694" height="186" />
+        <content_section id="2" type="body" x="960" y="4566" width="2072" height="908" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3012" y="5426" width="369" height="55" path="" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Report upholds 45 claims against Wallace</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

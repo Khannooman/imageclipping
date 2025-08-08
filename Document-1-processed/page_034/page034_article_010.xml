@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>34</pagenumber>
+    <origin_left>1642</origin_left>
+    <origin_top>4749</origin_top>
+    <width>480</width>
+    <height>713</height>
+    <fulltext>
+      <section type="title" x="1682" y="4749" width="364" height="52">
+        <p>PROBATE &amp; Trustee</p>
+      </section>
+      <section type="body" x="1642" y="4838" width="480" height="624">
+        <p>JEAN GIDLEY Deceased
+Pursuant to the Trustee Act 1925 anyone having a claim against or an interest in the Estate of the deceased, late of 8 Ottershaw Gardens, Blackburn, BB1 8RG, who died on 25/03/2020, must send written particulars to the address below by 16/09/2025, after which date the Estate will be distributed having regard only to claims and interests notified.
+Wilsons Solicitors LLP
+Alexandra House, St Johns Street, Salisbury, SP1 2SB Ref: EAL/NOR017.0001</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1682" y="4749" width="364" height="52" />
+        <content_section id="2" type="body" x="1642" y="4838" width="480" height="624" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>PROBATE &amp; Trustee</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

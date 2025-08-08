@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>3</pagenumber>
+    <origin_left>2679</origin_left>
+    <origin_top>4594</origin_top>
+    <width>1670</width>
+    <height>825</height>
+    <fulltext>
+      <section type="title" x="3046" y="4594" width="1010" height="383">
+        <p>10% OFF YOUR FIRST PURCHASE WITH A DIY CARD
+Brewer's</p>
+      </section>
+      <section type="subtitle" x="3489" y="4992" width="536" height="55">
+        <p>Call 0800 031 9031**</p>
+      </section>
+      <section type="body" x="3107" y="5051" width="1242" height="99">
+        <p>Quoting NQ20 or go to brewers.co.uk/NQ or take this advert to your local store
+** Phone lines open Mon-Fri 9am-5pm *Subject to availability</p>
+      </section>
+      <section type="subtitle" x="2679" y="5211" width="441" height="189">
+        <p>Brewers
+DECORATOR
+CENTRES</p>
+      </section>
+      <section type="caption" x="3241" y="5315" width="1069" height="104">
+        <p>Serafina From the Albany Verona Wallpaper Collection
+Over 200 stores nationwide - Free Next Day Delivery*</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3046" y="4594" width="1010" height="383" />
+        <content_section id="2" type="subtitle" x="3489" y="4992" width="536" height="55" />
+        <content_section id="3" type="body" x="3107" y="5051" width="1242" height="99" />
+        <content_section id="4" type="subtitle" x="2679" y="5211" width="441" height="189" />
+        <content_section id="5" type="caption" x="3241" y="5315" width="1069" height="104" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>10% OFF YOUR FIRST PURCHASE WITH A DIY CARD Brewer's</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

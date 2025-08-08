@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>10</pagenumber>
+    <origin_left>179</origin_left>
+    <origin_top>6306</origin_top>
+    <width>2492</width>
+    <height>400</height>
+
+    <fulltext>
+      <section type="title" x="179" y="6306" width="885" height="99">
+        <p>YESTERDAY'S ANSWERS</p>
+      </section>
+      <section type="body" x="179" y="6447" width="1186" height="132">
+        <p>1. Monsignor Quixote is a novel by whom? Graham Greene, published in 1982
+2. In which English city is the Palace pier?
+Brighton. It’s the only remaining pier there.</p>
+      </section>
+      <section type="body" x="1534" y="6438" width="1137" height="268">
+        <p>8. True or false: an ophicleide is a type of musical instrument. True. It is a brass instrument, invented in 19th-century France, but its popularity was brief</p>
+      </section>
+    </fulltext>
+
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="179" y="6306" width="885" height="99" />
+        <content_section id="2" type="body" x="179" y="6447" width="1186" height="132" />
+        <content_section id="3" type="body" x="1534" y="6438" width="1137" height="268" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+
+    <kicker />
+    <title>YESTERDAY'S ANSWERS</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

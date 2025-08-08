@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>24</pagenumber>
+    <origin_left>243</origin_left>
+    <origin_top>3347</origin_top>
+    <width>4179</width>
+    <height>2128</height>
+    <fulltext>
+      <section type="title" x="243" y="3347" width="4179" height="3">
+        <p>RUSTON BUCYRUS</p>
+      </section>
+      <section type="body" x="243" y="3347" width="4179" height="2128">
+        <p>This photo from August 1969 gives an indication of the amount of work which went into creating the new Whalley bypass at the time. The large excavator had to dig through tons of rock to create what we now know as the A59.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_024_section_7_picture.png" width="4179" height="2128" alt="" x="243" y="3347" />
+        <bbox x_min="243" y_min="3347" x_max="4422" y_max="5475" />
+        <caption x="243" y="5475" width="4179" height="128">This photo from August 1969 gives an indication of the amount of work which went into creating the new Whalley bypass at the time. The large excavator had to dig through tons of rock to create what we now know as the A59.</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="243" y="3347" width="4179" height="3" />
+        <content_section id="2" type="body" x="243" y="3347" width="4179" height="2128" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="243" y="3347" width="4179" height="2128" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_024_section_7_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>RUSTON BUCYRUS</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

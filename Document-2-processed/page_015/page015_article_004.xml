@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>15</pagenumber>
+    <origin_left>4608</origin_left>
+    <origin_top>3798</origin_top>
+    <width>783</width>
+    <height>1387</height>
+    <fulltext>
+      <section type="title" x="4637" y="3798" width="652" height="259">
+        <p>May to miss two Hull KR matches</p>
+      </section>
+      <section type="body" x="4608" y="4110" width="783" height="1075">
+        <p>MEN'S RUGBY LEAGUE: Super League table-toppers Hull Kingston Rovers will be without half-back Tyrone May for their upcoming fixtures at home to Castleford and away at Wigan after he received a two-game ban for “questioning the integrity of a match official.” May was originally sin-binned for the offence during their 74-12 thrashing of bottom club Salford last Thursday. His current contract with Hull KR expires at the end of the season.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="4637" y="3798" width="652" height="259" />
+        <content_section id="2" type="body" x="4608" y="4110" width="783" height="1075" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>May to miss two Hull KR matches</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

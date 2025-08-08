@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>6</pagenumber>
+    <origin_left>212</origin_left>
+    <origin_top>720</origin_top>
+    <width>3380</width>
+    <height>2879</height>
+    <fulltext>
+      <section type="title" x="212" y="720" width="3367" height="485">
+        <p>Condemned house now being bought by council</p>
+      </section>
+      <section type="body" x="220" y="1276" width="3372" height="2323">
+        <p>By Bill Jacobs
+bill.jacobs@nqnw.co.uk
+A condemned empty terraced house is to be bought by an East Lancashire local authority because the owner cannot afford to make it safe to live in.
+The property in Hindle Street, Darwen, will now be refurbished and sold to support further similar purchases.
+The purchase by agreement of the home is revealed in a report by the authority’s growth boss Cllr Quesir Mahmood.
+It says: “The property is in a severe state of disrepair and has been the subject of regular complaints resulting in notice being served on the owner/occupier prohibiting any occupation of the property in its current state.
+“This garden-fronted mid-terraced property is situated in the Darwen West ward and is set in a residential street comprising similar properties.
+"It is opposite to a relatively new estate of mixed tenure affordable homes that were built on the demolished site of terraced houses in the Queen Street/Hindle Street clearance area.
+The property has been the subject of complaints regarding its condition from both local councillors and residents, including the general poor condition and appearance of the building and items of disrepair that were having a negative impact upon adjoining properties.
+The owner is not able to carry out the extensive remedial works required to improve the property to a decent homes standard and so has been supported to secure alternative accommodation to rent.
+“A purchase by agreement of this property will prevent it from remaining empty, but will also facilitate a future sale with the use of a building licence agreement, which allows the council greater control to ensure a high-quality refurbishment.
+“There are currently around 2,650 empty properties (May 2025), accounting for 4.2 per cent of the total housing stock in the borough, of which 1,701 are classified as empty and unfurnished, with 912 classified as long-term empty homes (over six months) with 303 of those being empty for over two years.
+"Whilst most properties will only be empty for a short time, others have been empty for a long time and need to have action taken to remedy this.
+    “At  neighbourhood  level,  empty properties attract fly tipping, crime, arson and nuisance.
+"The costs will be funded from the Neighbourhood Intervention Fund.
+"Once acquired, the property will be offered for sale via a local estate agent to the highest bidder, with preference given to buyers who intend to own/occupy the property once renovated."</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_006_section_14_picture.png" width="2451" height="1414" alt="" x="1139" y="1430" />
+        <bbox x_min="1139" y_min="1430" x_max="3590" y_max="2844" />
+        <caption x="1139" y="2844" width="2451" height="30">Hindle St</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="212" y="720" width="3367" height="485" />
+        <content_section id="2" type="body" x="220" y="1276" width="3372" height="2323" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1139" y="1430" width="2451" height="1414" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_006_section_14_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Condemned house now being bought by council</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

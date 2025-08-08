@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>28</pagenumber>
+    <origin_left>2761</origin_left>
+    <origin_top>593</origin_top>
+    <width>837</width>
+    <height>4895</height>
+    <fulltext>
+      <section type="title" x="3007" y="593" width="301" height="234">
+        <p>4</p>
+      </section>
+      <section type="body" x="2761" y="845" width="837" height="4643">
+        <p>6.25am Cheers (S) (R) 8.10 The King Of Queens (S) (R) 9.10 Frasier (S) (R) 11.10 Ramsay’s 24 Hours To Hell And Back (S) (R) 12.05pm News Summary (S) 12.10 Help! We Bought A Village Nicky and Graham receive an unpleasant surprise. (S) (R) 1.10 Car S.O.S Tim and Fuzz work on restoring an ... ay home in Famagusta, us. (S) (R) 4.00 The Great se Giveaway (S) (R) 5.00 eau DIY (S) (R) 6.00 Sun, Sea Selling Houses (S) DOWN 7.00 News Including sport and weather. (S) 8.00 Bake Off: The Professionals The teams create 24 savoury sweet desserts, as well as 24 more desserts with a featured ingredient. Then they have five hours to create extraterrestrial-themed showpieces. (S) 9.00 The Couple Next Door Jacob steps in when a patient is sexist towards Mia, although her response proves disturbing. Later she encourages Charlotte to reconnect with Jacob – but she has her own agenda. (S) 10.00 In The Footsteps Of Killers Emilia Fox and David Wilson investigate the unsolved murder of lovers Brian Price and Susan Tetrault, who were axed to death as they slept on a summer’s evening in London 1986. (S) 11.05 Merseyside Detectives: The Murders Of Ashley And Olivia The suspect named in Olivia Pratt-Korbel’s shooting is arrested. (S) (R) 12.05am Merseyside Detectives: The Murders Of Ashley And Olivia (S) (R) 1.00 Sky Coppers (S) (R) 1.55 Porn King: The Rise &amp; Fall Of Ron Jeremy (S) (R) 2.50 Porn King: The Rise &amp; Fall Of Ron Jeremy (S) (R) 3.45 Find It, Fix It, Flog It (S) (R) 3.55 The Dog Academy (S) (R) 4.50 George Clarke’s Amazing Spaces (S) (R) 5.45 Countdown (S) (R)</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_028_section_12_picture.png" width="301" height="234" alt="" x="3007" y="593" />
+        <bbox x_min="3007" y_min="593" x_max="3307" y_max="827" />
+        <caption x="3007" y="827" width="301" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3007" y="593" width="301" height="234" />
+        <content_section id="2" type="body" x="2761" y="845" width="837" height="4643" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="3007" y="593" width="301" height="234" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_028_section_12_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>4</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

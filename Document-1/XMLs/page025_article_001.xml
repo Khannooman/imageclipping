@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>25</pagenumber>
+    <origin_left>209</origin_left>
+    <origin_top>612</origin_top>
+    <width>705</width>
+    <height>2256</height>
+    <fulltext>
+      <section type="title" x="209" y="612" width="648" height="474">
+        <p>A hosepipe ban looms for millions</p>
+      </section>
+      <section type="body" x="234" y="1105" width="680" height="1619">
+        <p>ABOUT a million more people will face a hosepipe ban as Thames Water announced the move following one of the driest springs on record.
+    It has brought in a temporary ban for about 1.1 million customers in Oxfordshire, Gloucestershire, Swindon, most of Wiltshire and parts of Berkshire, from July 22.
+    London has avoided the ban, which will be applied to postcodes beginning with OX, GL, SN, RG4, RG8 and RG9.
+    People are asked not to use hosepipes, including for cleaning cars, watering plants, filling pools or cleaning windows.
+    South East Water has one in place from Friday, affecting Ashford, Canterbury, Eastbourne, Maidstone, Haywards Heath and Royal Tunbridge Wells.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_025_section_11_picture.png" width="548" height="108" alt="" x="237" y="2760" />
+        <bbox x_min="237" y_min="2760" x_max="785" y_max="2868" />
+        <caption x="237" y="2868" width="548" height="30">'Postcode</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="209" y="612" width="648" height="474" />
+        <content_section id="2" type="body" x="234" y="1105" width="680" height="1619" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="237" y="2760" width="548" height="108" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_025_section_11_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>A hosepipe ban looms for millions</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

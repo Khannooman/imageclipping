@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>35</pagenumber>
+    <origin_left>2407</origin_left>
+    <origin_top>2293</origin_top>
+    <width>946</width>
+    <height>795</height>
+    <fulltext>
+      <section type="title" x="2439" y="2293" width="846" height="390">
+        <p>THIRSK TODAY</p>
+      </section>
+      <section type="body" x="2439" y="2293" width="846" height="390">
+        <p>TOP WEIGHT        ROY WEBSTER
+Miss Yorkshire  5.30    Atmosphere
+Liverpool Star  6.00    Mwaki
+Yorkshire Glory 6.30    Yorkshire Glory
+Harry Palmer    7.00    Dash Power
+Tardaff         7.30    Tardaff
+Tiva            8.00    Dc Cogent
+Daaris          8.30    Green Team
+Langholm        9.00    Dumfries</p>
+      </section>
+      <section type="body" x="2430" y="2712" width="737" height="94">
+        <p>30 Apprentice Handicap (Class 5)
+1m 3yo Only £4,187</p>
+      </section>
+      <section type="body" x="2407" y="2813" width="946" height="275">
+        <p>(2)    2-32 Miss Yorkshire 57 G Tutty 9-9 ............. Kaiya Fraser
+(4) 75413 Atmosphere 11 (BF) R Spencer 9-7 .. Jack Callan(5)
+(6) 83-40 Kazakh 61 (B,T) Lemos Souza 9-6 ...... Jack Dace(5)
+(1) 7-295 Lightning Galaxy 27 M Dods 9-6 .... Rhys Elliott(5)
+(5) 79-00 Liberty Bird 21 C Johnston 9-5 ..... Archie Young(3)
+(3) 64213 Shielas Well 19 (D) G Tuer 9-5 ... Elizabeth Gale(5)
+(7) 42735 Flamborough Head 26 (P;BF,D) T Easterby 8-11 ......
+                                                                                 Amie Waugh</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2439" y="2293" width="846" height="390" />
+        <content_section id="2" type="body" x="2439" y="2293" width="846" height="390" />
+        <content_section id="3" type="body" x="2430" y="2712" width="737" height="94" />
+        <content_section id="4" type="body" x="2407" y="2813" width="946" height="275" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>THIRSK TODAY</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,53 @@
+<ArticleRoot xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <articletoexport>
+    <originitemiddomain/>
+    <dmarank/>
+    <dmaid/>
+    <msarank/>
+    <sentiment/>
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid/>
+    <section/>
+    <edition/>
+    <language>English</language>
+    <pagenumber>5</pagenumber>
+    <origin_left>224</origin_left>
+    <origin_top>235</origin_top>
+    <width>4211</width>
+    <height>227</height>
+    <fulltext>
+      <section type="body" x="224" y="235" width="4198" height="227">
+        <p>Tuesday July 15, 2025
+lancashiretelegraph.co.uk
+Lancashire Telegraph / 5
+NEWS</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_005_section_9_picture.png" width="509" height="60" alt="" x="224" y="237"/>
+        <bbox x_min="224" y_min="237" x_max="733" y_max="297"/>
+        <caption x="224" y="297" width="509" height="60">Tuesday July 15, 2025</caption>
+        <media_producer/>
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="body" x="224" y="235" width="4198" height="227"/>
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="224" y="237" width="509" height="60" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_005_section_9_picture.png"/>
+      </media_sections>
+    </layout_structure>
+    <kicker/>
+    <title>Branding/Date/Website</title>
+    <subheadline/>
+    <byline/>
+    <date/>
+    <time/>
+    <dateline/>
+    <dateline/>
+  </articletoexport>
+</ArticleRoot>

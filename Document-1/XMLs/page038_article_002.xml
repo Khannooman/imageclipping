@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>38</pagenumber>
+    <origin_left>975</origin_left>
+    <origin_top>656</origin_top>
+    <width>3466</width>
+    <height>3283</height>
+    <fulltext>
+      <section type="title" x="1097" y="656" width="3253" height="587">
+        <p>Kristi eyeing challenge for a regular first-team spot</p>
+      </section>
+      <section type="body" x="975" y="1314" width="3450" height="2625">
+        <p>By Elliott Jackson
+elliott.jackson@ngnw.co.uk
+KRISTI Montgomery hopes he will be Blackburn Rovers’ breakthrough star this season and is determined to grasp the opportunity ahead of him.
+The 21-year-old has become the latest academy graduate to get a chance at proving himself with the first team. Valerien Ismael sees the young Scot as the next emerging talent, alongside Igor Tyjon.
+Those opportunities are likely to come at right-back, where a vacancy will open up with Callum Brittain looking set to depart. Alongside Ryan Alebiosu, Montgomery has the chance to establish himself in the first-team picture.
+It’s a far cry from 12 months ago where a loan to Marine was on the cards for Montgomery. Instead, he’s enjoying his first full pre-season with the senior team and is desperate to grab the chance in front of him.
+“Football changes quickly. Anything can happen, as you know. So, you know, you’ve just got to take the opportunity when it comes,” Montgomery said
+“Hopefully, I’ll go on the tour to Spain, that would be a really big plus as well.
+“There are a lot of good players, so it’ll be tough, but you’ve got to believe in yourself. You’ve got to back yourself.”
+Montgomery grew up playing right-back in the academy but switched to central midfield a few years ago. Like riding a bike, it’s something he hasn’t forgotten but it has been an adaptation period for him, he now feels he’s ready for any sort of situation. Gaffer’s got a lot of trust in me, which I appreciate. Hopefully, I can repay that,” he said.
+“I’ve got used to it again after a long time of not playing there. I’ve always been able to play that position but I can also play in the field as well. It’s just being ready to do whatever the gaffer tells me to do. Hopefully, I can repay him for his trust.
+“Everyone’s fighting for a position. That’s the healthy competition that there is at the club.”
+Montgomery’s aim for the season is to continue adding to his bank of Championship minutes.
+“I’ve got to take every game as it goes. Hopefully, I can strive as high as I can,” he insisted.
+“The aim is to hopefully play championship football this season. That’s the aim. Hopefully, I can do that every day in training. I’ve got to bring myself to the gaffer and to the staff and to my team-mates.
+“I’m good enough. Obviously, it’s high standard because we’ve got a good set of players.
+“The standards are always high, whether it’s matches or training. It’s always a high standard in training and you have to stick to that to stay at the level.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_038_section_4_picture.png" width="2524" height="1523" alt="" x="1917" y="1312" />
+        <bbox x_min="1917" y_min="1312" x_max="4441" y_max="2835" />
+        <caption x="1917" y="2835" width="2524" height="30">Blackburn Rovers youngster Kristi Montgomery in action at Accrington. Picture by LRileyStudio</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1097" y="656" width="3253" height="587" />
+        <content_section id="2" type="body" x="975" y="1314" width="3450" height="2625" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1917" y="1312" width="2524" height="1523" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_038_section_4_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Kristi eyeing challenge for a regular first-team spot</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

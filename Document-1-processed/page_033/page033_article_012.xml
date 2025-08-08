@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>33</pagenumber>
+    <origin_left>3168</origin_left>
+    <origin_top>5031</origin_top>
+    <width>1122</width>
+    <height>411</height>
+    <fulltext>
+      <section type="title" x="3180" y="5031" width="1110" height="92">
+        <p>Open up to new customers....</p>
+      </section>
+      <section type="body" x="3168" y="5135" width="1007" height="307">
+        <p>To advertise your ‘Curtains or Blinds’ business contact the team today
+t: 01925 596444
+e: salesnorthwest-northwales@localiq.co.uk</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3180" y="5031" width="1110" height="92" />
+        <content_section id="2" type="body" x="3168" y="5135" width="1007" height="307" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Open up to new customers....</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

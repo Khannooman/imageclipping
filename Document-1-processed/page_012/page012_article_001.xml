@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>12</pagenumber>
+    <origin_left>247</origin_left>
+    <origin_top>1155</origin_top>
+    <width>878</width>
+    <height>1708</height>
+    <fulltext>
+      <section type="title" x="260" y="1155" width="865" height="147">
+        <p>Online views</p>
+      </section>
+      <section type="body" x="260" y="1352" width="824" height="1393">
+        <p>Student arrives at his prom in a £200,000 supercar
+Alieninlenningrad: So what? Show me this lad in 10 years and what he achieved please.
+rovers1955: This is way out of hand now, another Americanism which is creating divides between haves and have nots. By all means have an end of year prom but ban this sort of ridiculous showing off.
+Momo 28: The lesson for children should be to aspire to be more rather than have more. Wealth doesn’t necessarily bring happiness.
+Trimbo 67: They’re not just trying to outdo each other, a lot of this is for social media too.
+Interocitor: I would turn up wearing some of the shabbiest clothes I could get my hands on while riding on the back of a rag and bone cart.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_012_section_16_picture.png" width="631" height="32" alt="" x="247" y="2831" />
+        <bbox x_min="247" y_min="2831" x_max="878" y_max="2863" />
+        <caption x="247" y="2863" width="631" height="32">Main</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="260" y="1155" width="865" height="147" />
+        <content_section id="2" type="body" x="260" y="1352" width="824" height="1393" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="247" y="2831" width="631" height="32" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_012_section_16_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Online views</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

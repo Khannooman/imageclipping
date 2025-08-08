@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>35</pagenumber>
+    <origin_left>2395</origin_left>
+    <origin_top>3218</origin_top>
+    <width>987</width>
+    <height>423</height>
+    <fulltext>
+      <section type="title" x="2395" y="3218" width="987" height="423">
+        <p>Army Benevolent Fund Nursery (Class 5)
+5f  2yo Only £4,187</p>
+      </section>
+      <section type="body" x="2395" y="3218" width="987" height="423">
+        <p>(6)  3220  Sinj 21 R Hannon 9-9 ................................. J Leavy
+(5)  6220  Calafiori 19 G Boughey 9-9 ............. B Loughnane
+(3)  975  Liverpool Star 15 (B) M &amp; D Easterby 9-8 ..................
+...................................................................................... B Garrity
+(4)  483  Dakota Dawn 27 J &amp; S Quinn 9-5 ............... J Hart
+(2)  4932  Mwaki 12 (H) R Spencer 9-5 ....................... C Fallon
+(1)  02674  Dinamo 6 K R Burke 8-8 ........................... P-L Jamin
+
+BETTING: 11-4 Mwaki, 4 Sini, Calafiori, 5 Dakota Dawn, 11-2 Dinamo, 13-2 Liverpool Star.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2395" y="3218" width="987" height="423" />
+        <content_section id="2" type="body" x="2395" y="3218" width="987" height="423" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>NOTTINGHAM TODAY - Army Benevolent Fund Nursery (Class 5)</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

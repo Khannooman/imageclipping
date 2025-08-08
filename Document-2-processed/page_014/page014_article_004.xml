@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>14</pagenumber>
+    <origin_left>3694</origin_left>
+    <origin_top>4353</origin_top>
+    <width>1708</width>
+    <height>798</height>
+    <fulltext>
+      <section type="title" x="3723" y="4515" width="1643" height="143">
+        <p>Scottish league kick off ignored</p>
+      </section>
+      <section type="body" x="3694" y="4685" width="1708" height="466">
+        <p>I WRITE with a mild rebuke and disappointment.
+Your normally excellent sport coverage never mentioned today (M Star Aug 1) the start of the season for the Scottish Championship. My team, Ayr United, kicked off away against Arbroath. The championship is where the soul of Scottish football lives.
+RON WAUGH
+Merseyside</p>
+      </section>
+      <section type="caption" x="3721" y="4353" width="1665" height="139">
+        <p>OVERLOOKED: Ayr United in a pre-season friendly last year against Celtic at Somerset Park         Pic: Steve Welsh/PA</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="3723" y="4515" width="1643" height="143" />
+        <content_section id="2" type="body" x="3694" y="4685" width="1708" height="466" />
+        <content_section id="3" type="caption" x="3721" y="4353" width="1665" height="139" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Scottish league kick off ignored</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

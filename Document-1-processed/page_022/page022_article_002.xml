@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>22</pagenumber>
+    <origin_left>222</origin_left>
+    <origin_top>3204</origin_top>
+    <width>4214</width>
+    <height>2252</height>
+    <fulltext>
+      <section type="title" x="222" y="3204" width="712" height="765">
+        <p>Junction that looks much the same</p>
+      </section>
+      <section type="body" x="241" y="4048" width="720" height="1406">
+        <p>Although it was taken more than 50 years ago, this photo is instantly recognisable to anyone familiar with Blackburn town centre.
+It shows Sudell Cross looking from Preston New Road. King William Street leads towards the old town hall with the ‘new’ town hall tower block to the right. Off to the left you can just make out the elegant properties on Richmond Terrace.
+On the right you can see the large Thwaites sign on the front of the Grapes pub.
+Among the shops on the block facing you, you can see the clothing shop Wardrobe.
+The newsagents on the left of the block was, at one time, owned by former Blackburn Rovers and England player Keith Newton.
+Today the traffic lights have been replaced by a one-way system and some public ‘street art’ stands on the corner with King William Street.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_022_section_11_picture.png" width="3358" height="2241" alt="" x="1078" y="3215" />
+        <bbox x_min="1078" y_min="3215" x_max="4436" y_max="5456" />
+        <caption x="1078" y="5456" width="3358" height="30">CASH &amp; CARRY; MOVEMENTS; CLOCKS &amp; WATCH; THWAITES ALES; THE CROWN; Diversion; Town Centre; Car Park</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="222" y="3204" width="712" height="765" />
+        <content_section id="2" type="body" x="241" y="4048" width="720" height="1406" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1078" y="3215" width="3358" height="2241" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_022_section_11_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Junction that looks much the same</title>
+    <subheadline />
+  </articletoexport>
+</ArticleRoot>

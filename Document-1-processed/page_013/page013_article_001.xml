@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>13</pagenumber>
+    <origin_left>231</origin_left>
+    <origin_top>623</origin_top>
+    <width>4255</width>
+    <height>2196</height>
+    <fulltext>
+      <section type="title" x="533" y="623" width="3953" height="567">
+        <p>Family tickets extended</p>
+      </section>
+      <section type="body" x="231" y="1198" width="612" height="1621">
+        <p>NORTHERN is extending a trial of family tickets offering savings of up to 90 per cent. The Northern Family initiative, originally launched on selected routes in October 2023, has now been expanded across more routes for 2025.
+Aimed at popular destinations such as Blackpool, the Cumbrian coast, Manchester city centre and Manchester Airport, the initiative seeks to boost accessibility and offer families an alternative to car travel.
+The ticket covers up to two adults and four children under the age of 15. It can be purchased via the Northern app and website, at ticket offices or from ticket vending machines.
+Comparatively, the ticket can offer savings of up to 90 per cent when stacked against the cost of an anytime single ticket.</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="533" y="623" width="3953" height="567" />
+        <content_section id="2" type="body" x="231" y="1198" width="612" height="1621" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Family tickets extended</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

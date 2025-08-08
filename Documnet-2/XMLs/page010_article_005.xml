@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>10</pagenumber>
+    <origin_left>137</origin_left>
+    <origin_top>2859</origin_top>
+    <width>5319</width>
+    <height>3947</height>
+    <fulltext>
+      <section type="title" x="2810" y="4691" width="2503" height="343">
+        <p>Johnny’s mission to make his mark on St Helens takes an unexpected turn</p>
+      </section>
+      <section type="body" x="2791" y="5080" width="2631" height="1726">
+        <p>IN Johnny Vegas: Art, ADHD and Me (9pm Channel 4) comedian and actor Johnny Vegas ventures back to his art school roots and sets out to create a “striking public art installation” in his hometown of St Helens in Merseyside.
+However, when our affable hero receives a life-changing diagnosis of ADHD, the original plan slips away and his art and life “begin to merge in unexpected ways.”
+Six decades on from the child murders that shocked the nation, The Moors Murders: A Search for Justice (9pm BBC2) “draws on newly discovered documents and recordings of the notorious serial killers, Ian Brady and Myra Hindley, to shed new light on their crimes.”
+In this second episode, the team reassesses what is known already and discovers several crucial new leads which could, it is claimed, finally bring the case to a close, “transforming the understanding of these crimes,” shedding light on why previous investigations have failed to find the remains of 12-year-old Keith Bennett.
+Air India Crash: What Went Wrong? (10pm Channel 4) looks at the recent London-bound Air India Flight AI171 plane crash, in which 260 people died on board and on the ground.
+Following the recent initial findings by Indian government investigators, the film examines the possible causes of the tragedy: pilot error, or was some potential software or electrical system failure to blame?
+In Stranger Things (1.45pm Radio 4) broadcaster Tim Hayward sets out to better understand a group of substances that induce altered states: psychedelics.
+There’s been a surge of interest in their therapeutic potential for various mental health conditions — as well as a range of other clinical possibilities. As research around the world ramps up after years of taboo and prohibition he tries to get to grips with how “science, culture, politics and business might all interact in this changing psychedelic landscape, and what it all might mean.”
+He also explores what might be happening in the brain during a trip and whether, by studying psychedelics, we might uncover more about consciousness, imagination and even the mysteries of reality itself.
+In this third episode Tim hears tales of pixies, hyper-intelligent alien entities and explores a highly unusual molecule found in the glands of a toad.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_010_section_30_picture.png" width="5319" height="652" alt="" x="137" y="2859" />
+        <bbox x_min="137" y_min="2859" x_max="5457" y_max="3511" />
+        <caption x="137" y="3511" width="5319" height="30">HOME IS WHERE THE ART IS: Johnny Vegas</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="2810" y="4691" width="2503" height="343" />
+        <content_section id="2" type="body" x="2791" y="5080" width="2631" height="1726" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="137" y="2859" width="5319" height="652" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_010_section_30_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Johnny’s mission to make his mark on St Helens takes an unexpected turn</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

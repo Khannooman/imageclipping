@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>1</pagenumber>
+    <origin_left>147</origin_left>
+    <origin_top>1384</origin_top>
+    <width>5310</width>
+    <height>5468</height>
+    <fulltext>
+      <section type="title" x="400" y="1752" width="5000" height="548">
+        <p>'A GRUBBY TRADE IN HUMAN BEINGS'</p>
+      </section>
+      <section type="body" x="170" y="4489" width="5257" height="1980">
+        <p>by Berny Torre
+LABOUR was slammed for “trading in human lives” as the government’s “one in, one out” Channel migrants returns deal with France came into force yesterday.
+Refugee campaign groups said ministers were proving to be “just as unprincipled and impractical” as the Tories by “swapping one unworkable gimmick for another.”
+The pilot agreement, announced during French premier Emmanuel Macron’s state visit last month, will see some people who have crossed the Channel sent back to France in exchange for taking some asylum-seekers with ties to Britain.
+Asylum Matters executive director Louise Calvey said: “It’s a grubby trade in human lives that will do nothing more than remove people from this country back into the hands of people smugglers. We don’t need another convoluted, Rwanda-style gimmick that forces some people to risk their lives while a select few are deemed worthy of protection.
+“It’s yet another example of our government refusing to adopt the only policy that will save lives: safe and accessible routes for all who need them.”
+Home Secretary Yvette Cooper last July described the Tories’ failed £700 million Rwanda scheme as the “most shocking waste of taxpayers’ money I have ever seen” after it managed to send only four people to the east African country.
+But she admitted yesterday that her government’s scheme wouldn’t stop the dangerous crossings on its own, insisting instead that a pilot scheme of migrant detention for the swap will begin today, she said: “We never claimed that there is a single silver bullet on this.”
+She claimed that putting a number on the quantity of migrants set to be returned to France could aid criminal gangs, adding: “I think this is the right principle that we should be pursuing, that people who are arriving on small boats should, frankly, be returned to France.
+“They’re coming on illegal boats, they’re paying thousands of pounds to people smugglers. That money should be lost, and they should be returned.
+“Where we take people from other countries, we should do so through a legal process, where people have gone through security checks,” she said.
+Amnesty International UK’s Refugee and Migrant Rights director Steve Valdez-Symonds said: “When it comes to asylum policy, this government is proving to be just as unprincipled and impractical as its predecessor.
+“A returns deal with France that makes access to safety in the UK – even for those with close family or connections there – dependent on someone else risking their life to cross the Channel only cements the role of smugglers in how people, while public is left to pay the price for yet another cruel, costly failure dressed up as policy.”
+He added that instead of facing its duty to provide asylum, the government “continues to swap one unworkable gimmick for another – aligning itself with the smugglers and the chaos they exploit.”
+Care4Calais CEO Steve Smith said that any asylum claim is individual and “that’s why, in a compassionate and humane society, we wouldn’t have two governments trading human lives like some import and export deal — we would have proper safe routes that are open for people fleeing war, torture and persecution to claim asylum.
+“It’s a damning indictment of our politics that we don’t have these safe routes, but instead have these grubby deals.”
+Some 25,436 people have already made the journey this year, according to Home Office figures — 49 per cent higher than at the same point in 2024.
+It has been reported that about 50 a week could be sent to France — a stark contrast to the more than 800 people every week who on average have arrived in Britain via small boat this year.
+The initial agreement will be in place until June 2026 and the government has said that it will resume processing of all asylum claims, including individuals who arrived in Britain illegally.
+Freedom from Torture’s associate director of advocacy Natasha Tsangarides said that while the pilot offers a pathway to sanctuary for a small number of refugees, it will rely “on the mass detention of survivors of torture and persecution.”
+The Refugee Council’s director of external affairs Imran Hussain said: “There are genuine questions for the government about how this deal will work and whether it will treat people fairly, legally and with dignity.”
+berny torre@peoples-press.com</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_001_section_6_picture.png" width="5282" height="2630" alt="" x="175" y="1753" />
+        <bbox x_min="175" y_min="1753" x_max="5457" y_max="4383" />
+        <caption x="175" y="4383" width="5282" height="630">'A GRUBBY TRADE IN HUMAN BEINGS'
+
+'GIMMICK': Home Secretary Yvette Cooper defended the new one-in, one-out policy</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_001_section_2_picture.png" width="1155" height="101" alt="" x="185" y="1384" />
+        <bbox x_min="185" y_min="1384" x_max="1340" y_max="1485" />
+        <caption x="185" y="1485" width="1155" height="101">£1.50 Wednesday August 6 2025</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_001_section_24_picture.png" width="5247" height="296" alt="" x="147" y="6556" />
+        <bbox x_min="147" y_min="6556" x_max="5394" y_max="6852" />
+        <caption x="147" y="6852" width="5247" height="296">PAGE 3 | NEWS: JEWS RALLY AT DOWNING STREET TO PROTEST 'GAZA COMPLICITY'</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="400" y="1752" width="5000" height="548" />
+        <content_section id="2" type="body" x="170" y="4489" width="5257" height="1980" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="175" y="1753" width="5282" height="2630" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_001_section_6_picture.png" />
+        <media_section id="2" type="image" x="185" y="1384" width="1155" height="101" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_001_section_2_picture.png" />
+        <media_section id="3" type="image" x="147" y="6556" width="5247" height="296" path="uploads/The Morning Star 06_08_25_20250808_100638_39e7113a-2497-4e13-a22e-be63b70e7f81/images/page_001_section_24_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>'A GRUBBY TRADE IN HUMAN BEINGS'</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

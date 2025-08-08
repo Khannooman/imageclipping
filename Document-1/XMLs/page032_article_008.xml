@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>32</pagenumber>
+    <origin_left>244</origin_left>
+    <origin_top>3477</origin_top>
+    <width>2759</width>
+    <height>1929</height>
+    <fulltext>
+      <section type="title" x="244" y="3477" width="572" height="65">
+        <p>FUNERAL Directors</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_032_section_27_picture.png" width="2715" height="1780" alt="" x="287" y="3625" />
+        <bbox x_min="287" y_min="3625" x_max="3002" y_max="5405" />
+        <caption x="287" y="5405" width="2715" height="30">YJ 9271 YJ 9270 YX18 KOD YX18 KOE YX18 KOF Clock on the building: 10:42</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="244" y="3477" width="572" height="65" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="287" y="3625" width="2715" height="1780" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_032_section_27_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>FUNERAL Directors</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

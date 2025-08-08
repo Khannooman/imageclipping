@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>11</pagenumber>
+    <origin_left>263</origin_left>
+    <origin_top>5255</origin_top>
+    <width>4132</width>
+    <height>194</height>
+    <fulltext>
+      <section type="title" x="556" y="5255" width="3539" height="113">
+        <p>To get free postage labels scan the QR code or call FREE 0800 246 5398</p>
+      </section>
+      <section type="body" x="263" y="5407" width="4132" height="42">
+        <p>*Order your Free Postage Pack with the code above to enter our £10,000 Cash Giveaway (signup by 1/9/25). 10 prizes of £1,000 to be won. No catches. No purchase needed. Winners announced 30/9/25. Full T&amp;Cs at www.vintagecashcow.co.uk/terms-and-conditions</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="556" y="5255" width="3539" height="113" />
+        <content_section id="2" type="body" x="263" y="5407" width="4132" height="42" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>To get free postage labels scan the QR code or call FREE 0800 246 5398</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>16</pagenumber>
+    <origin_left>234</origin_left>
+    <origin_top>601</origin_top>
+    <width>3415</width>
+    <height>2022</height>
+    <fulltext>
+      <section type="title" x="241" y="601" width="3408" height="263">
+        <p>Scores of tickets in parking crackdown</p>
+      </section>
+      <section type="body" x="234" y="892" width="682" height="1731">
+        <p>POLICE in Hyndburn issued tickets to scores of people parking on double yellow lines.
+Police said they were working alongside Lancashire Parking Services. A total of 22 vehicles were issued tickets and 37 vehicles were moved.
+On Ormerod Street, four vehicles were issued tickets for parking on double yellow lines.
+On Cartmel Avenue, two vehicles were issued tickets for parking on double yellow lines and single yellow lines and on Bridge Street, four vehicles were issued tickets for parking on single yellow lines.
+Tickets were also issued to drivers on Simpson Street, Rhydding Street, Lang Street and Wheat Street, where eight vehicles were issued with tickets for parking on a single yellow line.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_016_section_9_picture.png" width="2525" height="1608" alt="" x="978" y="923" />
+        <bbox x_min="978" y_min="923" x_max="3503" y_max="2531" />
+        <caption x="978" y="2531" width="2525" height="30">Police in Hyndburn issued tickets to scores of people parking on double yellow lines. Image: Lancs Police</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="241" y="601" width="3408" height="263" />
+        <content_section id="2" type="body" x="234" y="892" width="682" height="1731" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="978" y="923" width="2525" height="1608" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_016_section_9_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Scores of tickets in parking crackdown</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

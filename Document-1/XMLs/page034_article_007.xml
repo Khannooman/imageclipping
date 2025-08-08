@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>34</pagenumber>
+    <origin_left>250</origin_left>
+    <origin_top>2340</origin_top>
+    <width>1270</width>
+    <height>1087</height>
+    <fulltext>
+      <section type="title" x="289" y="2484" width="1225" height="267">
+        <p>Put the sure in your travel insurance!</p>
+      </section>
+      <section type="body" x="303" y="2802" width="385" height="73">
+        <p>Trustpilot
+Over 440,000 Reviews Rated Excellent
+0333 014 1252 staysure.co.uk
+Terms and conditions apply.</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_034_section_39_picture.png" width="899" height="94" alt="" x="283" y="2891" />
+        <bbox x_min="283" y_min="2891" x_max="1182" y_max="2985" />
+        <caption x="283" y="2985" width="899" height="30">Over 440,000 Reviews Rated Excellent</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_034_section_40_picture.png" width="1205" height="197" alt="" x="307" y="3070" />
+        <bbox x_min="307" y_min="3070" x_max="1512" y_max="3268" />
+        <caption x="307" y="3268" width="1205" height="30">0333 014 1252
+staysure.co.uk
+Staysure</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="289" y="2484" width="1225" height="267" />
+        <content_section id="2" type="body" x="303" y="2802" width="385" height="73" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="283" y="2891" width="899" height="94" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_034_section_39_picture.png" />
+        <media_section id="2" type="image" x="307" y="3070" width="1205" height="197" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_034_section_40_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>TRAVEL Services</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

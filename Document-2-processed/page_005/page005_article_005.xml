@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>5</pagenumber>
+    <origin_left>4608</origin_left>
+    <origin_top>2585</origin_top>
+    <width>778</width>
+    <height>1111</height>
+    <fulltext>
+      <section type="title" x="4613" y="2585" width="523" height="60">
+        <p>Poem on dementia crowned the winner</p>
+      </section>
+      <section type="body" x="4608" y="2647" width="778" height="1049">
+        <p>Eisteddfod crown was presented to Owain Rhys today for his poem on Adfeilion (Ruins). The poem, Llif 2, opens with the simple couplet: “When you forget / every day as you wake,” and it is about the poet’s mother living with dementia. The judges said: “The collection presents a tender picture of a difficult situation faced by so many families today.”</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="4613" y="2585" width="523" height="60" />
+        <content_section id="2" type="body" x="4608" y="2647" width="778" height="1049" />
+      </content_sections>
+      <media_sections>
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Poem on dementia crowned the winner</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

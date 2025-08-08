@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>30</pagenumber>
+    <origin_left>271</origin_left>
+    <origin_top>622</origin_top>
+    <width>2962</width>
+    <height>2138</height>
+    <fulltext>
+      <section type="title" x="271" y="622" width="1160" height="112">
+        <p>DOUBLE CROSSWORD</p>
+      </section>
+      <section type="body" x="271" y="764" width="1657" height="1340">
+        <p>23 Deception even abducted by extraterrestrial (7)
+24 Forgetfulness leaves men confused in the East (7)
+Down
+1 Physicist went on and on (6)
+2 Unruly bees do kiss plant capsule (7)
+3 Very recently deserved (4)
+4 Shrub could be valuable, in go! (13)
+5 Standard – a for a sponge (5)
+6 Inclined to be loud and noisy (5)
+7 Domestic concern, bon nonsense! (6)
+12 Discharge from easter
+1 2 3 4 5 6 7
+8 9
+10 11
+12
+13 14
+15 16</p>
+      </section>
+      <section type="body" x="1608" y="1405" width="471" height="1280">
+        <p>capsule (7)
+3 Very recently deserved (4)
+4 Shrub could be valuable, in I go! (13)
+5 Standard – a place for a sponger (8)
+6 Inclined to be fast and noisy (5)
+7 Domestic concern, boring nonsense! (3,3)
+12 Discharge from eastern embassy (8)
+14 Pins too fancy? There are alternatives (7)
+15 Ah, I bop around causing fear (6)
+16 Country to warn off lawyer (6)
+18 Swiss dish sent back in selection of fruits ordered (5)
+20 Resembling a</p>
+      </section>
+      <section type="body" x="277" y="2117" width="1191" height="643">
+        <p>CRYPTIC CLUES
+Across
+1 Jo’s bone is broken in plastic surgery (4 3)
+5 Friend Edward lost
+colour (5
+8 Grieves for tiny added words (5)
+9 Ill-prepared French article to study by close of play (7)
+10 Rob’s craftily making
+eyes (4)
+yes (4)
+11 Loud singing voice restraining composed singing voice (8)
+13 Test of a Minoan exit (11)
+17 Poverty is difficult on boat (8)
+19 Cook has to worry (4)
+21 One in stable becoming like an animal (7)
+22 Ken North is famous (5)</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="" width="1297" height="654" alt="" x="1936" y="763" />
+        <bbox x_min="1936" y_min="763" x_max="3233" y_max="1417" />
+        <caption x="1936" y="1417" width="1297" height="30" />
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="271" y="622" width="1160" height="112" />
+        <content_section id="2" type="body" x="271" y="764" width="1657" height="1340" />
+        <content_section id="3" type="body" x="1608" y="1405" width="471" height="1280" />
+        <content_section id="4" type="body" x="277" y="2117" width="1191" height="643" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1936" y="763" width="1297" height="654" path="" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>DOUBLE CROSSWORD</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

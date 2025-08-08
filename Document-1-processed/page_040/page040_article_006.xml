@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>40</pagenumber>
+    <origin_left>1160</origin_left>
+    <origin_top>3311</origin_top>
+    <width>1411</width>
+    <height>2025</height>
+    <fulltext>
+      <section type="title" x="1183" y="3311" width="1358" height="505">
+        <p>Ismael confirms club’s Travis and Tronstad offers</p>
+      </section>
+      <section type="body" x="1160" y="3905" width="1411" height="1431">
+        <p>By Elliott Jackson
+elliott.jackson@nqnw.co.uk
+
+VALERIEN Ismael says Blackburn Rovers have made contract offers to Lewis Travis and Sondre Tronstad, but hinted the players will wait before deciding on their futures.
+
+Callum Brittain looks set to depart Rovers if the club can agree a fee with Middlesbrough. Derby County also lodged a bid last week, but Teesside remains the right-back’s most likely destination.
+
+Rovers have not fielded official bids for Travis, pictured, or Tronstad this window, though three clubs have enquired about the former. With one year left on their deals, the club have become vulnerable to offers if the players will not sign new deals.
+
+Ismael has provided an up date on negotiations, hinting no breakthrough with either midfield star is close.
+
+"Yes, they (the club) made the offer,” Ismael told the Lancashire Telegraph.
+
+“But at some point, the player has a choice to take or to leave it. We have to respect that if the player says, no, I want to wait. What are my options ‘till the end of the season? But once again, it’s not now.
+
+"The offer we made to all the players, we’re trying to chase something. It was one year ago, two years ago (it should have been done), to avoid that situation.
+
+"So now our job is to be focused on the future and to make sure that the players we are signing will be very good for Blackburn Rovers. We must make sure we can secure a long contract and avoid putting
+CONTINUED P38"</p>
+      </section>
+    </fulltext>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1183" y="3311" width="1358" height="505" />
+        <content_section id="2" type="body" x="1160" y="3905" width="1411" height="1431" />
+      </content_sections>
+      <media_sections />
+    </layout_structure>
+    <kicker />
+    <title>Ismael confirms club’s Travis and Tronstad offers</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

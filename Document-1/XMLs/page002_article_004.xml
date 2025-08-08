@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>2</pagenumber>
+    <origin_left>1145</origin_left>
+    <origin_top>3900</origin_top>
+    <width>3305</width>
+    <height>1424</height>
+    <fulltext>
+      <section type="title" x="1145" y="3900" width="3250" height="399">
+        <p>Weather Watch North West</p>
+      </section>
+      <section type="body" x="2616" y="4283" width="1833" height="839">
+        <p>TODAY'S REGIONAL SUMMARY
+An unsettled start with heavy spells of thundery rain. Scattered heavy showers following behind with brighter intervals developing through the afternoon. Windy and cooler.
+SUNRISE/SUNSET
+Sunrise Time: 5.00am
+Sunset Time: 9.31pm
+5 DAY FORECAST
+TEMPERATURES (°C)
+10:00  14
+13:00  15
+16:00  16
+19:00  16
+Tuesday      Max 19  Min 13
+Wednesday    Max 22  Min 15
+Thursday     Max 24  Min 16
+Friday       Max 23  Min 14
+Saturday     Max 23  Min 14</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_002_section_36_picture.png" width="3250" height="399" alt="" x="1145" y="3900" />
+        <bbox x_min="1145" y_min="3900" x_max="4395" y_max="4299" />
+        <caption x="1145" y="4299" width="3250" height="30">@1pm
+Lancaster
+Weather Watch North West
+TODAY'S REGIONAL SUMMARY</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1145" y="3900" width="3250" height="399" />
+        <content_section id="2" type="body" x="2616" y="4283" width="1833" height="839" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1145" y="3900" width="3250" height="399" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_002_section_36_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Weather Watch North West</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

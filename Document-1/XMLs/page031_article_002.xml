@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>31</pagenumber>
+    <origin_left>218</origin_left>
+    <origin_top>3013</origin_top>
+    <width>4127</width>
+    <height>1772</height>
+    <fulltext>
+      <section type="title" x="848" y="3013" width="1427" height="306">
+        <p>Discover Ultimate Comfort</p>
+      </section>
+      <section type="body" x="2384" y="3044" width="1941" height="1655">
+        <p>UP TO 50% OFF* SALE
+Get your FREE Brochure Pack NOW!
+FIND THE PERFECT POSITION WITH COMFORT AND EASE. COMFORT YOU CONTROL.
+TRY OUR MEDICALLY PROVEN NHC CYCLO-THERAPY® SYSTEM FOR RELIEF FROM ACHES AND PAINS
+OVER 60 YEARS OF QUALITY CRAFTSMANSHIP AND OVER 100,000 SATISFIED CUSTOMERS</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_031_section_9_picture.png" width="928" height="786" alt="" x="2455" y="3044" />
+        <bbox x_min="2455" y_min="3044" x_max="3383" y_max="3830" />
+        <caption x="2455" y="3830" width="928" height="30">UP TO 50% OFF* SALE</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_031_section_12_picture.png" width="728" height="425" alt="" x="3617" y="3533" />
+        <bbox x_min="3617" y_min="3533" x_max="4345" y_max="3958" />
+        <caption x="3617" y="3958" width="728" height="30">TRY OUR MEDICALLY PROVEN NHC CYCLO-THERAPY® SYSTEM FOR RELIEF FROM ACHES AND PAINS</caption>
+        <media_producer />
+      </media>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_031_section_13_picture.png" width="4123" height="744" alt="" x="218" y="4041" />
+        <bbox x_min="218" y_min="4041" x_max="4341" y_max="4785" />
+        <caption x="218" y="4785" width="4123" height="30">Brochure Pack NOW!
+The Healthy Sleep Posture Book
+another level
+NHC 60 YEARS IMPROVING LIVES SINCE 1963
+OVER 60 YEARS OF QUALITY CRAFTSMANSHIP AND OVER 100,000 SATISFIED CUSTOMERS</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="848" y="3013" width="1427" height="306" />
+        <content_section id="2" type="body" x="2384" y="3044" width="1941" height="1655" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="2455" y="3044" width="928" height="786" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_031_section_9_picture.png" />
+        <media_section id="2" type="image" x="3617" y="3533" width="728" height="425" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_031_section_12_picture.png" />
+        <media_section id="3" type="image" x="218" y="4041" width="4123" height="744" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_031_section_13_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>Discover Ultimate Comfort</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>

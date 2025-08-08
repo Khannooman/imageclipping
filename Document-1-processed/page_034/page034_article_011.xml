@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArticleRoot>
+  <articletoexport>
+    <originitemiddomain />
+    <dmarank />
+    <dmaid />
+    <msarank />
+    <sentiment />
+    <sourcetype>P</sourcetype>
+    <sourcesystem>UK-Sourced-Content</sourcesystem>
+    <update>FALSE</update>
+    <listid />
+    <section />
+    <edition />
+    <language>English</language>
+    <pagenumber>34</pagenumber>
+    <origin_left>1706</origin_left>
+    <origin_top>3266</origin_top>
+    <width>1315</width>
+    <height>749</height>
+    <fulltext>
+      <section type="title" x="1706" y="3266" width="1315" height="749">
+        <p>Clive Knight Commercials</p>
+      </section>
+      <section type="body" x="1706" y="3266" width="1315" height="749">
+        <p>We are stockists of fantastic quality, great value Commercial vehicles.
+Take a look at our vehicle Range.
+CLIVE KNIGHT COMMERCIALS
+Phone: 01282 570 118
+Clive Knight Commercials
+Castle Bank, Straits Lane, Read, BB12 7PE
+sales@cliveknightcommercials.co.uk</p>
+      </section>
+    </fulltext>
+    <medias>
+      <media>
+        <img src="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_034_section_45_picture.png" width="1315" height="749" alt="" x="1706" y="3266" />
+        <bbox x_min="1706" y_min="3266" x_max="3021" y_max="4014" />
+        <caption x="1706" y="4015" width="1315" height="30">Clive Knight Commercials</caption>
+        <media_producer />
+      </media>
+    </medias>
+    <layout_structure>
+      <content_sections>
+        <content_section id="1" type="title" x="1706" y="3266" width="1315" height="749" />
+        <content_section id="2" type="body" x="1706" y="3266" width="1315" height="749" />
+      </content_sections>
+      <media_sections>
+        <media_section id="1" type="image" x="1706" y="3266" width="1315" height="749" path="uploads/cbca29c3-ec12-48d8-8dab-c89e7c24a198_20250808_074522_88257138-f277-477d-99e7-3513ad7bd9a4/images/page_034_section_45_picture.png" />
+      </media_sections>
+    </layout_structure>
+    <kicker />
+    <title>MOTORS Trade</title>
+    <subheadline />
+    <byline />
+    <date />
+    <time />
+    <dateline />
+    <dateline />
+  </articletoexport>
+</ArticleRoot>
